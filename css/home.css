@@ -422,3 +422,21 @@ html.motion-paused .hero-frame::before{animation:none}
 @media (max-width:700px){.door-index{left:-10px!important;bottom:60px!important}}
 /* v17: the hanging sign never pushes past the edge on tablets */
 @media (min-width:701px) and (max-width:1000px){.hero-in{gap:20px}.open-sign{width:220px;flex:0 0 220px}.sign-word{font-size:36px}.hero-copy{min-width:0;flex:1}}
+
+/* ---------- v18: the hanging sign shows it can be opened ---------- */
+.sign-board{position:relative;padding-bottom:26px!important;transition:transform .25s var(--ease-out),box-shadow .25s ease}
+@media (hover:hover) and (pointer:fine){.sign-board:hover{transform:translateY(-2px)}}
+.sign-board:active{transform:scale(.98)}
+.sign-hint{position:absolute;left:50%;bottom:-13px;translate:-50% 0;display:inline-flex;align-items:center;gap:7px;padding:5px 12px 5px 14px;border-radius:999px;white-space:nowrap;
+  background:#140f0c;border:1px solid var(--neon);color:#f4e9dc;font:500 12px/1 var(--font-text);letter-spacing:.06em;box-shadow:0 0 10px var(--neon-soft)}
+.sh-chev{width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;rotate:45deg;translate:0 -2px;transition:rotate .3s var(--ease-out),translate .3s var(--ease-out)}
+.sh-open{display:none}
+.sign-board[aria-expanded=true] .sh-open{display:inline}
+.sign-board[aria-expanded=true] .sh-closed{display:none}
+.sign-board[aria-expanded=true] .sh-chev{rotate:225deg;translate:0 2px}
+/* until it has been opened once, the hint breathes gently */
+.open-sign:not(.touched) .sign-hint{animation:sh-breathe 2.4s ease-in-out infinite}
+@keyframes sh-breathe{0%,100%{box-shadow:0 0 6px var(--neon-soft)}50%{box-shadow:0 0 16px var(--neon),0 0 2px var(--neon)}}
+.open-sign .clock-details{margin-top:22px!important}
+@media (prefers-reduced-motion:reduce){.open-sign:not(.touched) .sign-hint{animation:none}}
+@media (max-width:700px){.hero-frame img{object-position:66% 20%!important}}

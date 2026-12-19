@@ -111,6 +111,7 @@ main = f'''
         <span class="sign-word" id="sign-word" lang="en">SOON</span>
         <span class="sign-row"><span id="status" class="clock-status" aria-live="polite">{t(*I['hours'])}</span><span class="sign-time figures"><span id="clock-time">{H['open']}</span> <span class="clock-tz">{t('台北', 'Taipei')}</span></span></span>
         <span id="status-note" class="clock-note"></span>
+        <span class="sign-hint" aria-hidden="true"><span class="sh-closed">{t('點一下看入席時間', 'Tap for seating times')}</span><span class="sh-open">{t('收合', 'Close')}</span><i class="sh-chev"></i></span>
       </button>
       <div id="clock-details" class="clock-details" hidden><p>{t(*I['seating'])}</p><a href="#seat">{t('入席資訊 →', 'Seating information →')}</a></div>
     </div>

@@ -46,7 +46,7 @@
   }
   const clock = $('#clock'), details = $('#clock-details');
   clock.onclick = () => {
-    details.hidden = !details.hidden;
+    details.hidden = !details.hidden; card.classList.add('touched');
     clock.setAttribute('aria-expanded', String(!details.hidden));
     card.classList.remove('nudge'); void card.offsetWidth; card.classList.add('nudge'); // a tap sets the sign swinging
     if (!details.hidden) play(details, [{ opacity: 0, transform: 'translateY(-6px)' }, { opacity: 1, transform: 'none' }], { duration: 260, easing: 'ease-out' });

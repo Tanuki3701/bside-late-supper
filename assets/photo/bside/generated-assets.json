@@ -131,14 +131,15 @@
     },
     {
       "path": "assets/photo/bside/storefront-m.webp",
-      "source": "exec-8cef0ba3-5177-477e-88b6-db5294515d4d.png",
-      "prompt": "Use case: precise-object-edit. Edit ONLY the old B-SIDE shop sign in reference 1, preserving all other photographic content exactly: composition, camera, building, windows, interior furnishings, rainfall, wet street, skyline, colours and exposure. Replace old red uppercase B-SIDE sign with the exact new logo from reference 2 as physically mounted neon on wall. Logo: pink neon vinyl-record circle at LEFT, inner pink circle, two short curved groove arcs, tiny centre hole; amber tone-arm slants down from top-right into ring. Large rounded cream-white neon tube letters EXACTLY 'B-Side' (mixed case capital B and S, hyphen) crossing ring and extending right. Smaller amber italic script EXACTLY 'late supper' below right. Match logo geometry of reference 2, not a generic round badge, no uppercase SIDE. Real glass neon tubes, plausible mounts, restrained pink/amber reflected glow on nearby wet wall and surfaces. No new signs or changes elsewhere. Preserve original aspect and pixel composition. Portrait mobile storefront photograph. Replace red sign above curved upstairs window only. Same new logo on that wall, perspective matched to curved facade. Keep all the original street, building, rain, plants, window and framing. Reference 3 shows successful matching sign in alternate view, use same physical logo. Preserve tall 12:17 aspect, no crop.",
+      "source": "exec-1b0df8d4-8c7a-4461-b29d-bdb01a3ef1ee.png",
+      "prompt": "Use case: precise-object-edit. Edit ONLY the neon sign location and size in this exact portrait rainy storefront photograph. Keep every other object, camera framing, building geometry, windows, curtains, tree, rain, street, cars, interior, lighting and colours unchanged. The current pink-ring B-Side neon on wall at about x53-76%,y21-32% MUST be removed from there entirely: restore continuous old textured wall and eliminate its old glow. Re-mount the IDENTICAL logo at 55–60 percent of its current physical width/height, higher and further right, fully within approximate image box x62–92%,y14–24%. Target center (78%,19%), near upper-right corner of upstairs window area. Mount plausibly on upper wall, small enough not to compete with website text. Preserve logo design: pink record ring and inner circle/grooves, amber tone-arm, cream-white mixed-case B-Side with hyphen, amber italic late supper. New sign must be noticeably smaller and clearly higher, not duplicate or leave old sign. Adjust subtle glow on wall and wet reflections to new location. Keep central-left area x0–70%,y26–60% clear of signage for website logo overlay. Preserve original 12:17 portrait aspect and composition, final 1200x1700. No added objects, no new words.",
       "dimensions": [
         1200,
         1700
       ],
       "generatedOn": "2026-12-19",
-      "generator": "Built-in image_gen.imagegen"
+      "generator": "Built-in image_gen.imagegen",
+      "edit": "Shrink photo sign to about 55 percent and relocate to upper right to clear web hero logo"
     },
     {
       "path": "assets/photo/bside/door.webp",
@@ -263,5 +264,18 @@
     ],
     "checkedOtherBrandAsset": "label.webp is a record-label graphic, not shop signage; retained",
     "verification": "Viewed all three new photographs: mixed-case B-Side and late supper, pink record rings, amber arm, cream neon letters, plausible mounted signage and glow; original compositions and dimensions retained, with minor generated scene texture variation."
-  }
+  },
+  "mobileSignHistory": [
+    {
+      "path": "assets/photo/bside/storefront-m.webp",
+      "source": "exec-8cef0ba3-5177-477e-88b6-db5294515d4d.png",
+      "prompt": "Use case: precise-object-edit. Edit ONLY the old B-SIDE shop sign in reference 1, preserving all other photographic content exactly: composition, camera, building, windows, interior furnishings, rainfall, wet street, skyline, colours and exposure. Replace old red uppercase B-SIDE sign with the exact new logo from reference 2 as physically mounted neon on wall. Logo: pink neon vinyl-record circle at LEFT, inner pink circle, two short curved groove arcs, tiny centre hole; amber tone-arm slants down from top-right into ring. Large rounded cream-white neon tube letters EXACTLY 'B-Side' (mixed case capital B and S, hyphen) crossing ring and extending right. Smaller amber italic script EXACTLY 'late supper' below right. Match logo geometry of reference 2, not a generic round badge, no uppercase SIDE. Real glass neon tubes, plausible mounts, restrained pink/amber reflected glow on nearby wet wall and surfaces. No new signs or changes elsewhere. Preserve original aspect and pixel composition. Portrait mobile storefront photograph. Replace red sign above curved upstairs window only. Same new logo on that wall, perspective matched to curved facade. Keep all the original street, building, rain, plants, window and framing. Reference 3 shows successful matching sign in alternate view, use same physical logo. Preserve tall 12:17 aspect, no crop.",
+      "dimensions": [
+        1200,
+        1700
+      ],
+      "generatedOn": "2026-12-19",
+      "generator": "Built-in image_gen.imagegen"
+    }
+  ]
 }
