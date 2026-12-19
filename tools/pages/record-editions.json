@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Velvet Entry",
+    "color": "#a53e2d",
+    "pattern": 0
+  },
+  {
+    "title": "Tidal Postcard",
+    "color": "#257079",
+    "pattern": 1
+  },
+  {
+    "title": "Cellar Echo",
+    "color": "#86642e",
+    "pattern": 2
+  },
+  {
+    "title": "Copper Bloom",
+    "color": "#be652f",
+    "pattern": 3
+  },
+  {
+    "title": "Ember Interval",
+    "color": "#58683e",
+    "pattern": 4
+  },
+  {
+    "title": "Three Shadows",
+    "color": "#534d82",
+    "pattern": 5
+  },
+  {
+    "title": "Folded Secret",
+    "color": "#35705c",
+    "pattern": 6
+  },
+  {
+    "title": "Blush Drift",
+    "color": "#ac4770",
+    "pattern": 7
+  },
+  {
+    "title": "Honey Letter",
+    "color": "#7c592e",
+    "pattern": 8
+  },
+  {
+    "title": "Citrus Coda",
+    "color": "#b17c1e",
+    "pattern": 9
+  }
+]

@@ -1,0 +1,1765 @@
+{
+  "version": 7,
+  "method": "AI-generated using the built-in image_gen tool; no stock imagery or external downloads used.",
+  "generated_date": "2026-12-14",
+  "visible_credit_zh": "空間與料理影像由 AI 生成。",
+  "visible_credit_en": "Interiors and food imagery are AI-generated.",
+  "attribution_requirement": "No external photographer attribution is required for these generated images. Retain accurate AI provenance; do not present them as documentary photographs.",
+  "grade": "Dark warm brown, soft directional upper-right side light, near-black ground and warm-white porcelain, muted greens, wine red and brass undertones.",
+  "generation_prompt_set": {
+    "common": "Use case: photorealistic-natural. One fine dining editorial photograph. Real tactile culinary textures, restrained two-star presentation. Warm directional soft side light from upper right; near-black warm brown table, warm-white porcelain, muted greens, wine red and brass undertones. No text, logos, watermark, illustration or recognizable faces.",
+    "portrait_dishes": "One 1600x2000 portrait photograph, same table and light, breathing room around plate, quiet dark upper third.",
+    "drinks": "One 1200x1600 portrait photograph, elegant thin glassware, no alcohol, drink lower center, quiet upper third.",
+    "places": "One 1600x1200 landscape editorial provenance photograph, authentic natural textures, same warm muted grade.",
+    "subjects": {
+      "hero": [
+        "右側魚料理主視覺",
+        "左側深色留白"
+      ],
+      "hero-m": [
+        "直幅魚料理主視覺",
+        "上半部深色留白"
+      ],
+      "room": [
+        "白桌布、深木與酒紅座椅的精緻餐廳",
+        "左側深木牆較安靜，非純淨文字區"
+      ],
+      "counter": [
+        "從客席側觀看皮革高腳凳與深木吧台",
+        "左上暗牆"
+      ],
+      "hands": [
+        "無臉主廚以鑷子完成料理",
+        "左上暗部，手部與盤面避開文字"
+      ],
+      "dish-snack": [
+        "三款精緻迎賓小點",
+        "上方暗桌面"
+      ],
+      "dish-raw": [
+        "柑橘與香草油的生干貝",
+        "上方暗桌面"
+      ],
+      "dish-soup": [
+        "清澈金色番茄澄清湯",
+        "上方暗桌面"
+      ],
+      "dish-egg": [
+        "半熟蛋與野菇",
+        "上方暗桌面"
+      ],
+      "dish-fish": [
+        "脆皮魚、奶油醬與青蔬",
+        "上方暗桌面"
+      ],
+      "dish-sandwich": [
+        "白盤上兩份整齊切割的精緻吐司三明治",
+        "上方暗桌面"
+      ],
+      "dish-duck": [
+        "玫瑰色鴨胸與深紅醬汁",
+        "上方暗桌面"
+      ],
+      "dish-mango": [
+        "芒果雪酪、鮮果與冰晶的前甜點",
+        "上方暗桌面"
+      ],
+      "dish-tea": [
+        "三款小甜點與瓷杯茶",
+        "左上暗桌面"
+      ],
+      "drink-oolong": [
+        "細緻高杯中的琥珀烏龍與鳳梨",
+        "左上暗部"
+      ],
+      "drink-ruby": [
+        "薄層奶泡的紅玉奶茶",
+        "左上暗部"
+      ],
+      "drink-citrus": [
+        "淡綠茶與柑橘薄片",
+        "左上暗部，避免右上葉片"
+      ],
+      "drink-pomelo": [
+        "細梗杯中的白柚氣泡淡茶",
+        "右上暗部"
+      ],
+      "place-tea": [
+        "山霧中的台灣風格茶園",
+        "左上霧面天空"
+      ],
+      "place-sea": [
+        "晨光海岸與岩石",
+        "上方天空，仍需暗幕"
+      ],
+      "place-scallion": [
+        "暗桌面上的新鮮青蔥",
+        "左側暗桌面"
+      ],
+      "place-fruit": [
+        "暗桌面上的芒果與鳳梨",
+        "左上暗桌面"
+      ],
+      "sandwich-cut": [
+        "深色背景上的精緻吐司三明治近距離切面",
+        "左側暗部"
+      ]
+    }
+  },
+  "images": [
+    {
+      "file": "hero.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "右側魚料理主視覺",
+      "quiet_area_zh": "左側深色留白",
+      "dimensions": [
+        2400,
+        1500
+      ],
+      "license": "AI-generated; no third-party stock license asserted",
+      "credit": "AI-generated"
+    },
+    {
+      "file": "hero-m.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "直幅魚料理主視覺",
+      "quiet_area_zh": "上半部深色留白",
+      "dimensions": [
+        1200,
+        1600
+      ],
+      "license": "AI-generated; no third-party stock license asserted",
+      "credit": "AI-generated"
+    },
+    {
+      "file": "room.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "白桌布、深木與酒紅座椅的精緻餐廳",
+      "quiet_area_zh": "左側深木牆較安靜，非純淨文字區",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "license": "AI-generated; no third-party stock license asserted",
+      "credit": "AI-generated"
+    },
+    {
+      "file": "counter.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "從客席側觀看皮革高腳凳與深木吧台",
+      "quiet_area_zh": "左上暗牆",
+      "dimensions": [
+        1600,
+        2000
+      ],
+      "license": "AI-generated; no third-party stock license asserted",
+      "credit": "AI-generated"
+    },
+    {
+      "file": "hands.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "無臉主廚以鑷子完成料理",
+      "quiet_area_zh": "左上暗部，手部與盤面避開文字",
+      "dimensions": [
+        1600,
+        2000
+      ],
+      "license": "AI-generated; no third-party stock license asserted",
+      "credit": "AI-generated"
+    },
+    {
+      "file": "dish-snack.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "三款精緻迎賓小點",
+      "quiet_area_zh": "上方暗桌面",
+      "dimensions": [
+        1600,
+        2000
+      ],
+      "license": "AI-generated; no third-party stock license asserted",
+      "credit": "AI-generated"
+    },
+    {
+      "file": "dish-raw.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "柑橘與香草油的生干貝",
+      "quiet_area_zh": "上方暗桌面",
+      "dimensions": [
+        1600,
+        2000
+      ],
+      "license": "AI-generated; no third-party stock license asserted",
+      "credit": "AI-generated"
+    },
+    {
+      "file": "dish-soup.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "清澈金色番茄澄清湯",
+      "quiet_area_zh": "上方暗桌面",
+      "dimensions": [
+        1600,
+        2000
+      ],
+      "license": "AI-generated; no third-party stock license asserted",
+      "credit": "AI-generated"
+    },
+    {
+      "file": "dish-egg.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "半熟蛋與野菇",
+      "quiet_area_zh": "上方暗桌面",
+      "dimensions": [
+        1600,
+        2000
+      ],
+      "license": "AI-generated; no third-party stock license asserted",
+      "credit": "AI-generated"
+    },
+    {
+      "file": "dish-fish.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "脆皮魚、奶油醬與青蔬",
+      "quiet_area_zh": "上方暗桌面",
+      "dimensions": [
+        1600,
+        2000
+      ],
+      "license": "AI-generated; no third-party stock license asserted",
+      "credit": "AI-generated"
+    },
+    {
+      "file": "dish-sandwich.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "白盤上兩份整齊切割的精緻吐司三明治",
+      "quiet_area_zh": "上方暗桌面",
+      "dimensions": [
+        1600,
+        2000
+      ],
+      "license": "AI-generated; no third-party stock license asserted",
+      "credit": "AI-generated"
+    },
+    {
+      "file": "dish-duck.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "玫瑰色鴨胸與深紅醬汁",
+      "quiet_area_zh": "上方暗桌面",
+      "dimensions": [
+        1600,
+        2000
+      ],
+      "license": "AI-generated; no third-party stock license asserted",
+      "credit": "AI-generated"
+    },
+    {
+      "file": "dish-mango.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "芒果雪酪、鮮果與冰晶的前甜點",
+      "quiet_area_zh": "上方暗桌面",
+      "dimensions": [
+        1600,
+        2000
+      ],
+      "license": "AI-generated; no third-party stock license asserted",
+      "credit": "AI-generated"
+    },
+    {
+      "file": "drink-oolong.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "細緻高杯中的琥珀烏龍與鳳梨",
+      "quiet_area_zh": "左上暗部",
+      "dimensions": [
+        1200,
+        1600
+      ],
+      "license": "AI-generated; no third-party stock license asserted",
+      "credit": "AI-generated"
+    },
+    {
+      "file": "drink-ruby.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "薄層奶泡的紅玉奶茶",
+      "quiet_area_zh": "左上暗部",
+      "dimensions": [
+        1200,
+        1600
+      ],
+      "license": "AI-generated; no third-party stock license asserted",
+      "credit": "AI-generated"
+    },
+    {
+      "file": "drink-citrus.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "淡綠茶與柑橘薄片",
+      "quiet_area_zh": "左上暗部，避免右上葉片",
+      "dimensions": [
+        1200,
+        1600
+      ],
+      "license": "AI-generated; no third-party stock license asserted",
+      "credit": "AI-generated"
+    },
+    {
+      "file": "drink-pomelo.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "細梗杯中的白柚氣泡淡茶",
+      "quiet_area_zh": "右上暗部",
+      "dimensions": [
+        1200,
+        1600
+      ],
+      "license": "AI-generated; no third-party stock license asserted",
+      "credit": "AI-generated"
+    },
+    {
+      "file": "place-tea.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "山霧中的台灣風格茶園",
+      "quiet_area_zh": "左上霧面天空",
+      "dimensions": [
+        1600,
+        1200
+      ],
+      "license": "AI-generated; no third-party stock license asserted",
+      "credit": "AI-generated"
+    },
+    {
+      "file": "place-sea.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "晨光海岸與岩石",
+      "quiet_area_zh": "上方天空，仍需暗幕",
+      "dimensions": [
+        1600,
+        1200
+      ],
+      "license": "AI-generated; no third-party stock license asserted",
+      "credit": "AI-generated"
+    },
+    {
+      "file": "place-scallion.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "暗桌面上的新鮮青蔥",
+      "quiet_area_zh": "左側暗桌面",
+      "dimensions": [
+        1600,
+        1200
+      ],
+      "license": "AI-generated; no third-party stock license asserted",
+      "credit": "AI-generated"
+    },
+    {
+      "file": "place-fruit.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "暗桌面上的芒果與鳳梨",
+      "quiet_area_zh": "左上暗桌面",
+      "dimensions": [
+        1600,
+        1200
+      ],
+      "license": "AI-generated; no third-party stock license asserted",
+      "credit": "AI-generated"
+    },
+    {
+      "file": "sandwich-cut.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "深色背景上的精緻吐司三明治近距離切面",
+      "quiet_area_zh": "左側暗部",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "license": "AI-generated; no third-party stock license asserted",
+      "credit": "AI-generated"
+    },
+    {
+      "file": "dish-bread.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "紅藜酸種、發酵奶油與龍眼蜜",
+      "quiet_area_zh": "上方暗桌面",
+      "dimensions": [
+        1600,
+        2000
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use the input image as a strict photographic series reference for the identical dark brown table, off-white handmade plate, camera angle, warm right side light and color grade. Create a NEW single 1600x2000 portrait editorial fine dining photograph showing: Torn red-quinoa sourdough, airy crumb with tiny red quinoa grains, cultured butter quenelle and tiny bowl of golden honey. Quiet dark upper third, food lower center, restrained two-star presentation, real texture, no text logos watermarks or recognizable faces."
+    },
+    {
+      "file": "dish-lobster.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "龍蝦、美國醬與櫻花蝦",
+      "quiet_area_zh": "上方暗桌面",
+      "dimensions": [
+        1600,
+        2000
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use the input image as a strict photographic series reference for the identical dark brown table, off-white handmade plate, camera angle, warm right side light and color grade. Create a NEW single 1600x2000 portrait editorial fine dining photograph showing: Refined cooked lobster tail medallions with glossy sauce americaine and tiny sakura shrimp garnish, modest elegant portion. Quiet dark upper third, food lower center, restrained two-star presentation, real texture, no text logos watermarks or recognizable faces."
+    },
+    {
+      "file": "dish-pineapple.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "炙烤冬蜜鳳梨與優格冰",
+      "quiet_area_zh": "上方暗桌面",
+      "dimensions": [
+        1600,
+        2000
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use the input image as a strict photographic series reference for the identical dark brown table, off-white handmade plate, camera angle, warm right side light and color grade. Create a NEW single 1600x2000 portrait editorial fine dining photograph showing: Charred winter pineapple with a white yogurt ice quenelle and subtle peppery garnish, restrained pre-dessert. Quiet dark upper third, food lower center, restrained two-star presentation, real texture, no text logos watermarks or recognizable faces."
+    },
+    {
+      "file": "dish-tea.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "巧克力、花生瑪德蓮、焦糖與奶茶",
+      "quiet_area_zh": "上方暗桌面",
+      "dimensions": [
+        1600,
+        2000
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use the input image as a strict photographic series reference for the identical dark brown table, off-white handmade plate, camera angle, warm right side light and color grade. Create a NEW single 1600x2000 portrait editorial fine dining photograph showing: Precisely three petits fours: a chocolate bonbon, a small golden shell-shaped madeleine, and a neat amber caramel cube, beside a small porcelain cup of milk tea. Quiet dark upper third, food lower center, restrained two-star presentation, real texture, no text logos watermarks or recognizable faces."
+    },
+    {
+      "file": "sandwich-hands.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "無臉雙手在餐桌切開精緻吐司三明治",
+      "quiet_area_zh": "上方深色留白；sandwich-hands 上方有手部，不宜疊字",
+      "dimensions": [
+        1600,
+        2000
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use the input image as a strict photographic series reference for the identical dark brown table, off-white handmade plate, camera angle, warm right side light and color grade. Create a NEW single 1600x2000 portrait editorial fine dining photograph showing: Two anatomically correct chef hands cutting a small refined rectangular toast sandwich at the table with a knife. No face. Same elegant sandwich and plate, not burger. Quiet dark upper third, food lower center, restrained two-star presentation, real texture, no text logos watermarks or recognizable faces."
+    },
+    {
+      "file": "layer/milk-top.webp",
+      "source": "Built-in image_gen; local blue-screen alpha extraction and edge despill",
+      "ai_generated": true,
+      "description": "milk-top isolated straight-side photographic cutout",
+      "dimensions": [
+        1200,
+        190
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. A single isolated sandwich ingredient, warm editorial food photography. STRICT STRAIGHT SIDE VIEW, camera level with the ingredient, horizontal flat bottom, front edge parallel to frame; no visible top plane, no perspective tilt. A WIDE SHALLOW horizontal layer spanning 90 percent of image width, the exact horizontal footprint of a square toast slice, centered. Consistent soft warm side light from the RIGHT. Flat perfectly uniform vivid BLUE (#0000ff) background for local chroma-key extraction; no cast shadow, no floor, no plate, no props, no text or logos, no paper edge, no baked shadow. Realistic delicate restaurant food texture. Only one ingredient, NOT a complete sandwich. Subject: one thin square slice of golden toasted milk bread, fine open crumb, a refined 190-pixel high side profile; not a bun"
+    },
+    {
+      "file": "layer/milk-bottom.webp",
+      "source": "Built-in image_gen; local blue-screen alpha extraction and edge despill",
+      "ai_generated": true,
+      "description": "milk-bottom isolated straight-side photographic cutout",
+      "dimensions": [
+        1200,
+        180
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. A SINGLE isolated sandwich ingredient, warm real food photography. STRICT STRAIGHT SIDE VIEW, camera exactly level, horizontal flat bottom, front edge parallel to frame; NO visible top plane, no perspective tilt. WIDE SHALLOW horizontal layer, same footprint as square toast, 90 percent image width. Warm soft side light from RIGHT. Perfectly uniform vivid BLUE (#0000ff) background for local chroma-key extraction; no cast shadow, floor, plate, props, text, logos or paper edge. Only one ingredient, NOT complete sandwich. Subject: one thin square slice of golden milk toast, flat untoasted soft underside, delicate open white crumb and thin golden crust. Side profile 190px tall when 1080px wide, not bun."
+    },
+    {
+      "file": "layer/sour-top.webp",
+      "source": "Built-in image_gen; local blue-screen alpha extraction and edge despill",
+      "ai_generated": true,
+      "description": "sour-top isolated straight-side photographic cutout",
+      "dimensions": [
+        1200,
+        190
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. A single isolated sandwich ingredient, warm editorial food photography. STRICT STRAIGHT SIDE VIEW, camera level with the ingredient, horizontal flat bottom, front edge parallel to frame; no visible top plane, no perspective tilt. A WIDE SHALLOW horizontal layer spanning 90 percent of image width, the exact horizontal footprint of a square toast slice, centered. Consistent soft warm side light from the RIGHT. Flat perfectly uniform vivid BLUE (#0000ff) background for local chroma-key extraction; no cast shadow, no floor, no plate, no props, no text or logos, no paper edge, no baked shadow. Realistic delicate restaurant food texture. Only one ingredient, NOT a complete sandwich. Subject: one thin square slice of toasted sourdough bread with open airy crumb, fine brown crust, a refined 190-pixel high side profile; not a bun"
+    },
+    {
+      "file": "layer/sour-bottom.webp",
+      "source": "Built-in image_gen; local blue-screen alpha extraction and edge despill",
+      "ai_generated": true,
+      "description": "sour-bottom isolated straight-side photographic cutout",
+      "dimensions": [
+        1200,
+        180
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. A SINGLE isolated sandwich ingredient, warm real food photography. STRICT STRAIGHT SIDE VIEW, camera exactly level, horizontal flat bottom, front edge parallel to frame; NO visible top plane, no perspective tilt. WIDE SHALLOW horizontal layer, same footprint as square toast, 90 percent image width. Warm soft side light from RIGHT. Perfectly uniform vivid BLUE (#0000ff) background for local chroma-key extraction; no cast shadow, floor, plate, props, text, logos or paper edge. Only one ingredient, NOT complete sandwich. Subject: one thin square slice of sourdough toast with airy open crumb and thin brown crust, flat underside. Side profile 190px tall when 1080px wide, not bun."
+    },
+    {
+      "file": "layer/scallion-top.webp",
+      "source": "Built-in image_gen; local blue-screen alpha extraction and edge despill",
+      "ai_generated": true,
+      "description": "scallion-top isolated straight-side photographic cutout",
+      "dimensions": [
+        1200,
+        190
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. A single isolated sandwich ingredient, warm editorial food photography. STRICT STRAIGHT SIDE VIEW, camera level with the ingredient, horizontal flat bottom, front edge parallel to frame; no visible top plane, no perspective tilt. A WIDE SHALLOW horizontal layer spanning 90 percent of image width, the exact horizontal footprint of a square toast slice, centered. Consistent soft warm side light from the RIGHT. Flat perfectly uniform vivid BLUE (#0000ff) background for local chroma-key extraction; no cast shadow, no floor, no plate, no props, no text or logos, no paper edge, no baked shadow. Realistic delicate restaurant food texture. Only one ingredient, NOT a complete sandwich. Subject: one thin square slice of scallion milk toast with tiny green scallion flecks in the fine crumb, golden toast crust, refined 190-pixel high side profile; not bun"
+    },
+    {
+      "file": "layer/scallion-bottom.webp",
+      "source": "Built-in image_gen; local blue-screen alpha extraction and edge despill",
+      "ai_generated": true,
+      "description": "scallion-bottom isolated straight-side photographic cutout",
+      "dimensions": [
+        1200,
+        180
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. A SINGLE isolated sandwich ingredient, warm real food photography. STRICT STRAIGHT SIDE VIEW, camera exactly level, horizontal flat bottom, front edge parallel to frame; NO visible top plane, no perspective tilt. WIDE SHALLOW horizontal layer, same footprint as square toast, 90 percent image width. Warm soft side light from RIGHT. Perfectly uniform vivid BLUE (#0000ff) background for local chroma-key extraction; no cast shadow, floor, plate, props, text, logos or paper edge. Only one ingredient, NOT complete sandwich. Subject: one thin square slice of scallion milk toast, tiny green scallion flecks in delicate crumb, golden crust, flat underside. Side profile 190px tall when 1080px wide, not bun."
+    },
+    {
+      "file": "layer/beef.webp",
+      "source": "Built-in image_gen; local blue-screen alpha extraction and edge despill",
+      "ai_generated": true,
+      "description": "beef isolated straight-side photographic cutout",
+      "dimensions": [
+        1200,
+        135
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. ONE isolated sandwich ingredient on perfectly uniform vivid BLUE (#0000ff) backdrop for chroma key. STRICT straight SIDE VIEW camera at ingredient level, horizontal flat bottom, front edge parallel frame, NO visible top plane, no tilt. A thin WIDE horizontal layer spread the exact footprint of a square toast slice, occupying 90 percent width. Warm soft right side light, real refined culinary texture. No plate floor cast shadows props text logos paper edge. Not a complete sandwich. Ingredient: Several delicate folds of thinly sliced rare roast beef, rosy red center, browned edges, arranged as ONE evenly wide thin sandwich filling layer, not steak."
+    },
+    {
+      "file": "layer/duck.webp",
+      "source": "Built-in image_gen; local blue-screen alpha extraction and edge despill",
+      "ai_generated": true,
+      "description": "duck isolated straight-side photographic cutout",
+      "dimensions": [
+        1200,
+        125
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. ONE isolated sandwich ingredient on perfectly uniform vivid BLUE (#0000ff) backdrop for chroma key. STRICT straight SIDE VIEW camera at ingredient level, horizontal flat bottom, front edge parallel frame, NO visible top plane, no tilt. A thin WIDE horizontal layer spread the exact footprint of a square toast slice, occupying 90 percent width. Warm soft right side light, real refined culinary texture. No plate floor cast shadows props text logos paper edge. Not a complete sandwich. Ingredient: Thin overlapping rosy roast duck breast slices with a thin crisp brown skin edge, ONE evenly wide thin sandwich filling layer."
+    },
+    {
+      "file": "layer/lobster.webp",
+      "source": "Built-in image_gen; local blue-screen alpha extraction and edge despill",
+      "ai_generated": true,
+      "description": "lobster isolated straight-side photographic cutout",
+      "dimensions": [
+        1200,
+        130
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. ONE isolated sandwich ingredient on perfectly uniform vivid BLUE (#0000ff) backdrop for chroma key. STRICT straight SIDE VIEW camera at ingredient level, horizontal flat bottom, front edge parallel frame, NO visible top plane, no tilt. A thin WIDE horizontal layer spread the exact footprint of a square toast slice, occupying 90 percent width. Warm soft right side light, real refined culinary texture. No plate floor cast shadows props text logos paper edge. Not a complete sandwich. Ingredient: Pieces of tender cooked white and coral lobster meat, evenly distributed in ONE shallow horizontal sandwich layer, no shell or claws."
+    },
+    {
+      "file": "layer/mushroom.webp",
+      "source": "Built-in image_gen; local blue-screen alpha extraction and edge despill",
+      "ai_generated": true,
+      "description": "mushroom isolated straight-side photographic cutout",
+      "dimensions": [
+        1200,
+        105
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. ONE isolated sandwich ingredient on perfectly uniform vivid BLUE (#0000ff) backdrop for chroma key. STRICT straight SIDE VIEW camera at ingredient level, horizontal flat bottom, front edge parallel frame, NO visible top plane, no tilt. A thin WIDE horizontal layer spread the exact footprint of a square toast slice, occupying 90 percent width. Warm soft right side light, real refined culinary texture. No plate floor cast shadows props text logos paper edge. Not a complete sandwich. Ingredient: Thin grilled shiitake mushroom slices, rich dark brown and lightly glazed, arranged as ONE even thin horizontal layer, not a pile."
+    },
+    {
+      "file": "layer/milkcheese.webp",
+      "source": "Built-in image_gen; local blue-screen alpha extraction and edge despill",
+      "ai_generated": true,
+      "description": "milkcheese isolated straight-side photographic cutout",
+      "dimensions": [
+        1200,
+        50
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. ONE isolated sandwich ingredient on perfectly uniform vivid BLUE (#0000ff) backdrop for chroma key. STRICT straight SIDE VIEW camera at ingredient level, horizontal flat bottom, front edge parallel frame, NO visible top plane, no tilt. A thin WIDE horizontal layer spread the exact footprint of a square toast slice, occupying 90 percent width. Warm soft right side light, real refined culinary texture. No plate floor cast shadows props text logos paper edge. Not a complete sandwich. Ingredient: One thin melted ivory milk cheese slice, smooth supple horizontal layer with subtle soft draping edges, not flowing drips."
+    },
+    {
+      "file": "layer/furu.webp",
+      "source": "Built-in image_gen; local blue-screen alpha extraction and edge despill",
+      "ai_generated": true,
+      "description": "furu isolated straight-side photographic cutout",
+      "dimensions": [
+        1200,
+        27
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. ONE isolated sandwich ingredient on perfectly uniform vivid BLUE (#0000ff) backdrop for chroma key. STRICT straight SIDE VIEW camera at ingredient level, horizontal flat bottom, front edge parallel frame, NO visible top plane, no tilt. A thin WIDE horizontal layer spread the exact footprint of a square toast slice, occupying 90 percent width. Warm soft right side light, real refined culinary texture. No plate floor cast shadows props text logos paper edge. Not a complete sandwich. Ingredient: One very thin smooth cream colored fermented tofu butter spread layer, a flat narrow ribbon with softly uneven creamy edge, no bread under it."
+    },
+    {
+      "file": "layer/lettuce.webp",
+      "source": "Built-in image_gen; local blue-screen alpha extraction and edge despill",
+      "ai_generated": true,
+      "description": "lettuce isolated straight-side photographic cutout",
+      "dimensions": [
+        1200,
+        75
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. ONE isolated sandwich ingredient on perfectly uniform vivid BLUE (#0000ff) backdrop for chroma key. STRICT straight SIDE VIEW camera at ingredient level, horizontal flat bottom, front edge parallel frame, NO visible top plane, no tilt. A thin WIDE horizontal layer spread exact footprint of square toast slice, occupying 90 percent width. Warm soft right side light, real refined culinary texture. No plate floor cast shadows props text logos paper edge. Not a complete sandwich. Ingredient: One low delicate ruffled butter lettuce layer, muted fresh natural green, gently folded but flattened to thin sandwich layer, not a head or whole vertical leaf."
+    },
+    {
+      "file": "layer/tomato.webp",
+      "source": "Built-in image_gen; local blue-screen alpha extraction and edge despill",
+      "ai_generated": true,
+      "description": "tomato isolated straight-side photographic cutout",
+      "dimensions": [
+        1200,
+        65
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. ONE isolated sandwich ingredient on perfectly uniform vivid BLUE (#0000ff) backdrop for chroma key. STRICT straight SIDE VIEW camera at ingredient level, horizontal flat bottom, front edge parallel frame, NO visible top plane, no tilt. A thin WIDE horizontal layer spread exact footprint of square toast slice, occupying 90 percent width. Warm soft right side light, real refined culinary texture. No plate floor cast shadows props text logos paper edge. Not a complete sandwich. Ingredient: Two or three thin ripe tomato slices overlapping into ONE very shallow straight horizontal layer, red flesh and translucent seed details visible from edge."
+    },
+    {
+      "file": "layer/pickle.webp",
+      "source": "Built-in image_gen; local blue-screen alpha extraction and edge despill",
+      "ai_generated": true,
+      "description": "pickle isolated straight-side photographic cutout",
+      "dimensions": [
+        1200,
+        42
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. ONE isolated sandwich ingredient on perfectly uniform vivid BLUE (#0000ff) backdrop for chroma key. STRICT straight SIDE VIEW camera at ingredient level, horizontal flat bottom, front edge parallel frame, NO visible top plane, no tilt. A thin WIDE horizontal layer spread exact footprint of square toast slice, occupying 90 percent width. Warm soft right side light, real refined culinary texture. No plate floor cast shadows props text logos paper edge. Not a complete sandwich. Ingredient: Thin cucumber pickle slices overlapping into ONE very shallow long horizontal layer, muted olive green, no jar."
+    },
+    {
+      "file": "layer/pineapple.webp",
+      "source": "Built-in image_gen; local blue-screen alpha extraction and edge despill",
+      "ai_generated": true,
+      "description": "pineapple isolated straight-side photographic cutout",
+      "dimensions": [
+        1200,
+        65
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. ONE isolated sandwich ingredient on perfectly uniform vivid BLUE (#0000ff) backdrop for chroma key. STRICT straight SIDE VIEW camera at ingredient level, horizontal flat bottom, front edge parallel frame, NO visible top plane, no tilt. A thin WIDE horizontal layer spread exact footprint of square toast slice, occupying 90 percent width. Warm soft right side light, real refined culinary texture. No plate floor cast shadows props text logos paper edge. Not a complete sandwich. Ingredient: Thin charred pineapple slices arranged into ONE horizontal layer, golden pale yellow with dark grill marks, not a tall wedge."
+    },
+    {
+      "file": "layer/scal.webp",
+      "source": "Built-in image_gen; local blue-screen alpha extraction and edge despill",
+      "ai_generated": true,
+      "description": "scal isolated straight-side photographic cutout",
+      "dimensions": [
+        1200,
+        33
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. ONE isolated sandwich ingredient on perfectly uniform vivid BLUE (#0000ff) backdrop for chroma key. STRICT straight SIDE VIEW camera at ingredient level, horizontal flat bottom, front edge parallel frame, NO visible top plane, no tilt. A thin WIDE horizontal layer spread exact footprint of square toast slice, occupying 90 percent width. Warm soft right side light, real refined culinary texture. No plate floor cast shadows props text logos paper edge. Not a complete sandwich. Ingredient: Very fine sliced scallion green and white rings arranged into ONE delicate flat horizontal sprinkle layer, no whole stalks."
+    },
+    {
+      "file": "layer/kumquat.webp",
+      "source": "Built-in image_gen; local blue-screen alpha extraction and edge despill",
+      "ai_generated": true,
+      "description": "kumquat isolated straight-side photographic cutout",
+      "dimensions": [
+        1200,
+        25
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. ONE isolated sandwich ingredient on perfectly uniform vivid BLUE (#0000ff) backdrop for chroma key. STRICT straight SIDE VIEW camera at ingredient level, horizontal flat bottom, front edge parallel frame, NO visible top plane, no tilt. A thin WIDE horizontal layer spread exact footprint of square toast slice, occupying 90 percent width. Warm soft right side light, real refined culinary texture. No plate floor cast shadows props text logos paper edge. Not a complete sandwich. Ingredient: An extremely thin flat amber kumquat mustard spread ribbon, delicate glossy sheen and fine mustard seed texture, not a bowl, no bread under it."
+    },
+    {
+      "file": "layer/maqaw.webp",
+      "source": "Built-in image_gen; local blue-screen alpha extraction and edge despill",
+      "ai_generated": true,
+      "description": "maqaw isolated straight-side photographic cutout",
+      "dimensions": [
+        1200,
+        25
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. ONE isolated sandwich ingredient on perfectly uniform vivid BLUE (#0000ff) backdrop for chroma key. STRICT straight SIDE VIEW camera at ingredient level, horizontal flat bottom, front edge parallel frame, NO visible top plane, no tilt. A thin WIDE horizontal layer spread exact footprint of square toast slice, occupying 90 percent width. Warm soft right side light, real refined culinary texture. No plate floor cast shadows props text logos paper edge. Not a complete sandwich. Ingredient: An extremely thin flat pale ivory mayonnaise spread ribbon with tiny maqaw pepper specks, delicate glossy sheen, not a bowl, no bread under it."
+    },
+    {
+      "file": "layer/roe.webp",
+      "source": "Built-in image_gen; local blue-screen alpha extraction and edge despill",
+      "ai_generated": true,
+      "description": "roe isolated straight-side photographic cutout",
+      "dimensions": [
+        1200,
+        48
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. ONE isolated sandwich ingredient on perfectly uniform vivid BLUE (#0000ff) backdrop for chroma key. STRICT straight SIDE VIEW camera at ingredient level, horizontal flat bottom, front edge parallel frame, NO visible top plane, no tilt. A thin WIDE horizontal layer spread exact footprint of square toast slice, occupying 90 percent width. Warm soft right side light, real refined culinary texture. No plate floor cast shadows props text logos paper edge. Not a complete sandwich. Ingredient: Several thin slices of seared mullet roe, amber-orange and brown seared edges, overlapped into ONE very shallow horizontal layer."
+    },
+    {
+      "file": "layer/uni.webp",
+      "source": "Built-in image_gen; local blue-screen alpha extraction and edge despill",
+      "ai_generated": true,
+      "description": "uni isolated straight-side photographic cutout",
+      "dimensions": [
+        1200,
+        75
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. ONE isolated sandwich ingredient on perfectly uniform vivid BLUE (#0000ff) backdrop for chroma key. STRICT straight SIDE VIEW camera at ingredient level, horizontal flat bottom, front edge parallel frame, NO visible top plane, no tilt. A thin WIDE horizontal layer spread exact footprint of square toast slice, occupying 90 percent width. Warm soft right side light, real refined culinary texture. No plate floor cast shadows props text logos paper edge. Not a complete sandwich. Ingredient: Small lobes of golden orange fresh sea urchin evenly arranged into ONE very shallow horizontal sandwich layer, natural delicate texture."
+    },
+    {
+      "file": "layer/caviar.webp",
+      "source": "Built-in image_gen; local blue-screen alpha extraction and edge despill",
+      "ai_generated": true,
+      "description": "caviar isolated straight-side photographic cutout",
+      "dimensions": [
+        1200,
+        40
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. ONE isolated sandwich ingredient on perfectly uniform vivid BLUE (#0000ff) backdrop for chroma key. STRICT straight SIDE VIEW camera at ingredient level, horizontal flat bottom, front edge parallel frame, NO visible top plane, no tilt. A thin WIDE horizontal layer spread exact footprint of square toast slice, occupying 90 percent width. Warm soft right side light, real refined culinary texture. No plate floor cast shadows props text logos paper edge. Not a complete sandwich. Ingredient: Tiny black glossy caviar pearls arranged into ONE thin even flat horizontal sandwich layer, no spoon, no bowl."
+    },
+    {
+      "file": "plate.webp",
+      "source": "Built-in image_gen; local blue-screen alpha extraction and edge despill",
+      "ai_generated": true,
+      "description": "plate isolated straight-side photographic cutout",
+      "dimensions": [
+        1800,
+        155
+      ],
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. A SINGLE isolated sandwich ingredient, warm real food photography. STRICT STRAIGHT SIDE VIEW, camera exactly level, horizontal flat bottom, front edge parallel to frame; NO visible top plane, no perspective tilt. WIDE SHALLOW horizontal layer, same footprint as square toast, 90 percent image width. Warm soft side light from RIGHT. Perfectly uniform vivid BLUE (#0000ff) background for local chroma-key extraction; no cast shadow, floor, plate, props, text, logos or paper edge. Only one ingredient, NOT complete sandwich. Subject: One EMPTY handmade warm off-white porcelain dinner plate, perfectly symmetrical from straight side view at rim level. An extremely shallow long ellipse, 1800px wide and about 170px high, subtle irregular artisanal rim, NO food. No visible top surface. No shadows."
+    },
+    {
+      "file": "scene/breakfast.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "05:30 半開鐵門、煎台蒸氣與暖燈的早餐店",
+      "quiet_area_zh": "左側約 45% 安靜暗部，事件集中右側",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "bytes": 75258,
+      "webp_quality": 78,
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. One cinematic editorial photograph of everyday Taiwan, landscape 2000x1300. A fine dining house commissioned this poetic specific scene. Film-like rich blacks, natural realistic texture, subtle grain, restrained deep shadow, believable light for the stated hour. CRITICAL composition: entire LEFT 45 percent is quiet dark negative space with no people, highlights, text or salient objects; all narrative interest and light in RIGHT 55 percent. No readable faces (backs, silhouettes or hands only), no readable signs, no words, no logos or real company livery. Not illustration, not tourist postcard. Scene: 05:30 blue dawn. An everyday Taiwanese breakfast shop with steel roller shutter half raised, griddle steam rising on the RIGHT, one warm tungsten bulb. Quiet intimate opening ritual, stainless steel counter, no readable signs."
+    },
+    {
+      "file": "scene/harbor.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "06:40 冷藍與初金光中的漁港收網",
+      "quiet_area_zh": "左側約 45% 安靜暗部，事件集中右側",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "bytes": 123334,
+      "webp_quality": 78,
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. One cinematic editorial photograph of everyday Taiwan, landscape 2000x1300. A fine dining house commissioned this poetic specific scene. Film-like rich blacks, natural realistic texture, subtle grain, restrained deep shadow, believable light for the stated hour. CRITICAL composition: entire LEFT 45 percent is quiet dark negative space with no people, highlights, text or salient objects; all narrative interest and light in RIGHT 55 percent. No readable faces (backs, silhouettes or hands only), no readable signs, no words, no logos or real company livery. Not illustration, not tourist postcard. Scene: 06:40. A small Taiwanese fishing harbor in cold blue and first gold, fishing nets being hauled by anonymous backlit backs on RIGHT, small plain fishing boat, damp rope, no logos or vessel names."
+    },
+    {
+      "file": "scene/bakery.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "09:10 出爐麵包與光束中的麵粉",
+      "quiet_area_zh": "左側約 45% 安靜暗部，事件集中右側",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "bytes": 85838,
+      "webp_quality": 78,
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. One cinematic editorial photograph of everyday Taiwan, landscape 2000x1300. A fine dining house commissioned this poetic specific scene. Film-like rich blacks, natural realistic texture, subtle grain, restrained deep shadow, believable light for the stated hour. CRITICAL composition: entire LEFT 45 percent is quiet dark negative space with no people, highlights, text or salient objects; all narrative interest and light in RIGHT 55 percent. No readable faces (backs, silhouettes or hands only), no readable signs, no words, no logos or real company livery. Not illustration, not tourist postcard. Scene: 09:10. An everyday Taiwanese artisan bakery, loaves just pulled from an oven on RIGHT, flour suspended in a narrow morning sunbeam, baker hands only. Quiet flour-dusted working detail, not a luxury cafe."
+    },
+    {
+      "file": "scene/noon.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "11:00 榕樹陰影外的熾熱稻田",
+      "quiet_area_zh": "左側約 45% 安靜暗部，事件集中右側",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "bytes": 169186,
+      "webp_quality": 78,
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. One cinematic editorial photograph of everyday Taiwan, landscape 2000x1300. A fine dining house commissioned this poetic specific scene. Film-like rich blacks, natural realistic texture, subtle grain, restrained deep shadow, believable light for the stated hour. CRITICAL composition: entire LEFT 45 percent is quiet dark negative space with no people, highlights, text or salient objects; all narrative interest and light in RIGHT 55 percent. No readable faces (backs, silhouettes or hands only), no readable signs, no words, no logos or real company livery. Not illustration, not tourist postcard. Scene: 11:00. Taiwanese rice field and large banyan under white-hot midday light and heat haze on RIGHT. View from deep cool shade of a rural shelter on LEFT. Strong believable contrast, no tourist landmarks, no people."
+    },
+    {
+      "file": "scene/nap.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "12:40 窗簾與吊扇下全班午睡，只有後腦",
+      "quiet_area_zh": "左側約 45% 安靜暗部，事件集中右側",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "bytes": 89858,
+      "webp_quality": 78,
+      "credit": "AI-generated",
+      "generation_prompt": "Edit only the lighting on the LEFT 45 percent of this classroom photograph: deepen that entire empty wall and ceiling into near-black shadow for large white headline, while keeping believable midday sun on the curtains and sleeping children on RIGHT unchanged. Preserve composition, all children shown only from back with no faces, the desks, one ceiling fan, warm film grade and realistic texture. No new objects, text or logos. The left must be quietly dark from edge to 45 percent, not a flat graphic rectangle; natural shadow falloff at center. Landscape 2000x1300."
+    },
+    {
+      "file": "scene/storm.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "15:20 騎樓、機車與午後急雨",
+      "quiet_area_zh": "左側約 45% 安靜暗部，事件集中右側",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "bytes": 140680,
+      "webp_quality": 78,
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. One cinematic editorial photograph of everyday Taiwan, landscape 2000x1300. Fine dining house commissioned, poetic specific ordinary life. Film-like rich blacks, natural tactile texture, subtle grain and deep shadow, believable hour-specific light. CRITICAL: LEFT 45 percent quiet and fairly DARK negative space for large white headline, no highlights or people there; all narrative interest and light in RIGHT 55 percent. No readable faces, no readable signs, no words, logos or real company liveries. Not illustration or tourist postcard. Scene: 15:20. Sudden heavy summer thunderstorm on a narrow Taipei residential lane. Parked anonymous scooters under a covered arcade on RIGHT, rain bouncing from wet pavement, blue gray sky light and one warm doorway. LEFT dark arcade wall, no readable license plates."
+    },
+    {
+      "file": "scene/sunset.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "17:50 河口落日與單車剪影",
+      "quiet_area_zh": "左側約 45% 安靜暗部，事件集中右側",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "bytes": 62536,
+      "webp_quality": 78,
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. One cinematic editorial photograph of everyday Taiwan, landscape 2000x1300. Fine dining house commissioned, poetic specific ordinary life. Film-like rich blacks, natural tactile texture, subtle grain and deep shadow, believable hour-specific light. CRITICAL: LEFT 45 percent quiet and fairly DARK negative space for large white headline, no highlights or people there; all narrative interest and light in RIGHT 55 percent. No readable faces, no readable signs, no words, logos or real company liveries. Not illustration or tourist postcard. Scene: 17:50. A wide Taiwanese river mouth at sunset, the low sun exactly touching horizon on RIGHT, a bicycle rider silhouette far right on embankment, broad deep shadow and quiet dark river on LEFT. Realistic subdued gold, not oversaturated postcard."
+    },
+    {
+      "file": "scene/truck.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "19:00 無品牌黃垃圾車與背對鏡頭等候的鄰居",
+      "quiet_area_zh": "左側約 45% 安靜暗部，事件集中右側",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "bytes": 131378,
+      "webp_quality": 78,
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. One cinematic editorial photograph of everyday Taiwan, landscape 2000x1300. Fine dining house commissioned, poetic specific ordinary life. Film-like rich blacks, natural tactile texture, subtle grain and deep shadow, believable hour-specific light. CRITICAL: LEFT 45 percent quiet and fairly DARK negative space for large white headline, no highlights or people there; all narrative interest and light in RIGHT 55 percent. No readable faces, no readable signs, no words, logos or real company liveries. Not illustration or tourist postcard. Scene: 19:00. Generic plain yellow garbage truck on RIGHT in a narrow Taiwanese lane at dusk, amber rotating beacon warmly lighting nearby wall. A few neighbors waiting with tied rubbish bags, shown strictly from behind with no faces, affectionate ordinary community moment, tender and faintly funny. No truck text or markings. LEFT dark blank lane wall."
+    },
+    {
+      "file": "scene/yours.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "21:00 水塔屋頂、一扇亮窗與一顆星",
+      "quiet_area_zh": "左側約 45% 安靜暗部，事件集中右側",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "bytes": 82992,
+      "webp_quality": 78,
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. One cinematic editorial photograph of everyday Taiwan, landscape 2000x1300. Fine dining house commissioned, poetic specific ordinary life. Film-like rich blacks, natural tactile texture, subtle grain and deep shadow, believable hour-specific light. CRITICAL: LEFT 45 percent quiet and fairly DARK negative space for large white headline, no highlights or people there; narrative interest and light in RIGHT 55 percent. No readable faces, no readable signs, no words, logos or real company liveries. Not illustration or tourist postcard. Scene: 21:00. Ordinary Taiwanese rooftops with cylindrical metal water tanks, ONE lone warm lit apartment window on RIGHT, one first small star above the rooftops on RIGHT, deep blue-black night sky. Quiet solitude, believable dense low urban roofscape, no skyline landmark."
+    },
+    {
+      "file": "scene/market.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "20:30 夜市炭火、煙與吊燈",
+      "quiet_area_zh": "左側約 45% 安靜暗部，事件集中右側",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "bytes": 98876,
+      "webp_quality": 78,
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. One cinematic editorial photograph of everyday Taiwan, landscape 2000x1300. Fine dining house commissioned, poetic specific ordinary life. Film-like rich blacks, natural tactile texture, subtle grain and deep shadow, believable hour-specific light. CRITICAL: LEFT 45 percent quiet and fairly DARK negative space for large white headline, no highlights or people there; narrative interest and light in RIGHT 55 percent. No readable faces, no readable signs, no words, logos or real company liveries. Not illustration or tourist postcard. Scene: 20:30. A small Taiwanese night market charcoal food stall on RIGHT, glowing embers and rising smoke under hanging tungsten bulbs, cook's hands only and silhouettes from behind. Close poetic working detail, no signs, no menu boards, no readable packaging. LEFT dark empty awning."
+    },
+    {
+      "file": "scene/temple.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "21:30 廟埕的紅炮紙、煙與燈籠",
+      "quiet_area_zh": "左側約 45% 安靜暗部，事件集中右側",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "bytes": 145576,
+      "webp_quality": 78,
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. One cinematic editorial photograph of everyday Taiwan, landscape 2000x1300. Fine dining house commissioned, poetic specific ordinary life. Film-like rich blacks, natural tactile texture, subtle grain and deep shadow, believable hour-specific light. CRITICAL: LEFT 45 percent quiet and fairly DARK negative space for large white headline, no highlights or people there; narrative interest and light in RIGHT 55 percent. No readable faces, no readable signs, no words, logos or real company liveries. Not illustration or tourist postcard. Scene: 21:30. Taiwanese neighborhood temple forecourt on RIGHT, red firecracker paper scattered on stone, a thin veil of smoke and warm red lanterns, no people or legible inscriptions. Deep dark foreground on LEFT. Quiet after the celebration, not spectacular festival."
+    },
+    {
+      "file": "scene/table.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "22:10 食罩下留好的晚飯與空椅",
+      "quiet_area_zh": "左側約 45% 安靜暗部，事件集中右側",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "bytes": 75230,
+      "webp_quality": 78,
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. One cinematic editorial photograph of everyday Taiwan, landscape 2000x1300. Fine dining house commissioned, poetic specific ordinary life. Film-like rich blacks, natural tactile texture, subtle grain and deep shadow, believable hour-specific light. CRITICAL: LEFT 45 percent quiet and fairly DARK negative space for large white headline, no highlights or people there; narrative interest and light in RIGHT 55 percent. No readable faces, no readable signs, no words, logos or real company liveries. Not illustration or tourist postcard. Scene: 22:10. Modest Taiwanese home dinner table on RIGHT under exactly one warm hanging lamp, several everyday dishes covered together by a domed mesh food cover, ONE empty chair waiting at table. Tender sense someone kept dinner warm. No people. LEFT deep dark home interior."
+    },
+    {
+      "file": "scene/store.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "23:58 無品牌超商、空街與濕地反光",
+      "quiet_area_zh": "左側約 45% 安靜暗部，事件集中右側",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "bytes": 140198,
+      "webp_quality": 78,
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural. Cinematic editorial photograph, Taiwan at 23:58, 2000x1300 landscape. An UNBRANDED tiny convenience store on RIGHT glowing neutral white onto an empty street corner, wet asphalt reflections, glass windows with ordinary indistinct shelves, no people. No colored chain-store stripes, no signage text, no logos, no readable packaging. Rich film-like blacks and restrained subtle grain. LEFT 45 percent is quiet nearly black blank wall and dark street, all white light and subject RIGHT. Believable Taiwanese ordinary tiled building and scooter-free empty corner, poetic late night."
+    },
+    {
+      "file": "scene/toast-day.webp",
+      "source": "Built-in image_gen",
+      "ai_generated": true,
+      "description_zh": "冷晨與暖夜照亮兩片直立吐司，中央一道發光縫隙",
+      "quiet_area_zh": "左側約 45% 安靜暗部，事件集中右側",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "bytes": 107376,
+      "webp_quality": 78,
+      "credit": "AI-generated",
+      "generation_prompt": "Use case: photorealistic-natural with subtle surreal editorial concept. Landscape 2000x1300 photograph on a dark brown-black table. TWO thin refined square toast slices STANDING UPRIGHT next to each other, both located in RIGHT 55 percent. Left slice illuminated by cold blue dawn window light, right slice by warm amber nighttime lamplight. A slim luminous golden gap BETWEEN the two slices, as if one whole day is contained there. Bread real with delicate toasted crumb and thin golden crust, NOT burger bun, NOT illustration. Elegant fine dining poster photograph, deep rich film blacks, tactile detail, physically believable standing toast, no text logos props or people. LEFT 45 percent empty dark negative space for large white headline."
+    },
+    {
+      "file": "bside/storefront.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "bytes": 111308,
+      "webp_quality": 78,
+      "generation_prompt": "Photorealistic cinematic editorial photography for a refined late-night restaurant. 1950s-70s Western jazz club mood in an Asian city, tungsten light, deep blacks, warm brass, oxblood, subtle real film grain. No real brands, readable signs other than explicitly requested, recognizable faces or real album artwork.  One 2000x1300 photograph. Small second-floor corner restaurant behind a big avenue in huge Asian city at night. ONE warm second-floor window, small red neon reading exactly B-SIDE, only that text. Rain wet street, distant blurred city towers. Left 45% quiet dark wall/street, interest RIGHT.",
+      "credit": "AI-generated; original fictional sleeve artwork where applicable"
+    },
+    {
+      "file": "bside/storefront-m.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        1200,
+        1700
+      ],
+      "bytes": 134092,
+      "webp_quality": 78,
+      "generation_prompt": "Remove all diners from upstairs window while retaining building, B-SIDE sign, rainy street and warm grade; leave empty chairs and room, no human reflections.",
+      "credit": "AI-generated",
+      "generated_date": "2026-12-13",
+      "people_free_audit": true
+    },
+    {
+      "file": "bside/counter.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "bytes": 166598,
+      "webp_quality": 78,
+      "generation_prompt": "Photorealistic cinematic editorial photography for a refined late-night restaurant. 1950s-70s Western jazz club mood in an Asian city, tungsten light, deep blacks, warm brass, oxblood, subtle real film grain. No real brands, readable signs other than explicitly requested, recognizable faces or real album artwork.  One 2000x1300 photograph. Exactly ten-seat polished dark wooden dining counter, empty oxblood stools at night. Turntable in separate listening corner and shelf of anonymous plain record spines behind, warm brass lamps. No text. Elegant genuine small restaurant, not nightclub.",
+      "credit": "AI-generated; original fictional sleeve artwork where applicable"
+    },
+    {
+      "file": "bside/hands.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "bytes": 100140,
+      "webp_quality": 78,
+      "generation_prompt": "Close-up unbranded turntable tone arm resting on spinning record, blank cream label, walnut counter, brass lamps, wine red and amber grade; no people, hands, silhouettes, reflections, brands or real album art.",
+      "credit": "AI-generated",
+      "generated_date": "2026-12-13",
+      "people_free_audit": true
+    },
+    {
+      "file": "bside/hands-cut.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "bytes": 114838,
+      "webp_quality": 78,
+      "generation_prompt": "Use case: photorealistic-natural. A single editorial photograph for the official B-Side late-night restaurant website. Match the existing dark walnut counter, warm brass lamps, wine-red details, near-black warm brown shadows, soft amber light from upper right, subtle natural grain and refined tactile materials. Absolutely no people, hands, human figures, silhouettes or human reflections anywhere. No readable brands, logos, real album covers or watermarks. Landscape 2000x1300. A refined small golden toasted sandwich just cut cleanly in half, the halves standing on an off-white handmade plate on the walnut restaurant counter. Neat layers of thin cooked duck, a little green herb and fine pickle, restrained portions, no overflowing fillings. A clean table knife rests beside the plate, no hand holding it. Close food photography with quiet dark background.",
+      "credit": "AI-generated",
+      "generated_date": "2026-12-13",
+      "people_free_audit": true
+    },
+    {
+      "file": "bside/dish-firstbeat.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1500
+      ],
+      "bytes": 96640,
+      "webp_quality": 78,
+      "generation_prompt": "Photorealistic fine-dining restaurant food photography, B-Side Taipei ten-seat late-night counter. A single 3 cm golden milk-brioche cube with a fine cultured-butter rosette and translucent kumquat gel, tiny citrus zest, warm ivory porcelain, clear airy crumb visible. Dark walnut tabletop, restrained brass-warm side lighting, natural food texture, realistic small tasting portion, 50mm close view, 4:3 landscape, generous negative space, no people, no hands, no silhouettes, no body parts, no text, no logos, no album art. Output a single 4:3 landscape photograph. Match warm natural fine-dining editorial photography, no human reflections. This is real food photography, never CGI or plastic-looking food.",
+      "credit": "AI-generated",
+      "aspect_ratio": "4:3",
+      "generated_date": "2026-12-14",
+      "people_free_audit": true,
+      "recipe_prompt": "Photorealistic fine-dining restaurant food photography, B-Side Taipei ten-seat late-night counter. A single 3 cm golden milk-brioche cube with a fine cultured-butter rosette and translucent kumquat gel, tiny citrus zest, warm ivory porcelain, clear airy crumb visible. Dark walnut tabletop, restrained brass-warm side lighting, natural food texture, realistic small tasting portion, 50mm close view, 4:3 landscape, generous negative space, no people, no hands, no silhouettes, no body parts, no text, no logos, no album art.",
+      "course": "A1",
+      "description": "So Easy"
+    },
+    {
+      "file": "bside/dish-outofloop.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1500
+      ],
+      "bytes": 74768,
+      "webp_quality": 78,
+      "generation_prompt": "Photorealistic fine-dining restaurant food photography, B-Side Taipei ten-seat late-night counter. Three translucent scallop slices, two clearly separated narrow pools of amber winter-citrus sauce and deep rose roselle-shiso sauce that meet at one edge, tiny sea grapes on flat ivory porcelain. Dark walnut tabletop, restrained brass-warm side lighting, natural food texture, realistic small tasting portion, 50mm close view, 4:3 landscape, generous negative space, no people, no hands, no silhouettes, no body parts, no text, no logos, no album art. Output a single 4:3 landscape photograph. Match warm natural fine-dining editorial photography, no human reflections. This is real food photography, never CGI or plastic-looking food.",
+      "credit": "AI-generated",
+      "aspect_ratio": "4:3",
+      "generated_date": "2026-12-14",
+      "people_free_audit": true,
+      "recipe_prompt": "Photorealistic fine-dining restaurant food photography, B-Side Taipei ten-seat late-night counter. Three translucent scallop slices, two clearly separated narrow pools of amber winter-citrus sauce and deep rose roselle-shiso sauce that meet at one edge, tiny sea grapes on flat ivory porcelain. Dark walnut tabletop, restrained brass-warm side lighting, natural food texture, realistic small tasting portion, 50mm close view, 4:3 landscape, generous negative space, no people, no hands, no silhouettes, no body parts, no text, no logos, no album art.",
+      "course": "A2",
+      "description": "Another Sunset"
+    },
+    {
+      "file": "bside/dish-closer.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1500
+      ],
+      "bytes": 103744,
+      "webp_quality": 78,
+      "generation_prompt": "Photorealistic fine-dining restaurant food photography, B-Side Taipei ten-seat late-night counter. A small ivory broth bowl with clear pale amber preserved-radish consommé, a tiny precise layered white-radish cylinder and one silky taro dumpling, three drops of charred scallion oil. Dark walnut tabletop, restrained brass-warm side lighting, natural food texture, realistic small tasting portion, 50mm close view, 4:3 landscape, generous negative space, no people, no hands, no silhouettes, no body parts, no text, no logos, no album art. Output a single 4:3 landscape photograph. Match warm natural fine-dining editorial photography, no human reflections. This is real food photography, never CGI or plastic-looking food.",
+      "credit": "AI-generated",
+      "aspect_ratio": "4:3",
+      "generated_date": "2026-12-14",
+      "people_free_audit": true,
+      "recipe_prompt": "Photorealistic fine-dining restaurant food photography, B-Side Taipei ten-seat late-night counter. A small ivory broth bowl with clear pale amber preserved-radish consommé, a tiny precise layered white-radish cylinder and one silky taro dumpling, three drops of charred scallion oil. Dark walnut tabletop, restrained brass-warm side lighting, natural food texture, realistic small tasting portion, 50mm close view, 4:3 landscape, generous negative space, no people, no hands, no silhouettes, no body parts, no text, no logos, no album art.",
+      "course": "A3",
+      "description": "Across My Mind"
+    },
+    {
+      "file": "bside/dish-betweenbeats.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1500
+      ],
+      "bytes": 84836,
+      "webp_quality": 78,
+      "generation_prompt": "Photorealistic fine-dining restaurant food photography, B-Side Taipei ten-seat late-night counter. A delicate 5 cm round vol-au-vent filled with one glossy lobster medallion, light amber shellfish sauce, tiny kumquat segments and chives, a small silver cloche resting beside an ivory plate. Dark walnut tabletop, restrained brass-warm side lighting, natural food texture, realistic small tasting portion, 50mm close view, 4:3 landscape, generous negative space, no people, no hands, no silhouettes, no body parts, no text, no logos, no album art. Output a single 4:3 landscape photograph. Match warm natural fine-dining editorial photography, no human reflections. This is real food photography, never CGI or plastic-looking food.",
+      "credit": "AI-generated",
+      "aspect_ratio": "4:3",
+      "generated_date": "2026-12-14",
+      "people_free_audit": true,
+      "refinement_prompt": "Edit only the small silver cloche in the reference image. Its mirror surface currently contains a photographer reflection: REMOVE that human figure and camera reflection completely. Change the cloche to softly brushed SATIN SILVER with broad diffuse warm light gradients, no discernible reflected objects, human forms or silhouettes. Keep its small dome size, knob, location beside plate; keep the lobster vol-au-vent, sauce, chives, kumquat, ivory plate, table, camera framing, color and lighting unchanged. Real brushed silver, not plastic. Entire photograph must contain zero people, hands, body parts, human silhouettes or human reflections. No text, logo or watermark, preserve 4:3 landscape.",
+      "recipe_prompt": "Photorealistic fine-dining restaurant food photography, B-Side Taipei ten-seat late-night counter. A delicate 5 cm round vol-au-vent filled with one glossy lobster medallion, light amber shellfish sauce, tiny kumquat segments and chives, a small silver cloche resting beside an ivory plate. Dark walnut tabletop, restrained brass-warm side lighting, natural food texture, realistic small tasting portion, 50mm close view, 4:3 landscape, generous negative space, no people, no hands, no silhouettes, no body parts, no text, no logos, no album art.",
+      "course": "A4",
+      "description": "The Old-Fashioned Invitation"
+    },
+    {
+      "file": "bside/dish-offbeat.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1500
+      ],
+      "bytes": 150692,
+      "webp_quality": 78,
+      "generation_prompt": "Photorealistic fine-dining restaurant food photography, B-Side Taipei ten-seat late-night counter. A small crisp-skinned white-fish fillet on roasted water bamboo, a restrained dark charred-onion purée mark, shallow clear roasted-tea fish broth around but never over the skin, a small matching broth jug. Dark walnut tabletop, restrained brass-warm side lighting, natural food texture, realistic small tasting portion, 50mm close view, 4:3 landscape, generous negative space, no people, no hands, no silhouettes, no body parts, no text, no logos, no album art. Output a single 4:3 landscape photograph. Match warm natural fine-dining editorial photography, no human reflections. This is real food photography, never CGI or plastic-looking food.",
+      "credit": "AI-generated",
+      "aspect_ratio": "4:3",
+      "generated_date": "2026-12-14",
+      "people_free_audit": true,
+      "recipe_prompt": "Photorealistic fine-dining restaurant food photography, B-Side Taipei ten-seat late-night counter. A small crisp-skinned white-fish fillet on roasted water bamboo, a restrained dark charred-onion purée mark, shallow clear roasted-tea fish broth around but never over the skin, a small matching broth jug. Dark walnut tabletop, restrained brass-warm side lighting, natural food texture, realistic small tasting portion, 50mm close view, 4:3 landscape, generous negative space, no people, no hands, no silhouettes, no body parts, no text, no logos, no album art.",
+      "course": "A5",
+      "description": "An Echo About You"
+    },
+    {
+      "file": "bside/dish-threeacts.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1500
+      ],
+      "bytes": 135636,
+      "webp_quality": 78,
+      "generation_prompt": "Photorealistic fine-dining restaurant food photography, B-Side Taipei ten-seat late-night counter. Three equal small rosy cooked duck medallions in a line on narrow ivory porcelain, each under a thin veil of warm mushroom foam; three decreasing amber jus intensities, tiny pickled onion petals. Dark walnut tabletop, restrained brass-warm side lighting, natural food texture, realistic small tasting portion, 50mm close view, 4:3 landscape, generous negative space, no people, no hands, no silhouettes, no body parts, no text, no logos, no album art. Output a single 4:3 landscape photograph. Match warm natural fine-dining editorial photography, no human reflections. This is real food photography, never CGI or plastic-looking food.",
+      "credit": "AI-generated",
+      "aspect_ratio": "4:3",
+      "generated_date": "2026-12-14",
+      "people_free_audit": true,
+      "recipe_prompt": "Photorealistic fine-dining restaurant food photography, B-Side Taipei ten-seat late-night counter. Three equal small rosy cooked duck medallions in a line on narrow ivory porcelain, each under a thin veil of warm mushroom foam; three decreasing amber jus intensities, tiny pickled onion petals. Dark walnut tabletop, restrained brass-warm side lighting, natural food texture, realistic small tasting portion, 50mm close view, 4:3 landscape, generous negative space, no people, no hands, no silhouettes, no body parts, no text, no logos, no album art.",
+      "course": "B1",
+      "description": "One Bite Less"
+    },
+    {
+      "file": "bside/dish-splice.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1500
+      ],
+      "bytes": 129624,
+      "webp_quality": 78,
+      "generation_prompt": "Edit this exact photo into the next moment of the SAME sandwich. Lock camera, plate, table grain, light, shadows, framing and upright glass jug in identical positions. The single square sandwich has now been cut ONCE diagonally into two triangular halves; gently separate them 1.5 cm and angle the front cut face toward the viewer, with one triangle only slightly tilted to reveal its inside. Preserve its original square footprint, SMALL portion, low overall height, pale white bread-like top and thin golden CRUSTS ON. Do not turn it into huge upright stuffed triangles. Crucial revealed construction: outer bread is a visibly very THIN CRISP GOLDEN shell about 1 mm thick at the cut edge, inside it a distinct soft smooth PALE SAVOURY BREAD CUSTARD layer about 3 mm thick, then neatly layered winter filling: modest thin cooked rosy duck slices, thin fresh milk cheese, tiny kumquat mustard, drained cucumber ribbon, a few thin amber mullet roe slices. Show clear visual contrast between brittle thin shell and creamy custard, no thick porous sliced bread throughout cut edge. Filling amount and sandwich height must match the intact reference; do not enlarge the duck or add lobster/caviar. Bare plate, no jus pool yet, jug upright. No wrapper, film, paper, napkin or packaging. No people, hands, body parts, silhouettes, human reflections, text, logos or watermark. Same photographic warm walnut/ivory/brass grade, 2000x1500 4:3.",
+      "credit": "AI-generated",
+      "aspect_ratio": "4:3",
+      "generated_date": "2026-12-14",
+      "people_free_audit": true,
+      "course": "B2",
+      "description": "Same winter sandwich cut diagonally, thin crisp shell and smooth pale savoury custard exposed.",
+      "wrapper_free": true,
+      "season": "winter",
+      "refinement_prompt": "Precise food texture correction only. Keep every object, camera, plate, table grain, light, jug, both low triangular sandwich halves, crusts, filling amount, positions, size and whole composition IDENTICAL. On the EXPOSED CUT EDGES of each triangle, replace the porous soft bread crumb currently visible below and above the filling with a clearly SMOOTH SOFT PALE IVORY SAVOURY CUSTARD LAYER. It should have a delicate moist satiny custard sheen, not bread holes, not melted cheese, not cream oozing out. Immediately outside each custard layer retain a VERY THIN crisp golden bread shell about 1 mm thick with a clean brittle sharp edge. Keep the broad top faces looking like humble white bread with crusts ON; only the cut edge reveals the trick of crisp shell enclosing soft bread custard. Filling remains thin winter duck, milk cheese, tiny kumquat mustard, cucumber and amber mullet roe. Do not change the food quantity or sandwich height. No wrappers, film, paper, people, hands, human reflections, text, logos or new objects. Photorealism, same warm grade, 2000x1500 4:3."
+    },
+    {
+      "file": "bside/dish-firstbite.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1500
+      ],
+      "bytes": 95120,
+      "webp_quality": 78,
+      "generation_prompt": "Photorealistic fine-dining restaurant food photography, B-Side Taipei ten-seat late-night counter. A tiny ruby strawberry ice core almost hidden beneath feather-light white cultured-milk snow, one translucent rosewater drop, a single crushed pink pepper fleck, no heart shapes, small ivory coupe. Dark walnut tabletop, restrained brass-warm side lighting, natural food texture, realistic small tasting portion, 50mm close view, 4:3 landscape, generous negative space, no people, no hands, no silhouettes, no body parts, no text, no logos, no album art. Output a single 4:3 landscape photograph. Match warm natural fine-dining editorial photography, no human reflections. This is real food photography, never CGI or plastic-looking food.",
+      "credit": "AI-generated",
+      "aspect_ratio": "4:3",
+      "generated_date": "2026-12-14",
+      "people_free_audit": true,
+      "recipe_prompt": "Photorealistic fine-dining restaurant food photography, B-Side Taipei ten-seat late-night counter. A tiny ruby strawberry ice core almost hidden beneath feather-light white cultured-milk snow, one translucent rosewater drop, a single crushed pink pepper fleck, no heart shapes, small ivory coupe. Dark walnut tabletop, restrained brass-warm side lighting, natural food texture, realistic small tasting portion, 50mm close view, 4:3 landscape, generous negative space, no people, no hands, no silhouettes, no body parts, no text, no logos, no album art.",
+      "course": "B3",
+      "description": "First Valentine"
+    },
+    {
+      "file": "bside/dish-undergloss.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1500
+      ],
+      "bytes": 131216,
+      "webp_quality": 78,
+      "generation_prompt": "Photorealistic fine-dining restaurant food photography, B-Side Taipei ten-seat late-night counter. A thin ivory toasted-rice wafer folded like a small unprinted open envelope, a quenelle of pale longan-honey milk ice cream inside, a few sea-salt crystals, plain blank card set well away from food. Dark walnut tabletop, restrained brass-warm side lighting, natural food texture, realistic small tasting portion, 50mm close view, 4:3 landscape, generous negative space, no people, no hands, no silhouettes, no body parts, no text, no logos, no album art. Output a single 4:3 landscape photograph. Match warm natural fine-dining editorial photography, no human reflections. This is real food photography, never CGI or plastic-looking food.",
+      "credit": "AI-generated",
+      "aspect_ratio": "4:3",
+      "generated_date": "2026-12-14",
+      "people_free_audit": true,
+      "recipe_prompt": "Photorealistic fine-dining restaurant food photography, B-Side Taipei ten-seat late-night counter. A thin ivory toasted-rice wafer folded like a small unprinted open envelope, a quenelle of pale longan-honey milk ice cream inside, a few sea-salt crystals, plain blank card set well away from food. Dark walnut tabletop, restrained brass-warm side lighting, natural food texture, realistic small tasting portion, 50mm close view, 4:3 landscape, generous negative space, no people, no hands, no silhouettes, no body parts, no text, no logos, no album art.",
+      "course": "B4",
+      "description": "Earth’s Last Love Letter"
+    },
+    {
+      "file": "bside/dish-oneseat.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1500
+      ],
+      "bytes": 139006,
+      "webp_quality": 78,
+      "generation_prompt": "Photorealistic fine-dining restaurant food photography, B-Side Taipei ten-seat late-night counter. One tiny warm golden kumquat financier beside a teaspoon-sized cool pale herb-yoghurt quenelle, one scented-geranium leaf, fine honey glaze, a small amber Ruby black-tea cup; warm dawn-like light, no sun-shaped decoration. Dark walnut tabletop, restrained brass-warm side lighting, natural food texture, realistic small tasting portion, 50mm close view, 4:3 landscape, generous negative space, no people, no hands, no silhouettes, no body parts, no text, no logos, no album art. Output a single 4:3 landscape photograph. Match warm natural fine-dining editorial photography, no human reflections. This is real food photography, never CGI or plastic-looking food.",
+      "credit": "AI-generated",
+      "aspect_ratio": "4:3",
+      "generated_date": "2026-12-14",
+      "people_free_audit": true,
+      "recipe_prompt": "Photorealistic fine-dining restaurant food photography, B-Side Taipei ten-seat late-night counter. One tiny warm golden kumquat financier beside a teaspoon-sized cool pale herb-yoghurt quenelle, one scented-geranium leaf, fine honey glaze, a small amber Ruby black-tea cup; warm dawn-like light, no sun-shaped decoration. Dark walnut tabletop, restrained brass-warm side lighting, natural food texture, realistic small tasting portion, 50mm close view, 4:3 landscape, generous negative space, no people, no hands, no silhouettes, no body parts, no text, no logos, no album art.",
+      "course": "B5",
+      "description": "Here Comes the Garden"
+    },
+    {
+      "file": "bside/sleeve-firstbeat.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        1600,
+        1600
+      ],
+      "bytes": 156202,
+      "webp_quality": 78,
+      "generation_prompt": "Create ONE original 1600x1600 square fictional mid-century modernist jazz record sleeve artwork, flat front view edge-to-edge, no mockup or record. A coherent premium independent fictional label series: warm aged ivory paper, oxblood and warm brass limited spot colors, carbon black, fine letterpress texture, generous margins, disciplined asymmetric typographic grid. Large exquisite typography, thoughtfully aligned, masterful graphic design, NOT imitate any real album cover or real label. Visual concept: two staccato narrow red diagonal cuts pushing forward. Inspired by a fine dining course; abstract and editorial, not food illustration. ONLY text allowed, spelled exactly: \"B-SIDE\", \"A1\", \"First Beat Through the Door\". Title in elegant bold midcentury sans or slab typography, B-SIDE as small consistent imprint top-left, course number upper-right. No other words, names, logos or decoration. Use one strong abstract form, no generic collage clutter.",
+      "credit": "AI-generated; original fictional sleeve artwork where applicable"
+    },
+    {
+      "file": "bside/sleeve-outofloop.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        1600,
+        1600
+      ],
+      "bytes": 153878,
+      "webp_quality": 78,
+      "generation_prompt": "Create ONE original 1600x1600 square fictional mid-century modernist jazz record sleeve artwork, flat front view edge-to-edge, no mockup or record. A coherent premium independent fictional label series: warm aged ivory paper, oxblood and warm brass limited spot colors, carbon black, fine letterpress texture, generous margins, disciplined asymmetric typographic grid. Large exquisite typography, thoughtfully aligned, masterful graphic design, NOT imitate any real album cover or real label. Visual concept: three repeating concentric loops, the third deliberately shifted off axis. Inspired by a fine dining course; abstract and editorial, not food illustration. ONLY text allowed, spelled exactly: \"B-SIDE\", \"A2\", \"A Note Out of the Loop\". Title in elegant bold midcentury sans or slab typography, B-SIDE as small consistent imprint top-left, course number upper-right. No other words, names, logos or decoration. Use one strong abstract form, no generic collage clutter.",
+      "credit": "AI-generated; original fictional sleeve artwork where applicable"
+    },
+    {
+      "file": "bside/sleeve-closer.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        1600,
+        1600
+      ],
+      "bytes": 145300,
+      "webp_quality": 78,
+      "generation_prompt": "Create ONE original 1600x1600 square fictional mid-century modernist jazz record sleeve artwork, flat front view edge-to-edge, no mockup or record. A coherent premium independent fictional label series: warm aged ivory paper, oxblood and warm brass limited spot colors, carbon black, fine letterpress texture, generous margins, disciplined asymmetric typographic grid. Large exquisite typography, thoughtfully aligned, masterful graphic design, NOT imitate any real album cover or real label. Visual concept: nested translucent soft circles gradually growing dense toward a small center. Inspired by a fine dining course; abstract and editorial, not food illustration. ONLY text allowed, spelled exactly: \"B-SIDE\", \"A3\", \"Closer, Softer\". Title in elegant bold midcentury sans or slab typography, B-SIDE as small consistent imprint top-left, course number upper-right. No other words, names, logos or decoration. Use one strong abstract form, no generic collage clutter.",
+      "credit": "AI-generated; original fictional sleeve artwork where applicable"
+    },
+    {
+      "file": "bside/sleeve-betweenbeats.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        1600,
+        1600
+      ],
+      "bytes": 205496,
+      "webp_quality": 78,
+      "generation_prompt": "Create ONE original 1600x1600 square fictional mid-century modernist jazz record sleeve artwork, flat front view edge-to-edge, no mockup or record. A coherent premium independent fictional label series: warm aged ivory paper, oxblood and warm brass limited spot colors, carbon black, fine letterpress texture, generous margins, disciplined asymmetric typographic grid. Large exquisite typography, thoughtfully aligned, masterful graphic design, NOT imitate any real album cover or real label. Visual concept: four even brass bars with one quiet paper-colored rest between. Inspired by a fine dining course; abstract and editorial, not food illustration. ONLY text allowed, spelled exactly: \"B-SIDE\", \"A4\", \"Between the Beats\". Title in elegant bold midcentury sans or slab typography, B-SIDE as small consistent imprint top-left, course number upper-right. No other words, names, logos or decoration. Use one strong abstract form, no generic collage clutter.",
+      "credit": "AI-generated; original fictional sleeve artwork where applicable"
+    },
+    {
+      "file": "bside/sleeve-offbeat.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        1600,
+        1600
+      ],
+      "bytes": 164776,
+      "webp_quality": 78,
+      "generation_prompt": "Create ONE original 1600x1600 square fictional mid-century modernist jazz record sleeve artwork, flat front view edge-to-edge, no mockup or record. A coherent premium independent fictional label series: warm aged ivory paper, oxblood and warm brass limited spot colors, carbon black, fine letterpress texture, generous margins, disciplined asymmetric typographic grid. Large exquisite typography, thoughtfully aligned, masterful graphic design, NOT imitate any real album cover or real label. Visual concept: two offset ivory and oxblood circles that almost meet. Inspired by a fine dining course; abstract and editorial, not food illustration. ONLY text allowed, spelled exactly: \"B-SIDE\", \"A5\", \"Slightly Offbeat\". Title in elegant bold midcentury sans or slab typography, B-SIDE as small consistent imprint top-left, course number upper-right. No other words, names, logos or decoration. Use one strong abstract form, no generic collage clutter.",
+      "credit": "AI-generated; original fictional sleeve artwork where applicable"
+    },
+    {
+      "file": "bside/sleeve-threeacts.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        1600,
+        1600
+      ],
+      "bytes": 167666,
+      "webp_quality": 78,
+      "generation_prompt": "Create ONE original 1600x1600 square fictional mid-century modernist jazz record sleeve artwork, flat front view edge-to-edge, no mockup or record. A coherent premium independent fictional label series: warm aged ivory paper, oxblood and warm brass limited spot colors, carbon black, fine letterpress texture, generous margins, disciplined asymmetric typographic grid. Large exquisite typography, thoughtfully aligned, masterful graphic design, NOT imitate any real album cover or real label. Visual concept: three contrasting abstract panels: pale line, dense burgundy block, jagged brass fan. Inspired by a fine dining course; abstract and editorial, not food illustration. ONLY text allowed, spelled exactly: \"B-SIDE\", \"B1\", \"Three Acts, Still Open\". Title in elegant bold midcentury sans or slab typography, B-SIDE as small consistent imprint top-left, course number upper-right. No other words, names, logos or decoration. Use one strong abstract form, no generic collage clutter.",
+      "credit": "AI-generated; original fictional sleeve artwork where applicable"
+    },
+    {
+      "file": "bside/sleeve-splice.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        1600,
+        1600
+      ],
+      "bytes": 223362,
+      "webp_quality": 78,
+      "generation_prompt": "Create ONE original 1600x1600 square fictional mid-century modernist jazz record sleeve artwork, flat front view edge-to-edge, no mockup or record. A coherent premium independent fictional label series: warm aged ivory paper, oxblood and warm brass limited spot colors, carbon black, fine letterpress texture, generous margins, disciplined asymmetric typographic grid. Large exquisite typography, thoughtfully aligned, masterful graphic design, NOT imitate any real album cover or real label. Visual concept: two unrelated photographic paper fragments spliced with one precise diagonal seam. Inspired by a fine dining course; abstract and editorial, not food illustration. ONLY text allowed, spelled exactly: \"B-SIDE\", \"B2\", \"The Splice\". Title in elegant bold midcentury sans or slab typography, B-SIDE as small consistent imprint top-left, course number upper-right. No other words, names, logos or decoration. Use one strong abstract form, no generic collage clutter.",
+      "credit": "AI-generated; original fictional sleeve artwork where applicable"
+    },
+    {
+      "file": "bside/sleeve-firstbite.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        1600,
+        1600
+      ],
+      "bytes": 123488,
+      "webp_quality": 78,
+      "generation_prompt": "Create ONE original 1600x1600 square fictional mid-century modernist jazz record sleeve artwork, flat front view edge-to-edge, no mockup or record. A coherent premium independent fictional label series: warm aged ivory paper, oxblood and warm brass limited spot colors, carbon black, fine letterpress texture, generous margins, disciplined asymmetric typographic grid. Large exquisite typography, thoughtfully aligned, masterful graphic design, NOT imitate any real album cover or real label. Visual concept: a circular return arrow made from one pale citrus crescent returning to its origin. Inspired by a fine dining course; abstract and editorial, not food illustration. ONLY text allowed, spelled exactly: \"B-SIDE\", \"B3\", \"Back to the First Bite\". Title in elegant bold midcentury sans or slab typography, B-SIDE as small consistent imprint top-left, course number upper-right. No other words, names, logos or decoration. Use one strong abstract form, no generic collage clutter.",
+      "credit": "AI-generated; original fictional sleeve artwork where applicable"
+    },
+    {
+      "file": "bside/sleeve-undergloss.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        1600,
+        1600
+      ],
+      "bytes": 132868,
+      "webp_quality": 78,
+      "generation_prompt": "Create ONE original 1600x1600 square fictional mid-century modernist jazz record sleeve artwork, flat front view edge-to-edge, no mockup or record. A coherent premium independent fictional label series: warm aged ivory paper, oxblood and warm brass limited spot colors, carbon black, fine letterpress texture, generous margins, disciplined asymmetric typographic grid. Large exquisite typography, thoughtfully aligned, masterful graphic design, NOT imitate any real album cover or real label. Visual concept: a smooth glossy black geometric disc cracked open to reveal fine textured layers. Inspired by a fine dining course; abstract and editorial, not food illustration. ONLY text allowed, spelled exactly: \"B-SIDE\", \"B4\", \"Under the Gloss\". Title in elegant bold midcentury sans or slab typography, B-SIDE as small consistent imprint top-left, course number upper-right. No other words, names, logos or decoration. Use one strong abstract form, no generic collage clutter.",
+      "credit": "AI-generated; original fictional sleeve artwork where applicable"
+    },
+    {
+      "file": "bside/sleeve-oneseat.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        1600,
+        1600
+      ],
+      "bytes": 143364,
+      "webp_quality": 78,
+      "generation_prompt": "Create ONE original 1600x1600 square fictional mid-century modernist jazz record sleeve artwork, flat front view edge-to-edge, no mockup or record. A coherent premium independent fictional label series: warm aged ivory paper, oxblood and warm brass limited spot colors, carbon black, fine letterpress texture, generous margins, disciplined asymmetric typographic grid. Large exquisite typography, thoughtfully aligned, masterful graphic design, NOT imitate any real album cover or real label. Visual concept: a single empty chair silhouette at the end of a long brass horizontal line. Inspired by a fine dining course; abstract and editorial, not food illustration. ONLY text allowed, spelled exactly: \"B-SIDE\", \"B5\", \"One Seat Left\". Title in elegant bold midcentury sans or slab typography, B-SIDE as small consistent imprint top-left, course number upper-right. No other words, names, logos or decoration. Use one strong abstract form, no generic collage clutter.",
+      "credit": "AI-generated; original fictional sleeve artwork where applicable"
+    },
+    {
+      "file": "bside/drink-pouchong.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1500
+      ],
+      "bytes": 94670,
+      "webp_quality": 78,
+      "generation_prompt": "Photorealistic fine-dining restaurant drink photography, B-Side ten-seat late-night counter. Dark walnut counter, ivory porcelain where applicable, restrained brass-warm side light from right, deep warm brown shadows, natural textures, tiny tasting-menu pour, refined understated composition. 4:3 landscape with breathing room. No people, hands, silhouettes, human reflections, text, logos or brands; no alcohol, no bar cocktail styling. Cold-brew Wenshan pouchong tea with winter-citrus peel aroma and white pomelo, pale clear straw-gold still tea in a simple thin small glass, a single thin winter-citrus peel sliver, tiny plain porcelain saucer with a small piece of white pomelo beside it. No bubbles, no ice mound, no sorbet, no lemon wheel, no mint.",
+      "credit": "AI-generated",
+      "aspect_ratio": "4:3",
+      "generated_date": "2026-12-14",
+      "people_free_audit": true
+    },
+    {
+      "file": "bside/drink-jinxuan.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1500
+      ],
+      "bytes": 102262,
+      "webp_quality": 78,
+      "generation_prompt": "Photorealistic fine-dining restaurant drink photography, B-Side ten-seat late-night counter. Dark walnut counter, ivory porcelain where applicable, restrained brass-warm side light from right, deep warm brown shadows, natural textures, tiny tasting-menu pour, refined understated composition. 4:3 landscape with breathing room. No people, hands, silhouettes, human reflections, text, logos or brands; no alcohol, no bar cocktail styling. A small warm unsweetened Jin Xuan tea pour infused with toasted Taiwan rice and a little pomelo peel, pale gold clear tea in a delicate small ivory porcelain teacup, a few toasted rice grains and a tiny dry pomelo peel sliver on a separate small saucer as ingredient context. No ice, no milk or cream, no sugar, no fresh lemon or lime, no berries or flower garnish.",
+      "credit": "AI-generated",
+      "generated_date": "2026-12-14",
+      "people_free_audit": true,
+      "aspect_ratio": "4:3"
+    },
+    {
+      "file": "bside/drink-oolong.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1500
+      ],
+      "bytes": 80812,
+      "webp_quality": 78,
+      "generation_prompt": "Photorealistic fine-dining restaurant drink photography, B-Side ten-seat late-night counter. Dark walnut counter, ivory porcelain where applicable, restrained brass-warm side light from right, deep warm brown shadows, natural textures, tiny tasting-menu pour, refined understated composition. 4:3 landscape with breathing room. No people, hands, silhouettes, human reflections, text, logos or brands; no alcohol, no bar cocktail styling. Luye red oolong tea with a little lightly preserved green plum and toasted-rice aroma, clear deep amber tea in a simple small thin glass, one small green preserved plum resting in a tiny separate ivory dish. Subtle and restrained, not syrupy. No citrus slices, no berries, no foam, no cocktail garnish, no large ice.",
+      "credit": "AI-generated",
+      "aspect_ratio": "4:3",
+      "generated_date": "2026-12-14",
+      "people_free_audit": true
+    },
+    {
+      "file": "bside/label.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        1200,
+        1200
+      ],
+      "bytes": 89636,
+      "webp_quality": 78,
+      "generation_prompt": "Remove ONLY the pure white background outside the circular label AND the white center spindle hole, replace these regions with TRUE alpha transparency. Preserve the entire object exactly, do not change shape, grooves, design, colors or text. Deliver actual transparent PNG, not white background, not checkerboard graphic. No new shadows. Object centered.",
+      "credit": "AI-generated; original fictional sleeve artwork where applicable"
+    },
+    {
+      "file": "bside/vinyl.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        2000
+      ],
+      "bytes": 156144,
+      "webp_quality": 78,
+      "generation_prompt": "Remove ONLY the pure white background outside the circular vinyl AND the white center spindle hole, replace these regions with TRUE alpha transparency. Preserve the entire object exactly, do not change shape, grooves, design, colors or text. Deliver actual transparent PNG, not white background, not checkerboard graphic. No new shadows. Object centered.",
+      "credit": "AI-generated; original fictional sleeve artwork where applicable"
+    },
+    {
+      "file": "bside/texture-paper.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        1600,
+        1600
+      ],
+      "bytes": 101364,
+      "webp_quality": 78,
+      "generation_prompt": "Original generated texture of old fine ivory menu paper, subtle warm fibers, soft aged cream and tiny organic imperfections, even flat illumination, seamless-ish repeatable, no stains, folds, borders, text or graphics. Flat overhead macro scan, refined letterpress stock.",
+      "credit": "AI-generated; original fictional sleeve artwork where applicable"
+    },
+    {
+      "file": "bside/texture-film.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        1600,
+        1000
+      ],
+      "bytes": 23764,
+      "webp_quality": 78,
+      "generation_prompt": "Original generated film grain and sparse tiny dust specks on pure black background, subtle fine grayscale silver halide grain with a few fine tiny white scratches. For screen blending overlay. NO scene objects text borders perforations or large blobs. Flat texture, understated 1970s film atmosphere.",
+      "credit": "AI-generated; original fictional sleeve artwork where applicable"
+    },
+    {
+      "file": "bside/sandwich-cut.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "bytes": 114838,
+      "webp_quality": 78,
+      "generation_prompt": "Use case: photorealistic-natural. A single editorial photograph for the official B-Side late-night restaurant website. Match the existing dark walnut counter, warm brass lamps, wine-red details, near-black warm brown shadows, soft amber light from upper right, subtle natural grain and refined tactile materials. Absolutely no people, hands, human figures, silhouettes or human reflections anywhere. No readable brands, logos, real album covers or watermarks. Landscape 2000x1300. A refined small golden toasted sandwich just cut cleanly in half, the halves standing on an off-white handmade plate on the walnut restaurant counter. Neat layers of thin cooked duck, a little green herb and fine pickle, restrained portions, no overflowing fillings. A clean table knife rests beside the plate, no hand holding it. Close food photography with quiet dark background.",
+      "credit": "AI-generated",
+      "generated_date": "2026-12-13",
+      "people_free_audit": true
+    },
+    {
+      "file": "bside/kitchen-pass.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "bytes": 95796,
+      "webp_quality": 78,
+      "generation_prompt": "Use case: photorealistic-natural. A single editorial photograph for the official B-Side late-night restaurant website. Match the existing dark walnut counter, warm brass lamps, wine-red details, near-black warm brown shadows, soft amber light from upper right, subtle natural grain and refined tactile materials. Absolutely no people, hands, human figures, silhouettes or human reflections anywhere. No readable brands, logos, real album covers or watermarks. Landscape 2000x1300. Empty fine dining kitchen pass, brass heat lamps over a dark walnut ledge, a single off-white plate with a refined small course waiting to be served. Background empty copper pans and clean warm metal, no chef, no staff, contemplative quiet after midnight.",
+      "credit": "AI-generated",
+      "generated_date": "2026-12-13",
+      "people_free_audit": true
+    },
+    {
+      "file": "bside/records.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "bytes": 170966,
+      "webp_quality": 78,
+      "generation_prompt": "Use case: photorealistic-natural. A single editorial photograph for the official B-Side late-night restaurant website. Match the existing dark walnut counter, warm brass lamps, wine-red details, near-black warm brown shadows, soft amber light from upper right, subtle natural grain and refined tactile materials. Absolutely no people, hands, human figures, silhouettes or human reflections anywhere. No readable brands, logos, real album covers or watermarks. Landscape 2000x1300. Wall of record sleeves and a shelf behind an intimate late-night restaurant counter. Many worn generic blank paper spines, all unreadable, anonymous plain covers without pictures, dark walnut shelving and brass lamplight. Real photographic detail, not an album cover illustration.",
+      "credit": "AI-generated",
+      "generated_date": "2026-12-13",
+      "people_free_audit": true
+    },
+    {
+      "file": "bside/door.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        1200,
+        1700
+      ],
+      "bytes": 184128,
+      "webp_quality": 78,
+      "generation_prompt": "Use case: photorealistic-natural. A single editorial photograph for the official B-Side late-night restaurant website. Match the existing dark walnut counter, warm brass lamps, wine-red details, near-black warm brown shadows, soft amber light from upper right, subtle natural grain and refined tactile materials. Absolutely no people, hands, human figures, silhouettes or human reflections anywhere. No readable brands, logos, real album covers or watermarks. Portrait 1200x1700. Narrow old Taipei style street doorway at night, open door reveals a stair leading to a restaurant on the second floor, small warm illuminated sign with only exact text B-SIDE. Rain-dark pavement, weathered plaster, dark wood, warm brass sconces. Quiet empty street, no pedestrians, no people on stairs, no human shadows. Frame entire doorway and first flight of stairs.",
+      "credit": "AI-generated",
+      "generated_date": "2026-12-13",
+      "people_free_audit": true
+    },
+    {
+      "file": "bside/dawn.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "bytes": 87260,
+      "webp_quality": 78,
+      "generation_prompt": "Use case: photorealistic-natural. A single editorial photograph for the official B-Side late-night restaurant website. Match the existing dark walnut counter, warm brass lamps, wine-red details, near-black warm brown shadows, soft amber light from upper right, subtle natural grain and refined tactile materials. Absolutely no people, hands, human figures, silhouettes or human reflections anywhere. No readable brands, logos, real album covers or watermarks. Landscape 2000x1300. City just before sunrise seen through the window from the empty B-Side restaurant, dark walnut window frame in foreground, distant Taipei-style rooftops and softened buildings, pale blue-grey dawn with a subtle warm amber horizon, a little lingering brass lamplight on the interior sill. Still dark and restful, final-course atmosphere. No visible people or readable signs.",
+      "credit": "AI-generated",
+      "generated_date": "2026-12-13",
+      "people_free_audit": true
+    },
+    {
+      "file": "bside/turntable.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "bytes": 100140,
+      "webp_quality": 78,
+      "generation_prompt": "Close-up unbranded turntable tone arm resting on spinning record, blank cream label, walnut counter, brass lamps, wine red and amber grade; no people, hands, silhouettes, reflections, brands or real album art.",
+      "credit": "AI-generated",
+      "generated_date": "2026-12-13",
+      "people_free_audit": true
+    },
+    {
+      "file": "bside/sig-wrapped.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1500
+      ],
+      "aspect_ratio": "4:3",
+      "bytes": 149410,
+      "webp_quality": 78,
+      "generation_prompt": "Photorealistic fine-dining editorial photograph, B-Side late-night counter, 2000x1500 4:3 landscape. ONE WHOLE UNCUT SQUARE sandwich about 8 cm wide sits centered on a bare warm ivory porcelain plate. It has NOT been cut: no triangles, no diagonal knife line, no gap, no halves. Plain pale white-bread-looking top face with fine natural texture, thin golden brown CRUSTS ON all four sides. At first glance a humble everyday white sandwich, refined quiet plating. Secret construction is a thin crisp bread shell with a soft pale savoury bread custard layer, winter filling of sliced cooked Yilan duck, thin milk cheese, kumquat mustard, drained cucumber ribbons and thin amber mullet roe, mostly hidden within; small neat seam at edge, no overflowing filling. Small clear glass jug of transparent warm amber jus sits upright on dark walnut counter at upper right, no pouring. Camera fixed three-quarter angle at 35 degrees above plate, 50mm, full plate and jug visible, generous negative space. Deep dark walnut table, warm brass side light from upper right, natural warm brown shadows and real tactile food texture. No wrapper, film, plastic, paper, napkin or packaging anywhere. No people, hands, body parts, human silhouettes or reflections, no text, brands, logos, watermark. Not CGI, no gimmick garnish.",
+      "credit": "AI-generated",
+      "generated_date": "2026-12-14",
+      "people_free_audit": true,
+      "wrapper_free": true,
+      "description": "Whole uncut crust-on square sandwich; legacy filename, no wrapping."
+    },
+    {
+      "file": "bside/sig-open.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1500
+      ],
+      "aspect_ratio": "4:3",
+      "bytes": 129624,
+      "webp_quality": 78,
+      "generation_prompt": "Edit this exact photo into the next moment of the SAME sandwich. Lock camera, plate, table grain, light, shadows, framing and upright glass jug in identical positions. The single square sandwich has now been cut ONCE diagonally into two triangular halves; gently separate them 1.5 cm and angle the front cut face toward the viewer, with one triangle only slightly tilted to reveal its inside. Preserve its original square footprint, SMALL portion, low overall height, pale white bread-like top and thin golden CRUSTS ON. Do not turn it into huge upright stuffed triangles. Crucial revealed construction: outer bread is a visibly very THIN CRISP GOLDEN shell about 1 mm thick at the cut edge, inside it a distinct soft smooth PALE SAVOURY BREAD CUSTARD layer about 3 mm thick, then neatly layered winter filling: modest thin cooked rosy duck slices, thin fresh milk cheese, tiny kumquat mustard, drained cucumber ribbon, a few thin amber mullet roe slices. Show clear visual contrast between brittle thin shell and creamy custard, no thick porous sliced bread throughout cut edge. Filling amount and sandwich height must match the intact reference; do not enlarge the duck or add lobster/caviar. Bare plate, no jus pool yet, jug upright. No wrapper, film, paper, napkin or packaging. No people, hands, body parts, silhouettes, human reflections, text, logos or watermark. Same photographic warm walnut/ivory/brass grade, 2000x1500 4:3.",
+      "credit": "AI-generated",
+      "generated_date": "2026-12-14",
+      "people_free_audit": true,
+      "wrapper_free": true,
+      "season": "winter",
+      "description": "Same winter sandwich cut diagonally, thin crisp shell and smooth pale savoury custard exposed.",
+      "refinement_prompt": "Precise food texture correction only. Keep every object, camera, plate, table grain, light, jug, both low triangular sandwich halves, crusts, filling amount, positions, size and whole composition IDENTICAL. On the EXPOSED CUT EDGES of each triangle, replace the porous soft bread crumb currently visible below and above the filling with a clearly SMOOTH SOFT PALE IVORY SAVOURY CUSTARD LAYER. It should have a delicate moist satiny custard sheen, not bread holes, not melted cheese, not cream oozing out. Immediately outside each custard layer retain a VERY THIN crisp golden bread shell about 1 mm thick with a clean brittle sharp edge. Keep the broad top faces looking like humble white bread with crusts ON; only the cut edge reveals the trick of crisp shell enclosing soft bread custard. Filling remains thin winter duck, milk cheese, tiny kumquat mustard, cucumber and amber mullet roe. Do not change the food quantity or sandwich height. No wrappers, film, paper, people, hands, human reflections, text, logos or new objects. Photorealism, same warm grade, 2000x1500 4:3."
+    },
+    {
+      "file": "bside/sig-pour.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1500
+      ],
+      "aspect_ratio": "4:3",
+      "bytes": 127974,
+      "webp_quality": 78,
+      "generation_prompt": "Edit only the jus jug and add jus in this exact reference photograph. Freeze the sandwich, two triangles, thin crisp golden shell, pale smooth savoury custard, winter filling, plate, walnut table grain, camera, framing, food portion and light EXACTLY. The small clear glass jug at upper right is now tilted on a simple visible dark walnut stand firmly resting on the counter; it is physically supported, not floating, same jug as before. Pour a short natural thin stream of warm CLEAR amber jus into a substantial small shallow pool (about 5 cm wide, enough to dip several bites) on the EMPTY right-hand portion of the plate, well away from sandwich so shell stays crisp. It must read as a real final pouring action, not just one droplet. No hands, person or human reflection. Keep jug and support within frame. No wrappers, film, packaging, paper, napkin, text, logos or other new objects. Same realistic warm dark walnut, ivory and brass grade. 2000x1500 4:3 landscape.",
+      "credit": "AI-generated",
+      "generated_date": "2026-12-14",
+      "people_free_audit": true,
+      "wrapper_free": true,
+      "season": "winter",
+      "description": "Same cut sandwich, supported glass jug pouring clear warm jus into dipping pool beside it."
+    },
+    {
+      "file": "bside/sig-spring.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1500
+      ],
+      "aspect_ratio": "4:3",
+      "bytes": 128086,
+      "webp_quality": 78,
+      "generation_prompt": "Edit this exact B-Side sandwich photo into a seasonal filling variant. Keep identical plate, camera, jug, walnut grain, light, framing, low sandwich height, crust-on white-bread-looking top faces, two separated triangles and their positions. The construction MUST remain very thin crisp golden bread shell around a soft smooth pale savoury bread custard layer. At cut edge, shell is only 1mm thick, pale ivory custard is a DISTINCT SMOOTH SATINY 3mm layer without bread holes; do not show thick porous bread throughout. Food has real delicate texture and modest portion, no giant stuffed triangles. Replace ONLY the winter filling with the seasonal ingredients listed below, in thin carefully controlled layers. No duck or winter filling remnants. No wrapper, film, plastic, paper, napkin, people, hands, human reflections, text or logos. 2000x1500 4:3, same walnut/ivory/brass grade. SPRING: milk-bread shell/custard, small stock-poached lobster pieces, a thin maqaw mayonnaise spread, drained pickled cucumber ribbons, little lettuce, a few tiny black caviar pearls. No pineapple, tomato, mushroom, mullet roe or sea urchin.",
+      "credit": "AI-generated",
+      "generated_date": "2026-12-14",
+      "people_free_audit": true,
+      "wrapper_free": true,
+      "season": "spring",
+      "description": "Seasonal thin crisp shell and pale savoury custard sandwich, matching winter plate and camera."
+    },
+    {
+      "file": "bside/sig-summer.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1500
+      ],
+      "aspect_ratio": "4:3",
+      "bytes": 122906,
+      "webp_quality": 78,
+      "generation_prompt": "Edit this exact B-Side sandwich photo into a seasonal filling variant. Keep identical plate, camera, jug, walnut grain, light, framing, low sandwich height, crust-on white-bread-looking top faces, two separated triangles and their positions. The construction MUST remain very thin crisp golden bread shell around a soft smooth pale savoury bread custard layer. At cut edge, shell is only 1mm thick, pale ivory custard is a DISTINCT SMOOTH SATINY 3mm layer without bread holes; do not show thick porous bread throughout. Food has real delicate texture and modest portion, no giant stuffed triangles. Replace ONLY the winter filling with the seasonal ingredients listed below, in thin carefully controlled layers. No duck or winter filling remnants. No wrapper, film, plastic, paper, napkin, people, hands, human reflections, text or logos. 2000x1500 4:3, same walnut/ivory/brass grade. SUMMER: milk-bread shell/custard, golden-orange fresh sea urchin lobes as main filling, very thin charred pineapple, little maqaw mayonnaise and lettuce. No lobster, caviar, mullet roe, mushroom or tomato.",
+      "credit": "AI-generated",
+      "generated_date": "2026-12-14",
+      "people_free_audit": true,
+      "wrapper_free": true,
+      "season": "summer",
+      "description": "Seasonal thin crisp shell and pale savoury custard sandwich, matching winter plate and camera."
+    },
+    {
+      "file": "bside/sig-autumn.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1500
+      ],
+      "aspect_ratio": "4:3",
+      "bytes": 134616,
+      "webp_quality": 78,
+      "generation_prompt": "Edit this exact B-Side sandwich photo into a seasonal filling variant. Keep identical plate, camera, jug, walnut grain, light, framing, low sandwich height, crust-on white-bread-looking top faces, two separated triangles and their positions. The construction MUST remain very thin crisp golden bread shell around a soft smooth pale savoury bread custard layer. At cut edge, shell is only 1mm thick, pale ivory custard is a DISTINCT SMOOTH SATINY 3mm layer without bread holes; do not show thick porous bread throughout. Food has real delicate texture and modest portion, no giant stuffed triangles. Replace ONLY the winter filling with the seasonal ingredients listed below, in thin carefully controlled layers. No duck or winter filling remnants. No wrapper, film, plastic, paper, napkin, people, hands, human reflections, text or logos. 2000x1500 4:3, same walnut/ivory/brass grade. AUTUMN: pale sourdough shell/custard, thin roasted shiitake slices as main filling, fermented tofu butter, drained red tomato, fine Sanxing scallion and a few thin amber mullet roe slices. No lettuce, cucumber, lobster, caviar, sea urchin or pineapple.",
+      "credit": "AI-generated",
+      "generated_date": "2026-12-14",
+      "people_free_audit": true,
+      "wrapper_free": true,
+      "season": "autumn",
+      "description": "Seasonal thin crisp shell and pale savoury custard sandwich, matching winter plate and camera."
+    },
+    {
+      "file": "bside/sig-winter.webp",
+      "ai_generated": true,
+      "source": "Built-in image_gen",
+      "dimensions": [
+        2000,
+        1500
+      ],
+      "aspect_ratio": "4:3",
+      "bytes": 129624,
+      "webp_quality": 78,
+      "generation_prompt": "Edit this exact photo into the next moment of the SAME sandwich. Lock camera, plate, table grain, light, shadows, framing and upright glass jug in identical positions. The single square sandwich has now been cut ONCE diagonally into two triangular halves; gently separate them 1.5 cm and angle the front cut face toward the viewer, with one triangle only slightly tilted to reveal its inside. Preserve its original square footprint, SMALL portion, low overall height, pale white bread-like top and thin golden CRUSTS ON. Do not turn it into huge upright stuffed triangles. Crucial revealed construction: outer bread is a visibly very THIN CRISP GOLDEN shell about 1 mm thick at the cut edge, inside it a distinct soft smooth PALE SAVOURY BREAD CUSTARD layer about 3 mm thick, then neatly layered winter filling: modest thin cooked rosy duck slices, thin fresh milk cheese, tiny kumquat mustard, drained cucumber ribbon, a few thin amber mullet roe slices. Show clear visual contrast between brittle thin shell and creamy custard, no thick porous sliced bread throughout cut edge. Filling amount and sandwich height must match the intact reference; do not enlarge the duck or add lobster/caviar. Bare plate, no jus pool yet, jug upright. No wrapper, film, paper, napkin or packaging. No people, hands, body parts, silhouettes, human reflections, text, logos or watermark. Same photographic warm walnut/ivory/brass grade, 2000x1500 4:3.",
+      "credit": "AI-generated",
+      "generated_date": "2026-12-14",
+      "people_free_audit": true,
+      "wrapper_free": true,
+      "season": "winter",
+      "description": "Same winter sandwich cut diagonally, thin crisp shell and smooth pale savoury custard exposed.",
+      "refinement_prompt": "Precise food texture correction only. Keep every object, camera, plate, table grain, light, jug, both low triangular sandwich halves, crusts, filling amount, positions, size and whole composition IDENTICAL. On the EXPOSED CUT EDGES of each triangle, replace the porous soft bread crumb currently visible below and above the filling with a clearly SMOOTH SOFT PALE IVORY SAVOURY CUSTARD LAYER. It should have a delicate moist satiny custard sheen, not bread holes, not melted cheese, not cream oozing out. Immediately outside each custard layer retain a VERY THIN crisp golden bread shell about 1 mm thick with a clean brittle sharp edge. Keep the broad top faces looking like humble white bread with crusts ON; only the cut edge reveals the trick of crisp shell enclosing soft bread custard. Filling remains thin winter duck, milk cheese, tiny kumquat mustard, cucumber and amber mullet roe. Do not change the food quantity or sandwich height. No wrappers, film, paper, people, hands, human reflections, text, logos or new objects. Photorealism, same warm grade, 2000x1500 4:3."
+    }
+  ],
+  "layer_notes": "All 22 explicitly listed IDs supplied (the brief labels the list as 19). Layers are isolated photographic composites, not a single exposure; seat values are tuned for a restrained sandwich on near-black ground. Transparent plate is stored at assets/photo/plate.webp.",
+  "scene_notes": "A fictional cinematic day in Taiwan, generated images rather than documentary records of real locations, schools, people or times. No stock images or external photographer attribution. Keep the existing bilingual visible AI disclosure.",
+  "bside_notes": "B-Side imagery and original graphic sleeves are AI-generated. No real album artwork or artist endorsement. The December 2026 photo audit excludes people, hands and human silhouettes from B-Side and layer assets.",
+  "bside_photo_audit": {
+    "date": "2026-12-13",
+    "scope": [
+      "assets/photo/bside/*.webp",
+      "assets/photo/layer/*.webp"
+    ],
+    "method": "Visual contact-sheet audit and enlarged inspection of interiors, storefront windows and drinks; replaced hand photos, mobile storefront diners and golden-tea background musicians.",
+    "result": "No people, hands or human silhouettes visible in audited files.",
+    "contact_sheet": ".taste-skill/v4-photo-sheet.png",
+    "dish_files_modified": false
+  },
+  "v5_menu_photography": {
+    "source_specifications": [
+      "js/bside.js course.photo.prompt",
+      "docs/concept-v5.md section 3"
+    ],
+    "method": "Built-in image_gen; generated each recipe independently, refined signature thin shells/custard and removed a cloche photographer reflection.",
+    "files": [
+      "dish-firstbeat",
+      "dish-outofloop",
+      "dish-closer",
+      "dish-betweenbeats",
+      "dish-offbeat",
+      "dish-threeacts",
+      "dish-splice",
+      "dish-firstbite",
+      "dish-undergloss",
+      "dish-oneseat",
+      "drink-pouchong",
+      "drink-jinxuan",
+      "drink-oolong",
+      "sig-wrapped",
+      "sig-open",
+      "sig-pour"
+    ],
+    "dimensions": [
+      2000,
+      1500
+    ],
+    "aspect_ratio": "4:3 landscape as specified in every course prompt",
+    "webp_quality": 78,
+    "maximum_bytes": 161528,
+    "contact_sheet": ".taste-skill/v5-photo-sheet.png",
+    "review": "Inspected all sixteen final assets together and inspected signature food structure, jug support and cloche close-ups; no people, hands, human silhouettes, human reflections, text or logos visible.",
+    "drinks": "All three re-shot to v5 recipes: still pouchong with winter-citrus peel and white pomelo; warm unsweetened Jin Xuan with toasted rice and a little pomelo peel; red oolong with lightly preserved green plum. No obsolete cocktail garnish."
+  },
+  "v6_signature_photography": {
+    "date": "2026-12-14",
+    "source": "BSIDE.signature.seasons and seasonDetails in js/bside.js; direct client removal of outer wrapping",
+    "files": [
+      "sig-spring",
+      "sig-summer",
+      "sig-autumn",
+      "sig-winter",
+      "sig-wrapped",
+      "sig-open",
+      "dish-splice",
+      "sig-pour"
+    ],
+    "dimensions": [
+      2000,
+      1500
+    ],
+    "webp_quality": 78,
+    "maximum_bytes": 128254,
+    "contact_sheet": ".taste-skill/v6-sig-sheet.png",
+    "concept": "The sandwich looks like plain everyday white bread; its cut face reveals a crisp shell over savoury bread custard and the seasonal filling. Clear jus is poured beside it at the counter last.",
+    "review": "Inspected all eight final photographs together; no packaging, people, hands, human reflections, text or logos visible. Pouring jug is visibly supported and the jus lands away from the sandwich.",
+    "main_filling": "Winter: scallion bread, Yilan duck, milk cheese, kumquat mustard, pickled cucumber, mullet roe",
+    "legacy_filename": "sig-wrapped.webp now depicts the intact sandwich only; its filename is retained for compatibility."
+  },
+  "v7_signature_photography": {
+    "date": "2026-12-14",
+    "review": "docs/review-v6.md issue 1",
+    "files": [
+      "sig-wrapped",
+      "sig-open",
+      "sig-winter",
+      "dish-splice",
+      "sig-pour",
+      "sig-spring",
+      "sig-summer",
+      "sig-autumn"
+    ],
+    "dimensions": [
+      2000,
+      1500
+    ],
+    "webp_quality": 78,
+    "maximum_bytes": 149410,
+    "contact_sheet": ".taste-skill/v7-sig-sheet.png",
+    "method": "Built-in image_gen: whole uncut crust-on square generated first, then reference edits for cut face and pouring action; seasonal variants derived from the same cut frame.",
+    "construction": "Thin golden crisp shell with white-bread-looking top, smooth pale savoury bread custard, controlled low seasonal filling; crusts retained.",
+    "main_filling": "Winter duck, milk cheese, kumquat mustard, cucumber, mullet roe.",
+    "review_result": "Inspected full contact sheet and enlarged cut-edge detail. First view is genuinely whole and uncut; cut and pour keep the same plate, camera, low food quantity and setting. Pour uses visible walnut support and a substantial dipping pool beside food. No wrappers or people."
+  }
+}

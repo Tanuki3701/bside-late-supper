@@ -1,0 +1,267 @@
+{
+  "generator": "Built-in image_gen.imagegen",
+  "generatedOn": "2026-12-18",
+  "sandwichPrompt": "Use case: photorealistic-natural. Asset: B-Side Taipei restaurant website food photograph. 4:3 landscape. Dark walnut table, low warm brass side light, dark quiet background, ivory porcelain plate entirely clean and dry. Restaurant tasting portion. Two triangular sandwich halves STANDING UPRIGHT ON THEIR CRUST EDGE, freshly CUT SURFACES FULLY FACING CAMERA, at low eye-level three-quarter camera angle. Thin pale crisp bread exterior, soft savoury bread custard layer. Realistic appetizing food textures, precise layers, modest portions, no excessive filling. Absolutely NO sauce on plate, NO liquid, NO jus, NO jug, NO pitcher, NO pouring, NO flat-lying sandwich, NO people, NO hands, NO text, NO logos. ",
+  "drinkPrompt": "Use case: photorealistic-natural. Website drink photograph for B-Side late-night restaurant Taipei. Landscape 4:3 composition, dark walnut counter, dark quiet backdrop, warm restrained side lighting, realistic natural textures. One elegant drink vessel as main subject, no people, no hands, no text or logos, no alcohol bottles. ",
+  "assets": [
+    {
+      "path": "assets/photo/bside/sig-winter.webp",
+      "source": "exec-242995b1-6edb-4557-b7a7-59d85fdd6b21.png",
+      "prompt": "Use case: photorealistic-natural. Premium editorial food photograph of a REAL hand-made winter duck sandwich for B-Side restaurant. Reference autumn photograph is the quality and material realism target: irregular toasted artisan bread crumb, torn natural edges, authentic cooked ingredients, appetizing moisture, directional warm side light, natural optical depth of field. Rebuild winter food from scratch, do not copy synthetic foam or plastic textures. Same ivory porcelain plate, dark walnut table, brass lamp base cropped at left, dark background. Landscape 4:3. Bread is crisp golden three-scallion artisan bread shell with irregular blisters, naturally variable toasted crust and green scallion baked into crust; tender pale-yellow savoury bread custard inside. Real pan-roasted Yilan duck breast cut medium, rosy meat centre with discernible fine muscle fibres and browned rendered fat edge, irregular overlapping slices rather than one uniform slab. Thin fresh-milk white cheese softly yielding with naturally uneven edge, thin smear of smooth glossy kumquat mustard, delicate wet folded pickled cucumber ribbons, two or three thin translucent amber mullet roe slices. Realistic modest filling, subtle natural asymmetry. No mustard seeds, beads, granules, pellets, fish eggs, or caviar. No overly smooth plastic sheets, ham, foam, sponge rubber, CGI, illustration, oversharpening, perfect repeated pores. Clean plate, no sauce pooling or pouring, no jug, no text, logos, utensils or hands. AFTER CUTTING: two triangular halves cut corner to corner, standing upright on their crust edges with cut faces facing camera, layers clearly readable. Match composition, camera, appetizing realism and crust texture of autumn reference 1, but use ONLY winter filling described here, no mushrooms or tomatoes. Reference 2 is only the old winter arrangement; replace all its food with freshly photographed real artisan materials. Natural focus on front cut faces with gentle falloff behind.",
+      "state": "after-cut"
+    },
+    {
+      "path": "assets/photo/bside/sig-spring.webp",
+      "source": "exec-4dcd7ff9-3d7e-46fa-89a2-f2a8e2141a14.png"
+    },
+    {
+      "path": "assets/photo/bside/sig-summer.webp",
+      "source": "exec-bf968a1c-d89e-4b9f-a321-59d97cf32a4a.png"
+    },
+    {
+      "path": "assets/photo/bside/sig-autumn.webp",
+      "source": "exec-0b1b0132-af93-434a-bb7d-ac702f44fe3d.png"
+    },
+    {
+      "path": "assets/photo/bside/drink-pouchong.webp",
+      "source": "exec-0adf5022-9087-4593-8c29-44e305e21ce2.png"
+    },
+    {
+      "path": "assets/photo/bside/drink-jinxuan.webp",
+      "source": "exec-2b7dab8a-25c4-4c8c-8a8d-f004305665b6.png"
+    },
+    {
+      "path": "assets/photo/bside/drink-oolong.webp",
+      "source": "exec-e6ba4e5d-1025-44b3-ad61-7f90cc5f22d9.png"
+    },
+    {
+      "path": "assets/photo/bside/sig-wrapped.webp",
+      "source": "exec-3f45110b-be12-4da3-b16f-d5f658a9a88c.png",
+      "state": "before-cut",
+      "prompt": "Use case: photorealistic-natural. Premium editorial food photograph of a REAL hand-made winter duck sandwich for B-Side restaurant. Reference autumn photograph is the quality and material realism target: irregular toasted artisan bread crumb, torn natural edges, authentic cooked ingredients, appetizing moisture, directional warm side light, natural optical depth of field. Rebuild winter food from scratch, do not copy synthetic foam or plastic textures. Same ivory porcelain plate, dark walnut table, brass lamp base cropped at left, dark background. Landscape 4:3. Bread is crisp golden three-scallion artisan bread shell with irregular blisters, naturally variable toasted crust and green scallion baked into crust; tender pale-yellow savoury bread custard inside. Real pan-roasted Yilan duck breast cut medium, rosy meat centre with discernible fine muscle fibres and browned rendered fat edge, irregular overlapping slices rather than one uniform slab. Thin fresh-milk white cheese softly yielding with naturally uneven edge, thin smear of smooth glossy kumquat mustard, delicate wet folded pickled cucumber ribbons, two or three thin translucent amber mullet roe slices. Realistic modest filling, subtle natural asymmetry. No mustard seeds, beads, granules, pellets, fish eggs, or caviar. No overly smooth plastic sheets, ham, foam, sponge rubber, CGI, illustration, oversharpening, perfect repeated pores. Clean plate, no sauce pooling or pouring, no jug, no text, logos, utensils or hands. BEFORE CUTTING: one whole square sandwich resting flat, unbroken square top without diagonal seam. Three-quarter view from slightly above. Reference 1 defines the new winter food textures and filling, shown here before cutting. Reference 2 is COMPOSITION ONLY: preserve plate, framing and sandwich position; do NOT copy its synthetic bread or ham. Top face must occupy roughly x=23% to 76%, y=26% to 60% of image. Projected four top corners approximately back-left (45%,27%), back-right (76%,37%), front-right (59%,60%), front-left (23%,47%). Corner-to-corner cutting diagonal is back-left to front-right, so do not rotate or shift sandwich. Reference 3 autumn is the realism quality target. Top is artisan baked bread with natural irregular blistered golden crust, fine scallion flecks, small uneven browned patches and a credible delicate crust, not a porous foam pad. Filling slightly peeking naturally at edge, real roasted duck grain and rendered fat, lightly folded cheese rather than ruler-straight plastic. Match the first reference winter sandwich ingredients exactly."
+    },
+    {
+      "path": "assets/photo/bside/sig-cutting.webp",
+      "source": "exec-4c3ebfb8-df1e-4b91-bed8-f99fecf8c106.png",
+      "state": "hand-cutting",
+      "prompt": "Use case: precise-object-edit. Generate replacement restaurant food photograph using reference only for consistent scene: ivory porcelain plate, dark walnut table, brass lamp at left, dark backdrop, warm side light, low three-quarter camera, landscape 4:3. Winter B-Side sandwich: thin crisp pale white bread shell with green Sanxing scallion flecks, soft pale-yellow savoury bread custard, pink sliced Yilan duck breast, thin white Liuying milk cheese, thin green pickled cucumber ribbons, very thin translucent amber-orange mullet roe SLICES. Kumquat mustard is a THIN SMOOTH GLOSSY GOLDEN-ORANGE SPREAD, continuous silky texture. Completely REMOVE all yellow mustard seed spheres from reference. NO granules, beads, seeds, pellets, caviar or roe eggs anywhere. Mullet roe is flat thin slices only, never granular. Clean dry plate, no sauce poured or pooled, no jugs, no text, no logos. Keep food realistic and modestly portioned. CUTTING PROCESS: the exact square sandwich from reference 1 is resting flat on the plate. A clean realistic stainless-steel kitchen knife is partway through its diagonal from corner to opposite corner. Halves still together, not upright. Two natural clean adult cook hands partly visible at upper frame: one holding knife handle, one lightly securing the far side safely away from blade. Accurate anatomy. Reference 1 defines the new seedless sandwich; reference 2 defines the cutting action and framing ONLY. Do not carry over any yellow beads from reference 2. All spread perfectly smooth with no seeds or grains, amber roe in flat slices. Same camera and scene."
+    },
+    {
+      "path": "assets/photo/bside/hands-cut.webp",
+      "source": "exec-4c3ebfb8-df1e-4b91-bed8-f99fecf8c106.png",
+      "prompt": "Use case: precise-object-edit. Generate replacement restaurant food photograph using reference only for consistent scene: ivory porcelain plate, dark walnut table, brass lamp at left, dark backdrop, warm side light, low three-quarter camera, landscape 4:3. Winter B-Side sandwich: thin crisp pale white bread shell with green Sanxing scallion flecks, soft pale-yellow savoury bread custard, pink sliced Yilan duck breast, thin white Liuying milk cheese, thin green pickled cucumber ribbons, very thin translucent amber-orange mullet roe SLICES. Kumquat mustard is a THIN SMOOTH GLOSSY GOLDEN-ORANGE SPREAD, continuous silky texture. Completely REMOVE all yellow mustard seed spheres from reference. NO granules, beads, seeds, pellets, caviar or roe eggs anywhere. Mullet roe is flat thin slices only, never granular. Clean dry plate, no sauce poured or pooled, no jugs, no text, no logos. Keep food realistic and modestly portioned. CUTTING PROCESS: the exact square sandwich from reference 1 is resting flat on the plate. A clean realistic stainless-steel kitchen knife is partway through its diagonal from corner to opposite corner. Halves still together, not upright. Two natural clean adult cook hands partly visible at upper frame: one holding knife handle, one lightly securing the far side safely away from blade. Accurate anatomy. Reference 1 defines the new seedless sandwich; reference 2 defines the cutting action and framing ONLY. Do not carry over any yellow beads from reference 2. All spread perfectly smooth with no seeds or grains, amber roe in flat slices. Same camera and scene.",
+      "state": "hand-cutting"
+    },
+    {
+      "path": "assets/photo/bside/sig-open.webp",
+      "source": "exec-242995b1-6edb-4557-b7a7-59d85fdd6b21.png",
+      "prompt": "Use case: photorealistic-natural. Premium editorial food photograph of a REAL hand-made winter duck sandwich for B-Side restaurant. Reference autumn photograph is the quality and material realism target: irregular toasted artisan bread crumb, torn natural edges, authentic cooked ingredients, appetizing moisture, directional warm side light, natural optical depth of field. Rebuild winter food from scratch, do not copy synthetic foam or plastic textures. Same ivory porcelain plate, dark walnut table, brass lamp base cropped at left, dark background. Landscape 4:3. Bread is crisp golden three-scallion artisan bread shell with irregular blisters, naturally variable toasted crust and green scallion baked into crust; tender pale-yellow savoury bread custard inside. Real pan-roasted Yilan duck breast cut medium, rosy meat centre with discernible fine muscle fibres and browned rendered fat edge, irregular overlapping slices rather than one uniform slab. Thin fresh-milk white cheese softly yielding with naturally uneven edge, thin smear of smooth glossy kumquat mustard, delicate wet folded pickled cucumber ribbons, two or three thin translucent amber mullet roe slices. Realistic modest filling, subtle natural asymmetry. No mustard seeds, beads, granules, pellets, fish eggs, or caviar. No overly smooth plastic sheets, ham, foam, sponge rubber, CGI, illustration, oversharpening, perfect repeated pores. Clean plate, no sauce pooling or pouring, no jug, no text, logos, utensils or hands. AFTER CUTTING: two triangular halves cut corner to corner, standing upright on their crust edges with cut faces facing camera, layers clearly readable. Match composition, camera, appetizing realism and crust texture of autumn reference 1, but use ONLY winter filling described here, no mushrooms or tomatoes. Reference 2 is only the old winter arrangement; replace all its food with freshly photographed real artisan materials. Natural focus on front cut faces with gentle falloff behind.",
+      "state": "after-cut"
+    },
+    {
+      "path": "assets/photo/bside/dish-splice.webp",
+      "source": "exec-242995b1-6edb-4557-b7a7-59d85fdd6b21.png",
+      "prompt": "Use case: photorealistic-natural. Premium editorial food photograph of a REAL hand-made winter duck sandwich for B-Side restaurant. Reference autumn photograph is the quality and material realism target: irregular toasted artisan bread crumb, torn natural edges, authentic cooked ingredients, appetizing moisture, directional warm side light, natural optical depth of field. Rebuild winter food from scratch, do not copy synthetic foam or plastic textures. Same ivory porcelain plate, dark walnut table, brass lamp base cropped at left, dark background. Landscape 4:3. Bread is crisp golden three-scallion artisan bread shell with irregular blisters, naturally variable toasted crust and green scallion baked into crust; tender pale-yellow savoury bread custard inside. Real pan-roasted Yilan duck breast cut medium, rosy meat centre with discernible fine muscle fibres and browned rendered fat edge, irregular overlapping slices rather than one uniform slab. Thin fresh-milk white cheese softly yielding with naturally uneven edge, thin smear of smooth glossy kumquat mustard, delicate wet folded pickled cucumber ribbons, two or three thin translucent amber mullet roe slices. Realistic modest filling, subtle natural asymmetry. No mustard seeds, beads, granules, pellets, fish eggs, or caviar. No overly smooth plastic sheets, ham, foam, sponge rubber, CGI, illustration, oversharpening, perfect repeated pores. Clean plate, no sauce pooling or pouring, no jug, no text, logos, utensils or hands. AFTER CUTTING: two triangular halves cut corner to corner, standing upright on their crust edges with cut faces facing camera, layers clearly readable. Match composition, camera, appetizing realism and crust texture of autumn reference 1, but use ONLY winter filling described here, no mushrooms or tomatoes. Reference 2 is only the old winter arrangement; replace all its food with freshly photographed real artisan materials. Natural focus on front cut faces with gentle falloff behind.",
+      "state": "after-cut"
+    },
+    {
+      "path": "assets/photo/bside/sandwich-cut.webp",
+      "source": "exec-242995b1-6edb-4557-b7a7-59d85fdd6b21.png",
+      "prompt": "Use case: photorealistic-natural. Premium editorial food photograph of a REAL hand-made winter duck sandwich for B-Side restaurant. Reference autumn photograph is the quality and material realism target: irregular toasted artisan bread crumb, torn natural edges, authentic cooked ingredients, appetizing moisture, directional warm side light, natural optical depth of field. Rebuild winter food from scratch, do not copy synthetic foam or plastic textures. Same ivory porcelain plate, dark walnut table, brass lamp base cropped at left, dark background. Landscape 4:3. Bread is crisp golden three-scallion artisan bread shell with irregular blisters, naturally variable toasted crust and green scallion baked into crust; tender pale-yellow savoury bread custard inside. Real pan-roasted Yilan duck breast cut medium, rosy meat centre with discernible fine muscle fibres and browned rendered fat edge, irregular overlapping slices rather than one uniform slab. Thin fresh-milk white cheese softly yielding with naturally uneven edge, thin smear of smooth glossy kumquat mustard, delicate wet folded pickled cucumber ribbons, two or three thin translucent amber mullet roe slices. Realistic modest filling, subtle natural asymmetry. No mustard seeds, beads, granules, pellets, fish eggs, or caviar. No overly smooth plastic sheets, ham, foam, sponge rubber, CGI, illustration, oversharpening, perfect repeated pores. Clean plate, no sauce pooling or pouring, no jug, no text, logos, utensils or hands. AFTER CUTTING: two triangular halves cut corner to corner, standing upright on their crust edges with cut faces facing camera, layers clearly readable. Match composition, camera, appetizing realism and crust texture of autumn reference 1, but use ONLY winter filling described here, no mushrooms or tomatoes. Reference 2 is only the old winter arrangement; replace all its food with freshly photographed real artisan materials. Natural focus on front cut faces with gentle falloff behind.",
+      "state": "after-cut"
+    },
+    {
+      "path": "assets/photo/bside/dish-betweenbeats.webp",
+      "source": "exec-4950f4fe-965d-4020-a2f3-53e459622445.png",
+      "prompt": "Use case: precise-object-edit. Edit THIS ORIGINAL PHOTOGRAPH only, not a new food photograph. Remove the small silver cloche completely from the left side of the ivory plate, including knob, rim, reflection, cast shadow and any ghost outline. Reconstruct the same clean continuous ivory plate surface, warm light falloff, fine ceramic texture, rim and curvature where it stood; behind the removed knob reconstruct the walnut table naturally. Keep EVERYTHING ELSE as close to source as possible: identical vol-au-vent shape, exact flaky pastry layers, same lobster pieces, kumquat positions, chopped chives, sauce, plate, table grain, brass glow upper left, lighting and color. Do not restyle, rearrange, add steam, sharpen or reimagine the food. Preserve dish size and horizontal position (dish centered at approximately x41% of image). Extend canvas VERTICALLY from 1438x958 (3:2) to a 4:3 landscape composition, outpainting approximately 60 pixels of matching walnut table above and 60 pixels of plate/table below at original source scale. Retain entire original width and content without horizontal cropping or stretching. The source image occupies the middle 89% of output height; original dish simply moves down by the added upper border. No cloche anywhere, no hand, no utensils, no text, no logos. Output 4:3 landscape, intended final 2000x1500.",
+      "generatedOn": "2026-12-19",
+      "dimensions": [
+        2000,
+        1500
+      ],
+      "verification": "Compared final WebP side by side with original screenshot crop: same recognizable pastry shape and lobster/kumquat/chive arrangement, original warm scene preserved; cloche and shadow removed, clean continuous plate, vertical 4:3 extension. Minor generative texture differences remain, not a pixel-identical dish preservation.",
+      "inputImage": "docs/source-crops/a4-original-from-screenshot.png"
+    },
+    {
+      "path": "assets/photo/bside/sig-wrapped-spring.webp",
+      "source": "exec-aea8025a-9ee0-43bf-989d-54bd73e02cb5.png",
+      "prompt": "Use case: precise-object-edit. Restaurant editorial food photograph. Transform reference 1's two upright triangular halves into the SAME sandwich BEFORE CUTTING: one intact whole square sandwich resting flat on same ivory porcelain plate, with unbroken square bread top, no diagonal seam or knife marks. Reference 1 defines bread type, crust colour, filling and scene exactly. Reference 2 defines ONLY camera and composition: three-quarter from slightly above, square top approximately corners back-left (44%,27%), back-right (77%,38%), front-right (59%,60%), front-left (22%,46%). Sandwich centered on plate, whole silhouette roughly x22–77%, y27–78%. Same dark walnut table, warm side light and natural depth of field as reference 1. Real edible artisan bread with irregular crumb and natural toasted crust, believable fresh ingredients, not foam or plastic sheets. Filling peeks at side edges, restrained and handmade. No sauces poured, no pooled sauce, no utensils, hands, text or logos. Landscape 4:3. SPRING ONLY: pale soft milk bread with delicate lightly toasted golden edge, cooked lobster pieces with white flesh and red edges, thin creamy maqaw mayonnaise, pickled cucumber ribbons, folded fresh green lettuce, a little black caviar tucked inside. Retain pale-yellow tender bread custard visible in reference 1. No duck, scallions baked in bread, pineapple, mushrooms or roe slices.",
+      "state": "before-cut",
+      "season": "spring",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "generatedOn": "2026-12-19"
+    },
+    {
+      "path": "assets/photo/bside/sig-wrapped-summer.webp",
+      "source": "exec-51f8844c-c31c-4e0d-9709-e7793c1c8fb9.png",
+      "prompt": "Use case: precise-object-edit. Restaurant editorial food photograph. Transform reference 1's two upright triangular halves into the SAME sandwich BEFORE CUTTING: one intact whole square sandwich resting flat on same ivory porcelain plate, with unbroken square bread top, no diagonal seam or knife marks. Reference 1 defines bread type, crust colour, filling and scene exactly. Reference 2 defines ONLY camera and composition: three-quarter from slightly above, square top approximately corners back-left (44%,27%), back-right (77%,38%), front-right (59%,60%), front-left (22%,46%). Sandwich centered on plate, whole silhouette roughly x22–77%, y27–78%. Same dark walnut table, warm side light and natural depth of field as reference 1. Real edible artisan bread with irregular crumb and natural toasted crust, believable fresh ingredients, not foam or plastic sheets. Filling peeks at side edges, restrained and handmade. No sauces poured, no pooled sauce, no utensils, hands, text or logos. Landscape 4:3. SUMMER ONLY: pale soft milk bread with delicate lightly toasted golden edge, fresh orange Penghu sea urchin lobes, a little golden torched pineapple with char marks, thin creamy maqaw mayonnaise, folded fresh green lettuce. Retain pale-yellow tender bread custard visible in reference 1. No lobster, cucumber, caviar, duck, scallions baked in bread, mushrooms or roe slices. Exact summer ingredients and bread from reference 1.",
+      "state": "before-cut",
+      "season": "summer",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "generatedOn": "2026-12-19"
+    },
+    {
+      "path": "assets/photo/bside/sig-wrapped-autumn.webp",
+      "source": "exec-da82c1e9-7c2c-4228-b086-050fc6c75a21.png",
+      "prompt": "Use case: precise-object-edit. Restaurant editorial food photograph. Transform reference 1's two upright triangular halves into the SAME sandwich BEFORE CUTTING: one intact whole square sandwich resting flat on same ivory porcelain plate, with unbroken square bread top, no diagonal seam or knife marks. Reference 1 defines bread type, crust colour, filling and scene exactly. Reference 2 defines ONLY camera and composition: three-quarter from slightly above, square top approximately corners back-left (44%,27%), back-right (77%,38%), front-right (59%,60%), front-left (22%,46%). Sandwich centered on plate, whole silhouette roughly x22–77%, y27–78%. Same dark walnut table, warm side light and natural depth of field as reference 1. Real edible artisan bread with irregular crumb and natural toasted crust, believable fresh ingredients, not foam or plastic sheets. Filling peeks at side edges, restrained and handmade. No sauces poured, no pooled sauce, no utensils, hands, text or logos. Landscape 4:3. AUTUMN ONLY: artisan sourdough bread, natural irregular crumb with crisp lightly golden crust exactly as reference 1 (no scallion omelette bread). Filling of roasted Puli shiitake slices, thin fermented-tofu butter, ripe red Meinong tomato slices, fresh green scallion and thin translucent amber mullet roe slices. Match ingredient quantities and realistic texture of reference 1. No duck, cheese, lobster, caviar, cucumber or pineapple. Do not add unrelated ingredients.",
+      "state": "before-cut",
+      "season": "autumn",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "generatedOn": "2026-12-19"
+    },
+    {
+      "path": "assets/photo/bside/storefront.webp",
+      "source": "exec-64c65a8e-ee91-45d7-8ba1-b539a43379c4.png",
+      "prompt": "Use case: precise-object-edit. Edit ONLY the old B-SIDE shop sign in reference 1, preserving all other photographic content exactly: composition, camera, building, windows, interior furnishings, rainfall, wet street, skyline, colours and exposure. Replace old red uppercase B-SIDE sign with the exact new logo from reference 2 as physically mounted neon on wall. Logo: pink neon vinyl-record circle at LEFT, inner pink circle, two short curved groove arcs, tiny centre hole; amber tone-arm slants down from top-right into ring. Large rounded cream-white neon tube letters EXACTLY 'B-Side' (mixed case capital B and S, hyphen) crossing ring and extending right. Smaller amber italic script EXACTLY 'late supper' below right. Match logo geometry of reference 2, not a generic round badge, no uppercase SIDE. Real glass neon tubes, plausible mounts, restrained pink/amber reflected glow on nearby wet wall and surfaces. No new signs or changes elsewhere. Preserve original aspect and pixel composition. Landscape storefront photograph. Replace existing small sign above the upstairs window in its current location, sized to fit that wall band; do not enlarge or relocate it. Preserve large dark wall at left for website text.",
+      "dimensions": [
+        2000,
+        1300
+      ],
+      "generatedOn": "2026-12-19",
+      "generator": "Built-in image_gen.imagegen"
+    },
+    {
+      "path": "assets/photo/bside/storefront-m.webp",
+      "source": "exec-8cef0ba3-5177-477e-88b6-db5294515d4d.png",
+      "prompt": "Use case: precise-object-edit. Edit ONLY the old B-SIDE shop sign in reference 1, preserving all other photographic content exactly: composition, camera, building, windows, interior furnishings, rainfall, wet street, skyline, colours and exposure. Replace old red uppercase B-SIDE sign with the exact new logo from reference 2 as physically mounted neon on wall. Logo: pink neon vinyl-record circle at LEFT, inner pink circle, two short curved groove arcs, tiny centre hole; amber tone-arm slants down from top-right into ring. Large rounded cream-white neon tube letters EXACTLY 'B-Side' (mixed case capital B and S, hyphen) crossing ring and extending right. Smaller amber italic script EXACTLY 'late supper' below right. Match logo geometry of reference 2, not a generic round badge, no uppercase SIDE. Real glass neon tubes, plausible mounts, restrained pink/amber reflected glow on nearby wet wall and surfaces. No new signs or changes elsewhere. Preserve original aspect and pixel composition. Portrait mobile storefront photograph. Replace red sign above curved upstairs window only. Same new logo on that wall, perspective matched to curved facade. Keep all the original street, building, rain, plants, window and framing. Reference 3 shows successful matching sign in alternate view, use same physical logo. Preserve tall 12:17 aspect, no crop.",
+      "dimensions": [
+        1200,
+        1700
+      ],
+      "generatedOn": "2026-12-19",
+      "generator": "Built-in image_gen.imagegen"
+    },
+    {
+      "path": "assets/photo/bside/door.webp",
+      "source": "exec-855c3e6c-861a-491c-b7bb-740fab415954.png",
+      "prompt": "Use case: precise-object-edit. Edit ONLY the old B-SIDE shop sign in reference 1, preserving all other photographic content exactly: composition, camera, building, windows, interior furnishings, rainfall, wet street, skyline, colours and exposure. Replace old red uppercase B-SIDE sign with the exact new logo from reference 2 as physically mounted neon on wall. Logo: pink neon vinyl-record circle at LEFT, inner pink circle, two short curved groove arcs, tiny centre hole; amber tone-arm slants down from top-right into ring. Large rounded cream-white neon tube letters EXACTLY 'B-Side' (mixed case capital B and S, hyphen) crossing ring and extending right. Smaller amber italic script EXACTLY 'late supper' below right. Match logo geometry of reference 2, not a generic round badge, no uppercase SIDE. Real glass neon tubes, plausible mounts, restrained pink/amber reflected glow on nearby wet wall and surfaces. No new signs or changes elsewhere. Preserve original aspect and pixel composition. Portrait doorway photograph. Replace ONLY the small rectangular B-SIDE lightbox plaque at upper right beside door, with a compact elegant version of new neon logo on a dark backing, within roughly same mounting location and plausible small size. Pink record circles at left, cream rounded 'B-Side', amber arm and small amber italic 'late supper'. Preserve doorway, wood panels, steps, lamps, plants, textured wall and wet pavement exactly. Retain original tall 12:17 frame. Ref2 is the exact logo. No new large sign or extra lettering.",
+      "dimensions": [
+        1200,
+        1700
+      ],
+      "generatedOn": "2026-12-19",
+      "generator": "Built-in image_gen.imagegen"
+    }
+  ],
+  "winterAliases": [
+    "assets/photo/bside/sig-open.webp",
+    "assets/photo/bside/sig-pour.webp",
+    "assets/photo/bside/dish-splice.webp",
+    "assets/photo/bside/sandwich-cut.webp"
+  ],
+  "seasonalFillings": {
+    "winter": "Sanxing scallion crisp bread shell, pale-yellow soft savoury bread custard, pink sliced Yilan duck breast, white Liuying fresh-milk cheese slice, thin smooth glossy golden-orange kumquat mustard spread without seeds or grains, thin pickled cucumber ribbons, thin translucent amber-orange mullet roe slices; no granules or beads",
+    "spring": "milk bread, cooked lobster pieces, thin maqaw mayonnaise, drained pickled cucumber, lettuce, tiny caviar garnish inside",
+    "summer": "milk bread, fresh orange sea urchin, small charred pineapple pieces, thin maqaw mayonnaise, lettuce",
+    "autumn": "sourdough bread, roasted shiitake slices, thin fermented tofu butter, tomato, scallion and thin mullet roe"
+  },
+  "drinkSubjects": {
+    "pouchong": "A tall slender clear highball glass with pale golden pomelo pouchong tea SODA, visibly sparkling tiny bubbles rising through clear ice, a thin curled citrus peel. Slight condensation. White pomelo segment discreetly beside glass. Clean bright refreshing appearance.",
+    "jinxuan": "A low wide clear tumbler of deep ruby-red roselle STRAWBERRY FRUIT DRINK, still not sparkling, small clear ice cubes, one halved strawberry discreetly beside glass, elegant ruby translucency and condensation. Absolutely no tea cups.",
+    "oolong": "A small warm ivory ceramic TEA CUP containing clear warm amber Jin Xuan tea, gentle natural steam, a tiny shallow dish with a few toasted rice grains beside it. No ice, no tall glass, no pitcher. Intimate warm tea service."
+  },
+  "processStates": {
+    "beforeCut": {
+      "path": "assets/photo/bside/sig-wrapped.webp",
+      "description": "One intact square sandwich, no diagonal cut or seam, same ivory plate and warm light."
+    },
+    "handCutting": {
+      "path": "assets/photo/bside/sig-cutting.webp",
+      "alias": "assets/photo/bside/hands-cut.webp",
+      "description": "Two hands and a real knife visibly slicing the square sandwich diagonally; halves not yet upright."
+    },
+    "afterCut": {
+      "path": "assets/photo/bside/sig-open.webp",
+      "description": "Two upright triangular halves with cut faces toward camera."
+    }
+  },
+  "cacheVersioning": {
+    "builder": "tools/pages/assets.py",
+    "runtimeMap": "js/photo-assets.js",
+    "scheme": "SHA-256 first twelve hex digits inserted before image extension; JS and CSS use content-hash query strings.",
+    "hero": "sig-open",
+    "process": "sig-wrapped -> sig-cutting -> sig-open",
+    "audit": "docs/image-audit/verification.json"
+  },
+  "winterRegeneration": {
+    "generator": "Built-in image_gen.imagegen",
+    "date": "2026-12-19",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "reference": "assets/photo/bside/sig-autumn.webp",
+    "topFaceCornersPercent": {
+      "backLeft": [
+        44,
+        27
+      ],
+      "backRight": [
+        77,
+        38
+      ],
+      "frontRight": [
+        59,
+        60
+      ],
+      "frontLeft": [
+        22,
+        46
+      ]
+    },
+    "verification": "Compared final whole and upright images against autumn: artisan crust, irregular duck slices with browned fat and rosy grain, yielding cheese, no beads or filling granules. Cutting images left unchanged."
+  },
+  "winterRegenerationHistory": [
+    {
+      "generator": "Built-in image_gen.imagegen",
+      "date": "2026-12-18",
+      "verification": "Viewed all seven replacement WebP files: no filling granules, beads or seeds; whole, diagonal cutting, upright finished states are distinct and consistent.",
+      "dimensions": [
+        1448,
+        1086
+      ]
+    }
+  ],
+  "a4EditHistory": [
+    {
+      "path": "assets/photo/bside/dish-betweenbeats.webp",
+      "source": "exec-45d182ff-affa-4572-b383-b6480cf462db.png",
+      "prompt": "Use case: photorealistic-natural. Regenerate this restaurant photograph, preserving ivory porcelain plate, dark walnut tabletop, warm side light, slightly elevated three-quarter camera angle, restrained luxury restaurant editorial style and 4:3 framing. Main subject centered on plate: Penghu lobster vol-au-vent, a round tall hand-made flaky puff-pastry case with distinct delicate golden laminated layers, filled with succulent cooked lobster meat, a LITTLE clear glossy shellfish sauce inside the pastry, a few tiny fresh kumquat pieces and finely cut chives. Real edible food, natural irregularity, delicate texture, natural depth of field. Correct the cloche physics completely: a LARGE polished silver serving cloche whose circular rim DIAMETER EXACTLY MATCHES THE OUTER DIAMETER OF THE IVORY PLATE, large enough to cover the entire plate. Show the instant after removal: clean natural server hand with small white cuff grips its top knob at upper edge, lifting the cloche above and slightly behind the plate, tilted so its large rim is visible, upper dome partly cropped out of frame. Its rim spans roughly the same image width as the plate; it is NOT a miniature dome beside the pastry and NOT resting on the plate next to food. The entire pastry is revealed, with a faint delicate wisp of steam. Compose the broad cloche rim across upper frame while keeping lobster pastry unobscured in lower center. Plausible reflective silver, warm restrained reflections, clean plate, no sauce puddle, no text or logos. No extra utensils or dishes.",
+      "generatedOn": "2026-12-19",
+      "dimensions": [
+        2000,
+        1500
+      ],
+      "verification": "Viewed final image: plate-sized silver cloche lifted above pastry, broad rim matches plate diameter, natural partial hand and cuff, faint steam, flaky lobster pastry and clean plate."
+    }
+  ],
+  "signageUpdate": {
+    "reference": "tools/pages/mk.py neon_logo, viewed in screenshot of index.html",
+    "date": "2026-12-19",
+    "updated": [
+      "assets/photo/bside/storefront.webp",
+      "assets/photo/bside/storefront-m.webp",
+      "assets/photo/bside/door.webp"
+    ],
+    "checkedNoShopSign": [
+      "counter.webp",
+      "kitchen-pass.webp",
+      "records.webp",
+      "dawn.webp",
+      "hands.webp",
+      "turntable.webp",
+      "vinyl.webp"
+    ],
+    "checkedOtherBrandAsset": "label.webp is a record-label graphic, not shop signage; retained",
+    "verification": "Viewed all three new photographs: mixed-case B-Side and late supper, pink record rings, amber arm, cream neon letters, plausible mounted signage and glow; original compositions and dimensions retained, with minor generated scene texture variation."
+  }
+}
