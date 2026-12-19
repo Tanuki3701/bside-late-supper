@@ -88,7 +88,10 @@ def page(title_zh,title_en,cur,main,css='',js='',body=''):
     {a('menu.html','menu','點唱菜單','Menu & music')}
     {a('signature.html','signature','招牌三明治','Signature')}
     {a('index.html#seat','seat','到店指南','Visit')}
-    <i class="nav-disc" aria-hidden="true"></i>
+    <div class="nav-disc" aria-hidden="true">
+      <div class="fd-vinyl"><span class="fd-label"><b lang="en">B-Side</b><i></i><small lang="en">Late supper · 33⅓</small></span><span class="nd-hole"></span></div>
+      <svg class="nd-arm" viewBox="0 0 200 260"><circle class="nd-base" cx="160" cy="34" r="22"/><circle class="nd-pivot" cx="160" cy="34" r="9"/><path class="nd-tube" d="M160 34 C 150 110 120 160 78 196"/><rect class="nd-head" x="62" y="188" width="26" height="14" rx="3" transform="rotate(38 75 195)"/></svg>
+    </div>
     <div class="nav-foot" aria-hidden="true"><span lang="en">Side B · Wed–Sun 23:00–04:00</span><span>台北中山・夜燈巷 7 號 2 樓</span></div>
   </nav>
   <div class="bar-tools">

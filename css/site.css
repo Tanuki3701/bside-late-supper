@@ -539,3 +539,31 @@ body{background-attachment:scroll!important}
 .onair-vu i{height:16px!important}
 .hero-copy::before{will-change:opacity}
 @media (hover:none){.hero-frame::before{animation-duration:1.2s}.ticker-run{will-change:transform}}
+
+/* ---------- v18: the mobile menu record, matching the footer disc ---------- */
+@media (max-width:760px){
+  .js .nav .nav-disc{background:none!important;box-shadow:none!important;animation:none!important;opacity:1!important;right:-30%;bottom:8%;width:86vw;max-width:400px}
+  .js .nav .nav-disc::after{display:none}
+  .js .nav .nav-disc .fd-vinyl{box-shadow:0 0 0 2px #241d19,0 0 0 3px rgba(201,162,122,.18),0 30px 60px #000;animation:spin 7s linear infinite}
+  .js .nav .nav-disc .fd-label{inset:33%!important}
+  .js .nav .nav-disc .fd-label b{font-size:clamp(18px,5.5vw,24px)!important;text-shadow:0 0 8px rgba(255,220,200,.35)}
+  .js .nav .nav-disc .fd-label small{font-size:7px!important}
+  .js .nav .nav-disc .fd-label i{height:clamp(16px,5vw,22px)!important}
+  .js .nav .nav-disc .nd-hole{position:absolute;left:50%;top:50%;width:3%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:#0b0a0a;box-shadow:0 0 0 1px #f2e4c8}
+  .js .nav .nav-disc .nd-arm{position:absolute;right:-6%;top:-18%;width:46%;overflow:visible;pointer-events:none;transform-origin:80% 13%;rotate:-14deg;filter:drop-shadow(4px 10px 6px rgba(0,0,0,.6))}
+  .js .nav.open .nav-disc .nd-arm{animation:nd-arm-in 1.1s var(--ease-out) .2s both}
+  @keyframes nd-arm-in{from{rotate:-34deg}to{rotate:-14deg}}
+  .nd-base{fill:#1a1512;stroke:#6b5d4b;stroke-width:2}.nd-pivot{fill:#c9a27a}
+  .nd-tube{fill:none;stroke:#d9c7a6;stroke-width:5;stroke-linecap:round}
+  .nd-head{fill:#16110d;stroke:#c9a27a;stroke-width:2}
+  .js .nav .nav-disc::before{content:"";position:absolute;inset:-6%;border-radius:50%;background:radial-gradient(circle,rgba(255,90,133,.14),transparent 62%);pointer-events:none}
+}
+@media (prefers-reduced-motion:reduce){.js .nav .nav-disc .fd-vinyl,.js .nav.open .nav-disc .nd-arm{animation:none}}
+@media (max-width:760px){
+  .js .nav .nav-disc{right:-14%;bottom:9%;width:74vw;max-width:340px}
+  .js .nav .nav-disc .fd-label b,.js .nav .nav-disc .fd-label small{white-space:nowrap}
+  .js .nav .nav-disc .fd-label b{font-size:clamp(16px,4.6vw,21px)!important}
+  .js .nav .nav-disc .nd-arm{right:-2%;top:-20%;width:44%}
+}
+@media (max-width:760px){.js .nav .nav-disc .nd-arm{right:16%;top:-22%;width:42%;z-index:2}}
+@media (max-width:760px){.js .nav .nav-disc .nd-arm{top:-6%;right:12%}}
