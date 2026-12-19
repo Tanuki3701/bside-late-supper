@@ -483,3 +483,59 @@ html.rec-cursor-on :is(input:not([type=range]):not([type=radio]):not([type=check
 @keyframes cf-spark{from{opacity:1;transform:translate(0,0)}to{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.4)}}
 @media (prefers-reduced-motion:reduce){.rc-disc{animation:none}}
 @media print{.rec-cursor,.click-fx{display:none!important}}
+
+/* ---------- v17: nav links carry a number, a kicker and a line; only the label shows on wide screens ---------- */
+.nav a{display:inline-flex;align-items:baseline;gap:8px}
+.nav .nav-no,.nav .nav-kick,.nav .nav-desc,.nav-disc,.nav-foot{display:none}
+.nav .nav-txt{display:inline}
+.burger{display:none;align-items:center;gap:8px}
+.burger-lines{position:relative;width:18px;height:10px;display:inline-block}
+.burger-lines i{position:absolute;left:0;right:0;height:1.5px;background:currentColor;border-radius:1px;transition:transform .35s var(--ease-out),top .35s var(--ease-out)}
+.burger-lines i:first-child{top:1px}.burger-lines i:last-child{top:8px}
+.burger[aria-expanded=true] .burger-lines i:first-child{top:4.5px;transform:rotate(45deg)}
+.burger[aria-expanded=true] .burger-lines i:last-child{top:4.5px;transform:rotate(-45deg)}
+
+@media (max-width:760px){
+  .burger{display:inline-flex}
+  .js .nav{background:radial-gradient(120% 70% at 100% 0%,rgba(122,49,41,.55),transparent 60%),radial-gradient(90% 60% at 0% 100%,rgba(36,61,80,.6),transparent 65%),#100c0a;padding:28px var(--margin-r) calc(28px + env(safe-area-inset-bottom,0px)) var(--margin-l);gap:0;overflow:hidden}
+  .js .nav.open{display:flex;animation:nav-in .35s var(--ease-out) both}
+  @keyframes nav-in{from{opacity:0}to{opacity:1}}
+  .js .nav::before{content:"";position:absolute;inset:12px;border:1px solid rgba(201,162,122,.18);pointer-events:none}
+  .js .nav a{position:relative;z-index:1;display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;gap:0 6px;width:100%;padding:16px 4px;border-bottom:1px solid rgba(201,162,122,.16);font:inherit;text-decoration:none;color:var(--ink)}
+  .js .nav a:first-of-type{border-top:1px solid rgba(201,162,122,.16)}
+  .js .nav .nav-no{display:block;font:500 13px/1 var(--font-text);letter-spacing:.12em;color:#c9a27a;font-variant-numeric:lining-nums}
+  .js .nav .nav-txt{display:grid;gap:3px}
+  .js .nav .nav-kick{display:block;font:600 10px/1.2 var(--font-text);letter-spacing:.22em;text-transform:uppercase;color:#c9a27a}
+  .js .nav .nav-label{font:500 26px/1.25 var(--font-text);letter-spacing:.04em;color:#f3e6d6}
+  .js .nav .nav-desc{display:block;font:400 13px/1.5 var(--font-text);color:var(--ink-soft)}
+  .js .nav a[aria-current]{text-decoration:none}
+  .js .nav a[aria-current] .nav-label{color:#fff;text-shadow:0 0 12px rgba(255,90,133,.55)}
+  .js .nav a[aria-current] .nav-no{color:#ff7a9c}
+  .js .nav a[aria-current]::after{content:"";position:absolute;left:4px;bottom:-1px;width:44px;height:2px;background:#ff5a85;box-shadow:0 0 8px #ff5a85}
+  .js .nav a::before{content:"";position:absolute;right:6px;top:50%;width:8px;height:8px;margin-top:-4px;border-top:1.5px solid #c9a27a;border-right:1.5px solid #c9a27a;rotate:45deg;opacity:.7}
+  .js .nav.open a{animation:nav-row .5s var(--ease-out) both}
+  .js .nav.open a:nth-of-type(2){animation-delay:.06s}.js .nav.open a:nth-of-type(3){animation-delay:.12s}.js .nav.open a:nth-of-type(4){animation-delay:.18s}
+  @keyframes nav-row{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:none}}
+  .js .nav .nav-disc{display:block;position:absolute;z-index:0;right:-34%;bottom:6%;width:92vw;max-width:440px;aspect-ratio:1;border-radius:50%;pointer-events:none;opacity:.55;
+    background:radial-gradient(circle,#c4473a 0 9%,#7c2a22 9.5% 15%,#0b0a09 15.5% 16.5%,transparent 17%),repeating-radial-gradient(circle,#141110 0 2px,#1d1917 2px 4px);box-shadow:0 0 0 1px #2a2420,0 30px 60px #000;animation:spin 18s linear infinite}
+  .js .nav .nav-disc::after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 20deg,transparent 0 10%,rgba(255,255,255,.08) 14%,transparent 20% 56%,rgba(255,255,255,.05) 62%,transparent 70%)}
+  .js .nav .nav-foot{display:flex;flex-direction:column;gap:4px;position:relative;z-index:1;margin-top:auto;padding-top:24px;font:500 11px/1.6 var(--font-text);letter-spacing:.14em;color:#c9a27a}
+  .js .nav .nav-foot span:last-child{letter-spacing:.06em;color:var(--ink-soft);font-size:13px}
+}
+@media (prefers-reduced-motion:reduce){.js .nav .nav-disc,.js .nav.open a{animation:none}}
+
+/* ---------- v17 performance: keep every looping effect on the compositor ---------- */
+/* film grain: static, no blend mode (a moving full-screen blend layer repaints the whole page every frame) */
+html::after{animation:none!important;mix-blend-mode:normal!important;opacity:.045!important}
+body{background-attachment:scroll!important}
+/* neon logo: hum the whole sign (one composited layer) instead of re-filtering the tubes every frame */
+.neon-logo .nl-ring,.neon-logo .nl-arm{animation:none!important}
+.neon-logo{will-change:opacity;animation:nl-sign-hum 4.5s ease-in-out infinite}
+@keyframes nl-sign-hum{0%,100%{opacity:1}50%{opacity:.88}}
+.foot-brand .foot-name{animation:none!important}
+/* level meters scale instead of changing height (no layout per frame) */
+@keyframes eq{0%,100%{transform:scaleY(.22)}50%{transform:scaleY(1)}}
+.deck .dk-eq i,.onair-vu i{height:14px!important;transform-origin:50% 100%;transform:scaleY(.22)}
+.onair-vu i{height:16px!important}
+.hero-copy::before{will-change:opacity}
+@media (hover:none){.hero-frame::before{animation-duration:1.2s}.ticker-run{will-change:transform}}

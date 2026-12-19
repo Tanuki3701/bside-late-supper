@@ -1,3 +1,23 @@
+/* ---------- Page scope ----------
+   The visit is one document: links swap the page in place (see softGo below) so the room music never stops.
+   Everything a page registers on window/document, its intervals and its observers are recorded and released when
+   the page is left; its timeouts and animation frames are dropped once the page has changed. Code that must outlive
+   a page (sound.js, the cursor, the page transition) uses __page.raw or __page.persist. */
+(function(){
+  const raw={setTimeout:setTimeout.bind(window),setInterval:setInterval.bind(window),clearTimeout:clearTimeout.bind(window),clearInterval:clearInterval.bind(window),raf:requestAnimationFrame.bind(window),add:EventTarget.prototype.addEventListener,remove:EventTarget.prototype.removeEventListener};
+  let capturing=false,gen=0;const bag=[];
+  const hook=t=>{t.addEventListener=function(type,fn,opt){raw.add.call(this,type,fn,opt);if(capturing){const me=this;bag.push(()=>raw.remove.call(me,type,fn,opt))}}};
+  hook(window);hook(document);
+  window.setInterval=function(f,ms,...a){const id=raw.setInterval(f,ms,...a);if(capturing)bag.push(()=>raw.clearInterval(id));return id};
+  window.setTimeout=function(f,ms,...a){if(!capturing||typeof f!=='function')return raw.setTimeout(f,ms,...a);const g=gen;return raw.setTimeout(()=>{if(g===gen)f(...a)},ms)};
+  window.requestAnimationFrame=function(f){if(!capturing)return raw.raf(f);const g=gen;return raw.raf(t=>{if(g===gen)f(t)})};
+  for(const N of ['IntersectionObserver','MutationObserver','ResizeObserver']){const O=window[N];if(!O)continue;window[N]=class extends O{constructor(...a){super(...a);if(capturing)bag.push(()=>this.disconnect())}}}
+  window.__page={raw,get capturing(){return capturing},get gen(){return gen},start(){capturing=true},
+    persist(fn){const c=capturing;capturing=false;try{return fn()}finally{capturing=c}},
+    onLeave(fn){if(capturing)bag.push(fn)},
+    teardown(){gen++;const b=bag.splice(0);for(const f of b){try{f()}catch(e){}}}};
+})();
+
 /* B-Side:全站共用腳本。放在 <head>,在首屏繪製前決定語言。classic script,可由 file:// 開啟。
  *
  * API
@@ -69,23 +89,24 @@
     if (leaving) return; leaving = true;
     const still = calm || motionPaused || matchMedia('(prefers-reduced-motion: reduce)').matches;
     const el = document.createElement('div'); el.className = 'leader' + (still ? ' leader-still' : ''); el.setAttribute('aria-hidden', 'true');
-    const go = () => { try { if (!still) sessionStorage.setItem('bs.leader', '1'); } catch {} location.href = url; };
-    if (still) { document.body.append(el); setTimeout(go, 200); return; }
+    const T = window.__page.raw;
+    const go = async () => { await Site._softGo(url); el.remove(); leaving = false; if (!still) { root.classList.add('leader-in'); T.setTimeout(() => root.classList.remove('leader-in'), 900); } };
+    if (still) { document.body.append(el); T.setTimeout(go, 200); return; }
     el.innerHTML = '<div class="ld-frame"><div class="ld-sweep"></div><svg class="ld-marks" viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid meet"><circle cx="500" cy="500" r="300"/><circle cx="500" cy="500" r="360"/><path d="M500 60V940M60 500H940"/></svg><span class="ld-num">3</span><i class="ld-scratch"></i><i class="ld-scratch ld-s2"></i><div class="ld-specks"></div><div class="ld-grain"></div><div class="ld-gate"></div></div>';
     document.body.append(el);
     const num = el.querySelector('.ld-num'), specks = el.querySelector('.ld-specks'); let n = 3, timer = 0;
     // dust, hairs and flecks jump to new places every frame of "film", like a worn print
     for (let i = 0; i < 18; i++) specks.append(document.createElement('i'));
     const jitter = () => { for (const d of specks.children) { const hair = Math.random() < .18, light = Math.random() < .35; d.className = hair ? 'hair' : ''; d.style.cssText = `left:${Math.random() * 100}%;top:${Math.random() * 100}%;width:${hair ? 20 + Math.random() * 60 : 2 + Math.random() * 6}px;height:${hair ? 1 + Math.random() * 1.5 : 2 + Math.random() * 5}px;rotate:${Math.random() * 360}deg;opacity:${Math.random() < .4 ? 0 : .5 + Math.random() * .5};background:${light ? '#f4f1ea' : '#15130f'}`; } };
-    jitter(); const dustTimer = setInterval(jitter, 83);
-    const tick = () => { if (--n > 0) { num.textContent = n; num.animate?.([{ opacity: .4, scale: 1.06 }, { opacity: 1, scale: 1 }], { duration: 160, easing: 'ease-out' }); window.Sound?.tick?.(.35); timer = setTimeout(tick, 700); } else { el.classList.add('ld-end'); timer = setTimeout(() => { clearInterval(dustTimer); go(); }, 260); } };
-    timer = setTimeout(tick, 700);
-    const skip = () => { clearTimeout(timer); go(); };
-    el.addEventListener('pointerdown', skip); addEventListener('keydown', skip, { once: true });
+    jitter(); const dustTimer = T.setInterval(jitter, 83);
+    const tick = () => { if (--n > 0) { num.textContent = n; num.animate?.([{ opacity: .4, scale: 1.06 }, { opacity: 1, scale: 1 }], { duration: 160, easing: 'ease-out' }); window.Sound?.tick?.(.35); timer = T.setTimeout(tick, 700); } else { el.classList.add('ld-end'); timer = T.setTimeout(() => skip(), 260); } };
+    timer = T.setTimeout(tick, 700);
+    let skipped = false; const skip = () => { if (skipped) return; skipped = true; T.clearTimeout(timer); T.clearInterval(dustTimer); go(); };
+    el.addEventListener('pointerdown', skip); window.__page.persist(() => addEventListener('keydown', skip, { once: true }));
   };
   addEventListener('pageshow', e => { if (e.persisted) { document.querySelectorAll('.leader').forEach(x => x.remove()); leaving = false; root.classList.remove('leader-in'); } });
 
-  document.addEventListener('DOMContentLoaded', () => {
+  const boot = () => {
     if (root.classList.contains('leader-in')) setTimeout(() => root.classList.remove('leader-in'), 900);
     const $ = s => document.querySelector(s); title();
     /* Paper menus: pulled out of their pocket by scroll progress. Starts when the pocket enters the lower edge
@@ -203,11 +224,56 @@
     const motionObserver = new IntersectionObserver(entries => entries.forEach(e => e.target.classList.toggle('motion-off', !e.isIntersecting)), {rootMargin: '100px'});
     document.querySelectorAll('main > section,.open,.jukebox,.crate,.sp-intro,.desk,.result,.site-controls').forEach(el => motionObserver.observe(el));
     document.querySelectorAll('.reveal,.rise,.press').forEach(el => el.classList.add('in', 'lit'));
-  });
+  };
+  Site._boot = boot;
+  document.addEventListener('DOMContentLoaded', boot);
+
+  /* Soft page change: fetch the next page, keep the persistent layer (music deck, cursor, transition) and swap the rest. */
+  const R = window.__page.raw;
+  let swapping = false;
+  const softGo = async (url, push = true) => {
+    const u = new URL(url, location.href);
+    if (swapping) return; swapping = true;
+    let html;
+    try { const r = await fetch(u.href, { credentials: 'same-origin' }); if (!r.ok) throw new Error(r.status); html = await r.text(); }
+    catch { location.href = u.href; return; }
+    const doc = new DOMParser().parseFromString(html, 'text/html');
+    // stylesheets: add the new ones first and wait, so the swap never flashes unstyled
+    const want = [...doc.querySelectorAll('head link[rel=stylesheet]')].map(l => l.getAttribute('href'));
+    const have = [...document.querySelectorAll('head link[rel=stylesheet]')];
+    const haveHrefs = have.map(l => l.getAttribute('href'));
+    await Promise.all(want.filter(h => !haveHrefs.includes(h)).map(h => new Promise(res => { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = h; l.onload = l.onerror = res; document.head.append(l); })));
+    document.dispatchEvent(new CustomEvent('bs:pageleave'));
+    window.__page.teardown();
+    have.forEach(l => { if (!want.includes(l.getAttribute('href'))) l.remove(); });
+    const nt = doc.querySelector('title'), ct = document.querySelector('title');
+    if (nt && ct) { ct.textContent = nt.textContent; if (nt.dataset.en) ct.dataset.en = nt.dataset.en; delete ct.dataset.zh; }
+    const keep = [...document.body.children].filter(el => el.matches('.rec-cursor,.leader,.click-fx'));
+    const deck = document.querySelector('.deck');
+    const scripts = [...doc.body.querySelectorAll('script')]; scripts.forEach(sc => sc.remove());
+    [...document.body.attributes].forEach(at => document.body.removeAttribute(at.name));
+    [...doc.body.attributes].forEach(at => document.body.setAttribute(at.name, at.value));
+    document.body.replaceChildren(...doc.body.childNodes, ...keep);
+    if (deck) document.querySelector('.bar-tools')?.prepend(deck);
+    if (push) history.pushState({ bs: 1 }, '', u.href);
+    window.scrollTo(0, 0);
+    window.__page.start();
+    for (const sc of scripts) await new Promise(res => {
+      const n = document.createElement('script'); [...sc.attributes].forEach(at => n.setAttribute(at.name, at.value));
+      if (sc.getAttribute('src')) { n.onload = n.onerror = res; document.body.append(n); } else { n.textContent = sc.textContent; document.body.append(n); res(); }
+    });
+    boot(); Site._motionBoot?.();
+    document.dispatchEvent(new CustomEvent('bs:pageswap'));
+    if (u.hash) { const el = document.getElementById(decodeURIComponent(u.hash.slice(1))); if (el) el.scrollIntoView({ block: 'start' }); }
+    swapping = false;
+  };
+  Site._softGo = softGo;
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  addEventListener('popstate', () => softGo(location.href, false));
 })();
 
 /* Compositor-only motion layer. Everything is finite or scroll-linked in CSS; no rAF loop, no scroll listener. */
-document.addEventListener('DOMContentLoaded', () => {
+Site._motionBoot = () => {
   const root = document.documentElement, reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const disabled = () => reduced.matches || Site.motionPaused || document.hidden;
   const running = new Set();
@@ -278,7 +344,8 @@ document.addEventListener('DOMContentLoaded', () => {
   sync();
   const heading = document.querySelector('main h1');
   if (heading) play(heading, [{opacity: 0, translate: '0 6px'}, {opacity: 1, translate: '0 0'}], {duration: 300, easing: 'cubic-bezier(.22,1,.36,1)'});
-});
+};
+document.addEventListener('DOMContentLoaded', () => Site._motionBoot());
 
 /* ---------- Record cursor and click light (mouse / trackpad only) ----------
    A small spinning record follows the pointer. Over anything clickable it grows and glows like a neon ring;
@@ -293,7 +360,7 @@ document.addEventListener('DOMContentLoaded', () => {
     cur.innerHTML='<i class="rc-disc"><i class="rc-label"></i></i><i class="rc-glow"></i>';
     document.body.append(cur);
     let x=-100,y=-100,tx=-100,ty=-100,raf=0;
-    const tick=()=>{raf=0;x+=(tx-x)*.35;y+=(ty-y)*.35;cur.style.transform=`translate(${x}px,${y}px)`;if(Math.abs(tx-x)>.3||Math.abs(ty-y)>.3)raf=requestAnimationFrame(tick)};
+    const tick=()=>{raf=0;x+=(tx-x)*.35;y+=(ty-y)*.35;cur.style.transform=`translate(${x}px,${y}px)`;if(Math.abs(tx-x)>.3||Math.abs(ty-y)>.3)raf=window.__page.raw.raf(tick)};
     const clickable='a,button,summary,label,select,[role=button],[role=slider],[role=radio],[tabindex]:not([tabindex="-1"]),.cr-card,.tl-row,.cut-knife,.tt-arm-hit,.tt-disc,.season-dial';
     const textish='input:not([type=range]):not([type=radio]):not([type=checkbox]),textarea,[contenteditable=true]';
     addEventListener('pointermove',e=>{
@@ -301,22 +368,32 @@ document.addEventListener('DOMContentLoaded', () => {
       const t=e.target.closest?.(clickable),txt=e.target.closest?.(textish);
       cur.classList.toggle('hot',!!t&&!txt);cur.classList.toggle('hide',!!txt);
       cur.classList.toggle('grab',!!e.target.closest?.('.cut-knife,.tt-arm-hit,.tt-disc,.season-dial'));
-      if(!raf)raf=requestAnimationFrame(tick);
+      if(!raf)raf=window.__page.raw.raf(tick);
     },{passive:true});
     document.addEventListener('pointerleave',()=>cur.classList.add('hide'));
     document.addEventListener('pointerenter',()=>cur.classList.remove('hide'));
     addEventListener('blur',()=>cur.classList.add('hide'));
-    addEventListener('pointerdown',e=>{
-      if(e.pointerType!=='mouse'||e.button)return;cur.classList.add('down');
+    addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&!e.button)cur.classList.add('down')},{passive:true});
+    addEventListener('pointerup',()=>cur.classList.remove('down'),{passive:true});
+  };
+  const go=()=>window.__page.persist(start);
+  if(document.body)go();else document.addEventListener('DOMContentLoaded',go,{once:true});
+})();
+
+
+/* Click light for every pointer type: mouse clicks and finger taps alike. */
+(function(){
+  const still=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const burst=e=>{
       const fx=document.createElement('div');fx.className='click-fx'+(still()?' calm':'');fx.style.left=e.clientX+'px';fx.style.top=e.clientY+'px';fx.setAttribute('aria-hidden','true');
       let h='<i class="cf-flash"></i><i class="cf-ring"></i>';
       if(!still()){h+='<i class="cf-ring r2"></i><i class="cf-ring r3"></i>';
         const notes=['♪','♫','♩','♬'],cols=['#ff5a85','#ffb347','#fff0dc'];
         for(let i=0;i<3;i++){const a=(-90+(Math.random()*120-60))*Math.PI/180,d=34+Math.random()*30;h+=`<b class="cf-note" style="--dx:${Math.cos(a)*d}px;--dy:${Math.sin(a)*d-14}px;--c:${cols[i%3]};--r:${Math.random()*40-20}deg;animation-delay:${i*45}ms">${notes[(Math.random()*4)|0]}</b>`}
         for(let i=0;i<6;i++){const a=i/6*Math.PI*2+Math.random()*.5;h+=`<s class="cf-spark" style="--dx:${Math.cos(a)*26}px;--dy:${Math.sin(a)*26}px"></s>`}}
-      fx.innerHTML=h;document.body.append(fx);setTimeout(()=>fx.remove(),1100);
-    },{passive:true});
-    addEventListener('pointerup',()=>cur.classList.remove('down'),{passive:true});
+      fx.innerHTML=h;document.body.append(fx);window.__page.raw.setTimeout(()=>fx.remove(),1100);
   };
-  if(document.body)start();else document.addEventListener('DOMContentLoaded',start,{once:true});
+  window.__page.persist(()=>addEventListener('pointerdown',e=>{if(e.button)return;if(e.target.closest?.('input,textarea,select,[contenteditable=true]'))return;burst(e)},{passive:true}));
 })();
+
+window.__page.start();

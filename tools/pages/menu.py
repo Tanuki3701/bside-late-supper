@@ -82,7 +82,6 @@ main='<script>window.RECORD_EDITIONS='+json.dumps(EDITIONS)+';</script>'+f'''
  <header class="st-head">
   <div class="st-title"><span class="kicker" lang="en">LP · BSD-2300 · Side B · Ten courses</span><h1 id="st-h">{t('今夜十道，十首歌','Ten courses, ten songs tonight')}</h1>
    <p class="st-lede">{t('選一道料理，讓唱針循味落下。亦可拖曳唱臂選曲。','Choose a course and lower the needle into its song. The arm can also be dragged to select a track.')}</p></div>
-  <a class="st-price-card" href="#prices" aria-label="十道套餐 NT$4,680，查看價格與飲品 Ten-course menu NT$4,680, see prices and drinks"><small lang="en">Set menu</small><b class="figures">NT$4,680</b><span>{t('席間約兩小時','About two hours')}</span><small>{t('另加 10% 服務費','+10% service')}</small></a>
  </header>
  <div class="st-grid">
   <div class="st-deck">

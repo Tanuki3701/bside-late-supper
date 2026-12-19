@@ -420,3 +420,5 @@ html.motion-paused .hero-frame::before{animation:none}
 /* 2F tag sits low on the left, clear of the neon sign in the doorway photo */
 .door-index{right:auto!important;top:auto!important;left:-16px!important;bottom:72px!important}
 @media (max-width:700px){.door-index{left:-10px!important;bottom:60px!important}}
+/* v17: the hanging sign never pushes past the edge on tablets */
+@media (min-width:701px) and (max-width:1000px){.hero-in{gap:20px}.open-sign{width:220px;flex:0 0 220px}.sign-word{font-size:36px}.hero-copy{min-width:0;flex:1}}

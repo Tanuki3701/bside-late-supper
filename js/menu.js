@@ -12,7 +12,7 @@
 (function(){
  const B=window.BSIDE;if(!B)return;
  const T=(a,b)=>`<span class="t" lang="zh-Hant">${String(a).replace(/。(?=[^」』）)\s<])/g,'<br>').replace(/。(?=[」』）)]|\s*$)/g,'')}</span><span class="t" lang="en">${b}</span>`;
- document.addEventListener('DOMContentLoaded',()=>{
+ (document.readyState==='loading'?(f=>document.addEventListener('DOMContentLoaded',f)):(f=>f()))(()=>{
  const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
  const tt=$('#tt');if(!tt)return;
  const ED=window.RECORD_EDITIONS||[],C=B.courses,en=()=>Site.lang==='en';
@@ -46,8 +46,9 @@
  let playKey=null,token=0,timer=0,autoTimer=0,controller=null,api=null,apiPromise=null,playState='idle';
  const box=$('#snippet'),pstatus=$('#preview-status'),playBtn=$('#preview');
  function getAPI(){
+  if(!api&&window.__spotifyAPI)api=window.__spotifyAPI;
   if(api)return Promise.resolve(api);if(apiPromise)return apiPromise;
-  apiPromise=new Promise((resolve,reject)=>{const prev=window.onSpotifyIframeApiReady;window.onSpotifyIframeApiReady=v=>{prev?.(v);api=v;resolve(v)};const s=document.createElement('script');s.src='https://open.spotify.com/embed/iframe-api/v1';s.async=true;s.onerror=()=>{apiPromise=null;s.remove();reject(new Error('Spotify unavailable'))};document.head.append(s)});
+  apiPromise=new Promise((resolve,reject)=>{const prev=window.onSpotifyIframeApiReady;window.onSpotifyIframeApiReady=v=>{window.__spotifyAPI=v;prev?.(v);api=v;resolve(v)};const s=document.createElement('script');s.src='https://open.spotify.com/embed/iframe-api/v1';s.async=true;s.onerror=()=>{apiPromise=null;s.remove();reject(new Error('Spotify unavailable'))};document.head.append(s)});
   return apiPromise;
  }
  function stopMusic(){token++;clearTimeout(timer);clearTimeout(autoTimer);if(controller){try{controller.pause?.();controller.destroy()}catch{}controller=null}box.replaceChildren();box.hidden=true;box.classList.remove('connecting');pstatus.hidden=true;playState='idle';paintPlay()}
@@ -292,6 +293,7 @@
  // the menu plays its own music: hold the room music, then lower the needle on A1 (or the linked course) by itself.
  // Browsers may refuse sound before a gesture; the first click or key press anywhere then starts the song.
  window.Sound?.hold?.(true);
+ window.__page?.onLeave(()=>{try{stopMusic()}catch{}playKey=null;try{delete window.Turntable}catch{};window.Sound?.hold?.(false);window.Site?.nowPlaying?.(null)});
  let autoOff=false;try{autoOff=localStorage.getItem('bs.noAutoplay')==='1'}catch{}
  if(!autoOff)setTimeout(()=>{if(phase==='rest'&&playKey===null)choose(linked?selected:0)},700);
  const kick=e=>{if(e.target.closest?.('.deck'))return;['pointerdown','keydown'].forEach(k=>removeEventListener(k,kick,true));if(controller&&playState!=='playing'){try{controller.play()}catch{}}};

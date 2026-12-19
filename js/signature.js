@@ -18,8 +18,9 @@
       if(run!==previewRun){controller.destroy?.();return}previewController=controller;const f=host.querySelector('iframe');if(f){f.title=course.artist+' · '+course.song+' · Spotify';f.loading='lazy'}
       controller.addListener('ready',()=>{if(run!==previewRun)return;clearTimeout(previewTimer);previewStatus.innerHTML=T('Spotify 已就緒，請於播放器內按下播放。','Spotify is ready. Press Play in the player.')});
     })};
+    spotifyApi=spotifyApi||window.__spotifyAPI;
     if(spotifyApi){create(spotifyApi);return}
-    window.onSpotifyIframeApiReady=api=>{spotifyApi=api;create(api)};
+    window.onSpotifyIframeApiReady=api=>{window.__spotifyAPI=api;spotifyApi=api;create(api)};
     document.querySelector('script[data-signature-spotify]')?.remove();const script=document.createElement('script');script.dataset.signatureSpotify='';script.src='https://open.spotify.com/embed/iframe-api/v1';script.async=true;script.onerror=fail;document.body.append(script);
   };
   $('#officialPlay').onclick=()=>{if($('#officialPlay').getAttribute('aria-expanded')==='true'){closePreview();previewStatus.textContent=''}else loadPreview()};

@@ -57,7 +57,10 @@ def social_link(x):
     return '<a href="'+x['url']+'" target="_blank" rel="noopener">'+label+'</a>' if x.get('url') else '<span>'+label+'</span>'
 def page(title_zh,title_en,cur,main,css='',js='',body=''):
     cssl=''.join(f'\n<link rel="stylesheet" href="css/{c}">' for c in css.split()); jsl=''.join(f'\n<script src="{j}"></script>' for j in js.split())
-    def a(h,k,zh,en): return f'<a href="{h}"{" aria-current=\"page\"" if cur==k else ""}>{t(zh,en)}</a>'
+    NAV_META={'tonight':('01','Home','深夜餐室的門口'),'menu':('02','The record','十道料理與十首歌'),'signature':('03','Signature','四季三明治，親手切開'),'seat':('04','Visit','夜燈巷 7 號 2 樓')}
+    def a(h,k,zh,en):
+        no,kick,desc=NAV_META[k]
+        return f'<a href="{h}"{" aria-current=\"page\"" if cur==k else ""}><span class="nav-no" aria-hidden="true">{no}</span><span class="nav-txt"><small class="nav-kick" lang="en" aria-hidden="true">{kick}</small><span class="nav-label">{t(zh,en)}</span><small class="nav-desc" aria-hidden="true">{desc}</small></span></a>'
     return version_html(f'''<!doctype html>
 <html lang="zh-Hant" data-lang="zh" data-type="place">
 <head>
@@ -85,11 +88,13 @@ def page(title_zh,title_en,cur,main,css='',js='',body=''):
     {a('menu.html','menu','點唱菜單','Menu & music')}
     {a('signature.html','signature','招牌三明治','Signature')}
     {a('index.html#seat','seat','到店指南','Visit')}
+    <i class="nav-disc" aria-hidden="true"></i>
+    <div class="nav-foot" aria-hidden="true"><span lang="en">Side B · Wed–Sun 23:00–04:00</span><span>台北中山・夜燈巷 7 號 2 樓</span></div>
   </nav>
   <div class="bar-tools">
     <div class="lang"><button class="icon" id="globe" type="button" aria-label="選擇語言 Choose language" aria-haspopup="menu" aria-expanded="false" aria-controls="langMenu"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.200"/><path d="M2.800 12h18.400M12 2.800c5 5 5 13.400 0 18.400c-5-5-5-13.400 0-18.400M4.500 7.200h15M4.500 16.800h15"/></svg></button>
       <div class="lang-menu" id="langMenu" role="menu" hidden><button type="button" role="menuitemradio" data-lang="zh" lang="zh-Hant"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8l4 4 8-9"/></svg>繁體中文</button><button type="button" role="menuitemradio" data-lang="en" lang="en"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8l4 4 8-9"/></svg>English</button></div></div>
-    <button class="burger js-only" type="button" aria-expanded="false" aria-controls="nav">{t('選單','Menu')}</button>
+    <button class="burger js-only" type="button" aria-expanded="false" aria-controls="nav"><span class="burger-lines" aria-hidden="true"><i></i><i></i></span><span class="burger-txt">{t('選單','Menu')}</span></button>
   </div>
 </header>
 <main id="main">

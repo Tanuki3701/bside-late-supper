@@ -24,7 +24,9 @@
  * 全站右下角自動放一台小唱盤按鈕(.deck)。
  */
 (function () {
-  if (window.Sound) return; // 重複載入時只保留第一份
+  if (window.Sound) return;
+  // The room music must outlive page changes: use the browser's own timers, never the page-scoped ones (js/site.js)
+  const PG = window.__page, ST = PG ? PG.raw.setTimeout : setTimeout.bind(window), SI = PG ? PG.raw.setInterval : setInterval.bind(window); // 重複載入時只保留第一份
   const ROLES = ['crunch', 'body', 'rich', 'bright', 'green', 'shine'], DEF = ['crunch', 'body', 'rich'];
   const BPM = 88, E8 = 60 / BPM / 2, SW = E8 * .24; // 八分音符長度與搖擺延遲
   // On by default: the room has music when you walk in. A stored '0' means the visitor turned it off.
@@ -160,7 +162,7 @@
     // 鐘琴
     if (st === 0 && bar % 2 === 0) bell(t, vo[3] + 12, 1);
     if ((bar === 3 || bar === 7) && st >= 4 && st <= 6) bell(t, vo[st - 3] + 24, .55);
-    if (!(st & 1)) { const delay = Math.max(0, (t0 - ctx.currentTime) * 1000); setTimeout(() => beats.forEach(f => f({ bar, beat: st >> 1, step: s })), delay); }
+    if (!(st & 1)) { const delay = Math.max(0, (t0 - ctx.currentTime) * 1000); ST(() => beats.forEach(f => f({ bar, beat: st >> 1, step: s })), delay); }
   }
   function sched() {
     if (transport.active) {
@@ -172,7 +174,7 @@
       for (let n=a; direction && n!==b; n+=direction) { step=n+direction; play(step,now+.025); }
       return;
     }
-    while (nextT < ctx.currentTime + .16) { play(step, nextT); step++; nextT += E8; }
+    while (nextT < ctx.currentTime + .3) { play(step, nextT); step++; nextT += E8; }
   }
 
   /* ---------- 混音 ---------- */
@@ -200,7 +202,7 @@
     // 落針的一聲
     const o = osc('sine', 70, t + .05, t + .4), a = gn(0); a.gain.setValueAtTime(0, t + .05); a.gain.linearRampToValueAtTime(.5, t + .06); a.gain.setTargetAtTime(0, t + .07, .05); o.connect(a).connect(M.master);
     noiseHit(t + .05, M.master, 'lowpass', 900, .7, .25, .03);
-    if (!playing) { playing = true; step = 0; nextT = t + 1.1; M.music.gain.cancelScheduledValues(t); M.music.gain.setValueAtTime(0, t); M.music.gain.setValueAtTime(0, nextT - .01); M.music.gain.linearRampToValueAtTime(1, nextT + .6); clearInterval(timer); timer = setInterval(sched, 25); }
+    if (!playing) { playing = true; step = 0; nextT = t + 1.1; M.music.gain.cancelScheduledValues(t); M.music.gain.setValueAtTime(0, t); M.music.gain.setValueAtTime(0, nextT - .01); M.music.gain.linearRampToValueAtTime(1, nextT + .6); clearInterval(timer); timer = SI(sched, 25); }
     else { M.music.gain.cancelScheduledValues(t); M.music.gain.setTargetAtTime(1, t, .2); }
   }
   function stop() {
@@ -210,7 +212,7 @@
     M.pitch.offset.cancelScheduledValues(t); M.pitch.offset.setValueAtTime(M.pitch.offset.value, t); M.pitch.offset.linearRampToValueAtTime(-1500, t + .8);
     M.music.gain.cancelScheduledValues(t); M.music.gain.setValueAtTime(M.music.gain.value, t); M.music.gain.linearRampToValueAtTime(0, t + .8);
     M.surface.gain.cancelScheduledValues(t); M.surface.gain.setValueAtTime(M.surface.gain.value, t); M.surface.gain.linearRampToValueAtTime(0, t + .6);
-    setTimeout(() => { if (!on || held) { clearInterval(timer); playing = false; ctx.suspend(); } }, 950);
+    ST(() => { if (!on || held) { clearInterval(timer); playing = false; ctx.suspend(); } }, 950);
   }
   function set(v, gesture) {
     v = !!v; const changed = v !== on || (v && held); on = v; if (v) held = false; try { sessionStorage.setItem('bs.sound', v ? '1' : '0'); } catch {}
@@ -243,8 +245,8 @@
       M.scf.frequency.setTargetAtTime(250+Math.min(6,Math.abs(r))*600,t,.025);
       M.scg.gain.setTargetAtTime(moving && scratching ? .25*Math.min(1,Math.abs(r)) : 0,t,.025);
     },
-    onchange(f) { subs.push(f); },
-    onbeat(f) { beats.push(f); },
+    onchange(f) { subs.push(f); PG && PG.onLeave(() => { const i = subs.indexOf(f); if (i >= 0) subs.splice(i, 1); }); },
+    onbeat(f) { beats.push(f); PG && PG.onLeave(() => { const i = beats.indexOf(f); if (i >= 0) beats.splice(i, 1); }); },
     tick(v = 1) { if (!on || !ctx || ctx.state !== 'running') return; const t = ctx.currentTime; noiseHit(t, M.ui, 'bandpass', 3200, 1.2, .35 * v, .006, .05); const o = osc('sine', 2100, t, t + .05), a = gn(0); a.gain.setValueAtTime(.08 * v, t); a.gain.setTargetAtTime(0, t, .008); o.connect(a).connect(M.ui); },
     chime() { if (!on || !ctx || ctx.state !== 'running') return; const t = ctx.currentTime; [77, 81, 84, 89].forEach((m, i) => bell(t + i * .09, m, .9 - i * .12, M.ui)); [77, 84].forEach((m, i) => bell(t + .05 + i * .09, m, .5, M.uiverb)); },
     scratch(speed = 1) {
@@ -253,7 +255,7 @@
       M.scg.gain.setTargetAtTime(.45 * dev, t, .015); M.scf.frequency.setTargetAtTime(300 + Math.min(6, Math.abs(v)) * 520, t, .02);
       M.pitch.offset.cancelScheduledValues(t); M.pitch.offset.setTargetAtTime(cents, t, .03);
       M.music.gain.cancelScheduledValues(t); M.music.gain.setTargetAtTime(Math.max(.12, Math.min(1, Math.abs(v))), t, .03);
-      clearTimeout(scratchT); scratchT = setTimeout(() => { const n = ctx.currentTime; M.scg.gain.setTargetAtTime(0, n, .05); M.pitch.offset.setTargetAtTime(0, n, .12); if (on) M.music.gain.setTargetAtTime(1, n, .12); }, 140);
+      clearTimeout(scratchT); scratchT = ST(() => { const n = ctx.currentTime; M.scg.gain.setTargetAtTime(0, n, .05); M.pitch.offset.setTargetAtTime(0, n, .12); if (on) M.music.gain.setTargetAtTime(1, n, .12); }, 140);
     },
     mix(tracks, opts = {}) {
       want = tracks === undefined ? { tracks: DEF.slice(), solo: [], mute: [], levels: {} } : { tracks: arr(tracks), solo: arr(opts.solo), mute: arr(opts.mute), levels: { ...opts.levels } };
@@ -284,14 +286,17 @@
     const off = () => ['pointerdown', 'keydown'].forEach(k => removeEventListener(k, go, true));
     ['pointerdown', 'keydown'].forEach(k => addEventListener(k, go, true));
   }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount, { once: true });
-  else mount();
+  const mountOnce = () => PG ? PG.persist(mount) : mount();
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mountOnce, { once: true });
+  else mountOnce();
+  // after a soft page change the nav bar is new: move the deck into it
+  document.addEventListener('bs:pageswap', () => { const bt = document.querySelector('.bar-tools'); if (deck && bt && !bt.contains(deck)) bt.prepend(deck); ui(); });
   document.addEventListener('visibilitychange', () => {
     if (!ctx) return;
     clearInterval(timer);
     if (document.hidden) ctx.suspend();
-    else if (on && !held && playing) { ctx.resume(); timer = setInterval(sched, 25); }
+    else if (on && !held && playing) { ctx.resume(); timer = SI(sched, 25); }
   });
   addEventListener('pagehide', () => { clearInterval(timer); if (ctx) ctx.suspend(); });
-  addEventListener('pageshow', e => { if (e.persisted && ctx && on && playing && !document.hidden) { ctx.resume(); clearInterval(timer); timer = setInterval(sched, 25); } });
+  addEventListener('pageshow', e => { if (e.persisted && ctx && on && playing && !document.hidden) { ctx.resume(); clearInterval(timer); timer = SI(sched, 25); } });
 })();

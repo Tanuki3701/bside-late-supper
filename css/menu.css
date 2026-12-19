@@ -292,3 +292,10 @@ html:not(.js) .record-fallback{display:grid;grid-template-columns:repeat(auto-fi
 .st-price-card b{font:500 26px/1.15 var(--font-text);letter-spacing:.02em;color:#f3e6d6}
 .st-price-card span{font:400 13px/1.4 var(--font-text);color:var(--ink-soft)}
 @media (max-width:700px){.st-price-card{justify-items:start;margin-top:12px}}
+/* both sides of the track list read in the same dark ink */
+.tracklist .tl-side[data-under=true]{opacity:1}
+.tracklist .tl-side h3{color:#5a2a20}
+.tracklist .tl-row .tl-name{color:#1f1712}
+.tracklist .tl-row .tl-song{color:#3e3226}
+.tracklist .tl-row .tl-n{color:#5a4632}
+.tracklist .tl-row[aria-current] .tl-n{color:var(--row-color,#9a2e1f)}
