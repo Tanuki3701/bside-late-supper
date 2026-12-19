@@ -1,0 +1,47 @@
+/* Paper menu in an oxblood pocket. --pull (0..1) is set by js/site.js from scroll progress:
+   0 = tucked in with only the header showing, 1 = fully drawn out. Without JS or with motion off it is 1. */
+.menu-object{--pull:1;position:relative;min-width:0;scroll-margin-top:calc(var(--bar) + 16px)}
+.menu-stage{position:relative;padding:0 0 112px;overflow:clip;isolation:isolate}
+.menu-paper{position:relative;z-index:1;margin:0 clamp(12px,3%,28px);padding:28px clamp(22px,3vw,36px) 56px;background:#f1e7d1;color:#2e271e;
+  box-shadow:0 1px 0 #d8caa8,0 18px 30px -12px rgba(0,0,0,.6);
+  translate:0 calc((1 - var(--pull)) * var(--tuck,72%));rotate:calc((1 - var(--pull)) * 1.4deg);transform-origin:50% 100%;will-change:translate}
+.menu-paper::before{content:"";position:absolute;inset:10px;border:1px solid #c9b68e;pointer-events:none}
+.menu-paper ::selection{background:#2e271e;color:#f1e7d1}
+.menu-staple{position:absolute;top:12px;left:50%;width:26px;height:5px;translate:-50% 0;border:1.5px solid #8d8677;border-top-color:#cfcabe;background:#f7f1e1}
+.menu-top{text-align:center;padding:10px 0 16px;border-bottom:3px double #6b5a40}
+.menu-imprint{max-width:none;font:500 clamp(28px,2.6vw,36px)/1 var(--font-text);letter-spacing:-.03em}
+.menu-edition{max-width:none;margin-top:8px!important;font:500 11px/1.4 var(--font-text);letter-spacing:.18em;text-transform:uppercase;color:#6b5a40}
+.menu-top h3{margin-top:14px;font:500 clamp(18px,1.5vw,21px)/1.3 var(--font-text);letter-spacing:.06em;color:#2e271e}
+.menu-sheet-body{padding-top:18px;font:400 15px/1.6 var(--font-text)}
+.menu-sheet-body p{max-width:none}
+/* menu lines: name …… price */
+.menu-sheet-body .pr-group+.pr-group{margin-top:22px}
+.menu-sheet-body .pr-group>h3{font:500 11px/1.4 var(--font-text);letter-spacing:.2em;color:#7a6646;text-transform:uppercase;padding-bottom:6px;border-bottom:1px solid #cdbb94;margin-bottom:4px}
+.menu-sheet-body .pr-item{padding-top:12px}
+.menu-sheet-body .pr-line,.menu-sheet-body .pr-list dt+dd,.menu-sheet-body .price-rows div{display:flex;align-items:baseline;gap:8px;font:500 17px/1.35 var(--font-text);margin:0}
+.menu-sheet-body .pr-line>span:first-child{display:flex;flex:1;align-items:baseline;gap:8px;min-width:0}
+.menu-sheet-body .pr-line>span:first-child::after,.menu-sheet-body .price-rows dt::after,.menu-sheet-body .pr-list dt::after{content:"";flex:1;min-width:12px;border-bottom:1px dotted #8a7553;translate:0 -4px}
+.menu-sheet-body .pr-list{display:grid;gap:12px;margin:0}
+.menu-sheet-body .pr-list .pr-item{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:8px;padding-top:0}
+.menu-sheet-body .pr-list dt,.menu-sheet-body .price-rows dt{display:flex;align-items:baseline;gap:8px;min-width:0;font:500 17px/1.35 var(--font-text)}
+.menu-sheet-body .pr-list .pr-price,.menu-sheet-body .price-rows dd{margin:0;font:500 17px/1.35 var(--font-text);white-space:nowrap;font-variant-numeric:lining-nums tabular-nums}
+.menu-sheet-body .pr-list .pr-desc{grid-column:1/-1}
+.menu-sheet-body .pr-desc,.menu-sheet-body .pr-note,.menu-sheet-body .price-note,.menu-sheet-body .price-serve,.menu-sheet-body .pr-notes p{margin:3px 0 0;font:400 13px/1.6 var(--font-text);color:#6c5b3e}
+.menu-sheet-body .price-rows{display:grid;gap:10px;margin:0}
+.menu-sheet-body .pr-notes{margin-top:18px;padding-top:12px;border-top:1px solid #cdbb94}
+.menu-sheet-body a{color:#7a2e22;display:inline-flex;align-items:center;min-height:40px;font:500 14px/1.4 var(--font-text)}
+.menu-sheet-body .pr-note{margin-top:10px}
+.printed-end{margin-top:22px!important;text-align:center;font:500 10px/1.4 var(--font-text);letter-spacing:.24em;text-transform:uppercase;color:#7a6646}
+/* the pocket: a die-cut oxblood folder whose front covers the bottom of the paper */
+.menu-pocket{position:absolute;z-index:2;left:0;right:0;bottom:0;height:150px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:18px;color:#d9be98;
+  background:linear-gradient(#6a322c,#58291f);clip-path:polygon(0 0,34% 0,38% 14%,62% 14%,66% 0,100% 0,100% 100%,0 100%);box-shadow:0 -1px 0 #7e423a inset}
+.menu-pocket::before{content:"";position:absolute;inset:12px;border:1px solid #a26a5444;clip-path:inherit}
+.menu-pocket span{font:400 22px/1 var(--font-text);letter-spacing:-.02em}
+.menu-pocket small{margin-top:6px;font:500 10px/1.4 var(--font-text);letter-spacing:.24em;text-transform:uppercase;opacity:.8}
+.menu-stage::before{content:"";position:absolute;z-index:0;left:0;right:0;bottom:0;top:28%;background:#4a221b}
+.menu-paper:focus-within{outline:none}
+.menu-sheet-body a:focus-visible{outline:2px solid #7a2e22;outline-offset:2px}
+@media (max-width:600px){.menu-paper{margin:0 10px;padding:24px 20px 32px}.menu-sheet-body .pr-line,.menu-sheet-body .pr-list dt,.menu-sheet-body .pr-list .pr-price,.menu-sheet-body .price-rows dt,.menu-sheet-body .price-rows dd{font-size:16px}}
+html:not(.js) .menu-object,.motion-paused .menu-object,.motion-reduced .menu-object{--pull:1!important}
+@media (prefers-reduced-motion:reduce){.menu-object{--pull:1!important}}
+.menu-sheet-body .price-rows dt{flex:1}

@@ -1,0 +1,294 @@
+/* 菜單 menu, v8 "listening station": the turntable and its track list on the left, the course now playing on the right.
+   The deck is a drawn object (data-ui) laid out in a 1000×800 coordinate system shared with js/menu.js:
+   platter centre (390,400), record r=345, grooves r=330→150 in five bands, tonearm pivot (860,140). */
+
+.station{padding:clamp(28px,3vw,44px) var(--margin-r) 0 var(--margin-l)}
+.st-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px 40px;margin-bottom:clamp(20px,2.4vw,32px)}
+.st-head p{color:var(--ink-soft);max-width:30em}
+.st-grid{display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:start}
+.st-deck{min-width:0}
+
+/* ---------- the deck ---------- */
+.tt{--label-color:#a53e2d;position:relative;width:100%;aspect-ratio:5/4;container-type:inline-size;user-select:none;-webkit-user-select:none}
+.tt-plinth{position:absolute;inset:0;border-radius:10px;background:
+  radial-gradient(120% 90% at 30% 35%,rgba(239,230,216,.07),transparent 60%),
+  linear-gradient(160deg,#2b221b,#1a1410 70%);box-shadow:inset 0 0 0 1px #3a2f26,inset 0 2px 0 #4a3d31,0 24px 40px -18px rgba(0,0,0,.8)}
+.tt-plinth::after{content:"";position:absolute;right:2.2%;bottom:3%;width:1.6%;aspect-ratio:1;border-radius:50%;background:#0d0a08;box-shadow:-80cqw 0 0 #0d0a08}
+.tt-platter{position:absolute;left:3%;top:5%;width:72%;aspect-ratio:1;will-change:transform}
+.tt-platter svg{display:block;width:100%;height:100%}
+.pl-rim{fill:#8d7f6c}.pl-strobe rect{fill:#2a231d}.pl-mat{fill:#121010}
+.tt-disc{position:absolute;left:4.5%;top:6.875%;width:69%;aspect-ratio:1;border-radius:50%;touch-action:none;cursor:grab}
+.tt-disc.grab{cursor:grabbing}
+.tt-flip{position:absolute;inset:0;border-radius:50%;transform-style:preserve-3d}
+.tt-record{position:absolute;inset:0;border-radius:50%;will-change:transform;box-shadow:0 1.2cqw 2cqw rgba(0,0,0,.55)}
+.tt-record svg{display:block;width:100%;height:100%}
+.rec-body{fill:#0c0b0b}.rec-edge{fill:none;stroke:#26221f;stroke-width:4}
+.rec-grooves circle{fill:none;stroke:rgba(255,255,255,.04);stroke-width:1}
+.rec-gaps circle{fill:none;stroke:#2f2b28;stroke-width:3.5}
+.rec-runout{fill:#141212}
+/* the label: cream paper printed in the edition colour; the pattern turns with the record */
+.tt-label{position:absolute;inset:30.4%;border-radius:50%;overflow:hidden;background:#efe2c5;box-shadow:inset 0 0 0 .5cqw var(--label-color),inset 0 0 0 .8cqw #efe2c5,inset 0 0 0 1cqw var(--label-color)}
+.tt-label::before{content:"";position:absolute;inset:6%;border-radius:50%;opacity:.32;background:repeating-conic-gradient(var(--label-color) 0deg 10deg,transparent 10deg 30deg)}
+.tt-label[data-pattern="1"]::before{background:repeating-radial-gradient(ellipse at 0 50%,transparent 0 8%,var(--label-color) 9% 11%,transparent 12% 16%)}
+.tt-label[data-pattern="2"]::before{background:repeating-linear-gradient(45deg,var(--label-color) 0 4%,transparent 4% 12%),repeating-linear-gradient(-45deg,var(--label-color) 0 1.5%,transparent 1.5% 15%)}
+.tt-label[data-pattern="3"]::before{background:radial-gradient(circle at 0 0,var(--label-color) 0 35%,transparent 36%),radial-gradient(circle at 100% 100%,var(--label-color) 0 35%,transparent 36%)}
+.tt-label[data-pattern="4"]::before{background:repeating-linear-gradient(-30deg,var(--label-color) 0 7%,transparent 7% 16%)}
+.tt-label[data-pattern="5"]::before{background:radial-gradient(circle at 25% 40%,var(--label-color) 0 26%,transparent 27%),radial-gradient(circle at 75% 40%,var(--label-color) 0 26%,transparent 27%),radial-gradient(circle at 50% 76%,var(--label-color) 0 26%,transparent 27%)}
+.tt-label[data-pattern="6"]::before{background:repeating-linear-gradient(0deg,var(--label-color) 0 2%,transparent 2% 13%),repeating-linear-gradient(90deg,var(--label-color) 0 2%,transparent 2% 13%)}
+.tt-label[data-pattern="7"]::before{background:radial-gradient(var(--label-color) 30%,transparent 32%) 0 0/14% 14%}
+.tt-label[data-pattern="8"]::before{background:repeating-radial-gradient(circle at 50% 100%,var(--label-color) 0 3%,transparent 3% 11%)}
+.tt-label[data-pattern="9"]::before{background:conic-gradient(from 30deg,transparent 0 25%,var(--label-color) 25% 50%,transparent 50% 75%,var(--label-color) 75%)}
+/* the light on the vinyl stays put while the record turns: that is what makes the spin readable */
+.tt-sheen{position:absolute;inset:0;border-radius:50%;pointer-events:none;
+  background:conic-gradient(from 18deg,transparent 0 7%,rgba(255,255,255,.11) 11%,transparent 16% 51%,rgba(255,255,255,.07) 57%,transparent 63%);
+  -webkit-mask:radial-gradient(circle,transparent 0 39.6%,#000 40.2%);mask:radial-gradient(circle,transparent 0 39.6%,#000 40.2%)}
+.tt-labeltext{position:absolute;inset:30.4%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5cqw;padding:12%;text-align:center;color:#2f1d15;pointer-events:none}
+.lt-brand{font:600 max(8px,1.25cqw)/1 var(--font-text);letter-spacing:.2em;text-transform:uppercase;color:var(--label-color)}
+.lt-title{font:600 max(10px,2.3cqw)/1.1 var(--font-text);background:rgba(239,226,197,.88);padding:.3cqw .6cqw}
+.lt-num{font:500 max(8px,1.3cqw)/1 var(--font-text);letter-spacing:.14em}
+.tt-spindle{position:absolute;left:50%;top:50%;width:2.2%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f1e6d1,#6f6352)}
+
+/* tonearm (SVG). js/menu.js writes the transforms; the shadow offset is what shows the arm's height above the record */
+.tt-armsvg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:4}
+.tt-rest rect{fill:#120e0b}.tt-rest .tt-rest-cup{fill:#6b5d4b}
+.tt-shadow{fill:#000;opacity:.7}
+.tt-armg{pointer-events:none}
+.tt-arm-hit{stroke:transparent;stroke-width:64;stroke-linecap:round;fill:none;pointer-events:stroke;cursor:grab}
+.tt.arm-grab .tt-arm-hit{cursor:grabbing}
+.tt-weight{fill:#2c241d;stroke:#b9a98e;stroke-width:2}.tt-knurl{stroke:#6b5d4b;stroke-width:3}
+.tt-shell{fill:#16110d;stroke:#b9a98e;stroke-width:2}.tt-cart{fill:var(--accent)}.tt-finger{stroke:#b9a98e;stroke-width:5;stroke-linecap:round;fill:none}
+.tt-ripple{fill:none;stroke:#f3e7cf;stroke-width:2.5;opacity:0;transform-box:fill-box;transform-origin:center}
+.tt-stylus{fill:#f3e7cf;opacity:0;transition:opacity .2s ease}
+.tt[data-contact=true] .tt-stylus{opacity:.9}
+.tt-pivot-base{fill:#120e0b;stroke:#55493b;stroke-width:3}.tt-pivot-cap{fill:#120e0b}
+.tt-arm-focus:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.tt-arm-focus{position:absolute;left:80%;top:10%;width:12%;height:15%;border-radius:50%;outline:none;pointer-events:none}
+.tt-armg,.tt-shadow-arm{transform-origin:0 0}
+
+/* the cue lever: moved instantly by the hand; the damped arm follows it */
+.tt-lever{position:absolute;left:93%;top:31%;width:4.6%;height:13%;padding:0;border:0;border-radius:3px;background:#0f0c0a;box-shadow:inset 0 0 0 1px #3a2f26;cursor:pointer}
+.tt-lever i{position:absolute;left:50%;bottom:18%;width:34%;height:70%;translate:-50% 0;transform-origin:50% 100%;rotate:28deg;border-radius:2px;background:linear-gradient(90deg,#e6d9c2,#8d7f6c);transition:rotate .18s var(--ease-out)}
+.tt-lever[data-up=true] i{rotate:-28deg}
+.tt-led{position:absolute;left:94.4%;top:50%;width:1.6%;aspect-ratio:1;border-radius:50%;background:#3a2620;transition:background-color .2s ease,box-shadow .2s ease}
+.tt[data-motor=true] .tt-led{background:var(--accent);box-shadow:0 0 1.2cqw var(--accent)}
+
+/* record lift for a side change */
+.tt-disc.flipping{cursor:default}
+
+/* ---------- controls, status, track list ---------- */
+.tt-bar{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tt-btn,.tt-rpm button{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px;border:0;background:var(--ground-2);color:var(--ink);font:400 14px/1 var(--font-text);letter-spacing:var(--tr-body)}
+@media (hover:hover) and (pointer:fine){.tt-btn:hover,.tt-rpm button:hover{background:var(--ground-3)}}
+.tt-btn-led{width:7px;height:7px;border-radius:50%;background:#4a332b}
+#motor[aria-pressed=true] .tt-btn-led{background:var(--accent);box-shadow:0 0 8px var(--accent)}
+#cue[aria-pressed=true]{background:var(--paper);color:var(--paper-ink)}
+.tt-rpm{display:inline-flex;margin-left:auto}
+.tt-rpm button{padding:0 12px;font-variant-numeric:lining-nums}
+.tt-rpm button[aria-checked=true]{background:var(--ground-3);box-shadow:inset 0 -2px 0 var(--ink-soft)}
+.tt-status{min-height:1.6em;margin-top:10px;font:var(--t-small);color:var(--ink-soft);max-width:none}
+.tt-status b{color:var(--ink);font-weight:500}
+
+.tracklist{display:grid;grid-template-columns:1fr 1fr;gap:0 20px;margin-top:16px;padding-top:16px;border-top:1px solid color-mix(in srgb,var(--ink-soft) 22%,transparent)}
+.tl-side h3{font:500 var(--fs-kicker)/1.4 var(--font-text);letter-spacing:.16em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:4px;display:flex;align-items:center;gap:8px}
+.tl-side h3::after{content:"";flex:1;height:1px;background:color-mix(in srgb,var(--ink-soft) 18%,transparent)}
+.tl-side[data-under=true]{opacity:.62}
+.tl-side[data-under=true] h3::before{content:"↻";font-size:12px;letter-spacing:0}
+.tl-row{position:relative;display:grid;grid-template-columns:2.2em minmax(0,1fr);column-gap:4px;align-items:baseline;padding:8px 8px 9px;margin:0 -8px;text-decoration:none;color:var(--ink);transition:background-color var(--t-hover) ease}
+.tl-n{color:var(--ink-soft);font:500 13px/1.4 var(--font-text);font-variant-numeric:lining-nums}
+.tl-name{font:400 15px/1.4 var(--font-text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tl-song{grid-column:2;font:italic 400 13px/1.35 var(--font-text);color:var(--ink-soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tl-bar{position:absolute;left:8px;right:8px;bottom:2px;height:2px;background:var(--row-color,var(--accent));transform-origin:0 50%;transform:scaleX(var(--p,0));opacity:0;transition:opacity var(--t-ui) ease}
+.tl-row[aria-current]{background:var(--ground-2)}
+.tl-row[aria-current] .tl-n{color:var(--row-color,var(--accent))}
+.tl-row[aria-current] .tl-bar{opacity:1}
+.tl-row[data-pending]::after{content:"";position:absolute;right:8px;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:var(--row-color,var(--accent));animation:pend .8s ease-in-out infinite alternate}
+@keyframes pend{from{opacity:.25}to{opacity:1}}
+@media (hover:hover) and (pointer:fine){.tl-row:hover{background:var(--ground-2)}}
+.tl-row:focus-visible{outline-offset:-2px}
+
+/* ---------- the course now playing ---------- */
+.np{position:sticky;top:calc(var(--bar) + 20px);min-width:0}
+.np-shot{position:relative;aspect-ratio:3/2;overflow:clip;background:var(--ground-2)}
+.np-shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.np-body{padding-top:20px}
+.np-kicker{margin-bottom:6px}
+#np-name{font:500 clamp(20px,1.7vw,25px)/1.35 var(--font-text);letter-spacing:var(--tr-h)}
+#np-details{margin-top:12px}
+.np-why{max-width:34em}
+.np-plate,.np-service{font:var(--t-small);color:var(--ink-soft);margin-top:8px!important}
+.np-music{margin-top:20px;padding-top:16px;border-top:1px solid color-mix(in srgb,var(--ink-soft) 22%,transparent)}
+.np-label{font:var(--t-small);color:var(--ink-soft)}
+.np-pairing{margin-top:6px!important;max-width:34em}
+.np-song{margin-top:12px!important;font:400 17px/1.4 var(--font-text)}
+.np-song [lang=en]{font-style:italic}
+.np-links{display:flex;gap:16px;margin-top:2px!important;font:var(--t-small)}
+.np-links a{min-height:32px;display:inline-flex;align-items:center;color:var(--ink-soft)}
+.np-play{display:inline-flex;align-items:center;gap:10px;min-height:42px;margin-top:10px;padding:0 18px 0 8px;border:0;border-radius:999px;background:var(--accent);color:var(--on-accent);font:500 14px/1 var(--font-text)}
+.np-play-icon{width:28px;height:28px;border-radius:50%;background:var(--on-accent);position:relative}
+.np-play-icon::after{content:"";position:absolute;left:11px;top:8px;border:6px solid transparent;border-left:9px solid var(--accent);border-right:0}
+.np-play[data-state=playing] .np-play-icon::after{left:9px;top:9px;width:3px;height:10px;border:0;background:var(--accent);box-shadow:6px 0 0 var(--accent)}
+@media (hover:hover) and (pointer:fine){.np-play:hover{background:var(--accent-hi)}}
+.np-state{margin-top:10px!important;font:var(--t-small);color:var(--ink-soft)}
+#snippet{margin-top:12px;min-width:0}
+#snippet iframe{display:block;width:100%;height:80px;border:0;border-radius:12px;background:var(--ground-2)}
+#snippet.connecting iframe{opacity:0}
+.np-note{margin-top:10px!important;font:400 12px/1.6 var(--font-text);color:color-mix(in srgb,var(--ink-soft) 80%,transparent)}
+#signature-link{margin-top:8px}
+
+/* without JS: the ten courses as plain articles */
+.record-fallback{display:none}
+html:not(.js) .st-grid{display:none}
+html:not(.js) .record-fallback{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:32px var(--gap)}
+.record-fallback h3{font:500 var(--fs-lead)/1.4 var(--font-text);margin-bottom:8px}
+
+/* ---------- prices ---------- */
+.menu-prices{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,520px);gap:clamp(28px,5vw,88px);align-items:start;padding:var(--section) var(--margin-r) 0 var(--margin-l)}
+.pr-side p{margin-top:12px;color:var(--ink-soft)}
+.pr-side h2+p{margin-top:16px}
+.pr-photo{margin-top:24px;max-width:420px;aspect-ratio:3/2;overflow:clip}
+.pr-photo img{width:100%;height:100%;object-fit:cover;filter:brightness(.85)}
+
+/* ---------- drinks ---------- */
+.menu-drinks{padding:var(--section) var(--margin-r) 0 var(--margin-l)}
+.drinks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap)}
+.drink img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:scale .6s var(--ease-out)}
+.drink{overflow:clip}
+@media (hover:hover) and (pointer:fine){.drink:hover img{scale:1.03}}
+.drink-body{padding-top:14px}
+.drink-with{font:var(--t-small);color:var(--ink-soft)}
+.drink h3{font:500 18px/1.4 var(--font-text);margin-top:2px}
+.drink-plate,.drink-service{font:var(--t-small);color:var(--ink-soft);margin-top:6px!important}
+
+/* ---------- narrower ---------- */
+@media (max-width:1000px){
+  .st-grid{grid-template-columns:1fr}
+  .st-deck{max-width:600px;width:100%;margin-inline:auto}
+  .np{position:static;max-width:600px;width:100%;margin-inline:auto}
+  .menu-prices{grid-template-columns:1fr}
+  .menu-prices .menu-object{max-width:560px;width:100%;justify-self:center}
+}
+@media (max-width:700px){
+  .drinks{grid-template-columns:1fr;gap:20px}
+  .drink{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px}
+  .drink img{aspect-ratio:1;height:100%}
+  .drink-body{padding-top:0}
+  .pr-photo{display:none}
+}
+@media (max-width:480px){
+  .tt-btn,.tt-rpm button{padding:0 11px;font-size:13px;min-height:38px}
+  .tracklist{gap:0 12px}
+  .tl-name{font-size:14px}
+  .tt-lever{width:6%;left:92%}
+}
+@media (prefers-reduced-motion:reduce){.tl-row[data-pending]::after{animation:none}}
+.motion-paused .tl-row[data-pending]::after{animation:none}
+.tt-armsvg,.tt-armg,.tt-arm-hit{touch-action:none}
+
+/* review fixes */
+.st-price{margin-top:8px!important;font:var(--t-small);color:var(--ink-soft);max-width:none}
+.st-price a{color:var(--ink);white-space:nowrap}
+.tl-song{white-space:normal;overflow:visible;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.tl-name{white-space:normal}
+@media (max-width:1000px){.st-deck{max-width:480px}.np{max-width:600px}}
+@media (max-width:1000px){.drinks{grid-template-columns:1fr;gap:20px}.drink{display:grid;grid-template-columns:minmax(120px,200px) minmax(0,1fr);gap:16px}.drink img{aspect-ratio:4/3;height:auto}.drink-body{padding-top:0}}
+@media (max-width:480px){.tracklist{grid-template-columns:1fr}.tl-side+.tl-side{margin-top:12px}.drink{grid-template-columns:110px minmax(0,1fr)}.drink img{aspect-ratio:1}}
+.tt-rpm{align-items:center}
+.tt-rpm-label{padding:0 6px;font:400 12px/1 var(--font-text);color:var(--ink-soft);letter-spacing:.06em}
+.menu-prices .pr-trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:24px;max-width:480px}
+.menu-prices .pr-trio figure{aspect-ratio:3/4;overflow:clip}
+.menu-prices .pr-trio img{width:100%;height:100%;object-fit:cover}
+.menu-prices .pr-trio p{margin-top:8px!important;font:var(--t-small);color:var(--ink);display:flex;flex-direction:column}
+.menu-prices .pr-trio p .figures{color:var(--ink-soft)}
+.st-price{font:400 15px/1.6 var(--font-text)!important;color:var(--ink)!important}
+.np-jump{display:none;font:var(--t-small);color:var(--ink)}
+@media (max-width:1000px){.np-jump{display:inline-flex;min-height:36px;align-items:center}}
+
+/* =========== v13: the menu as one record — sleeve front, deck on the counter, liner notes =========== */
+/* sleeve front: title block and a round price sticker */
+.st-head{align-items:center;padding-bottom:22px;margin-bottom:28px;border-bottom:1px solid rgba(201,162,122,.2);position:relative}
+.st-head::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:rgba(201,162,122,.12)}
+.st-title h1{font:500 clamp(28px,2.8vw,40px)/1.2 var(--font-text);letter-spacing:.02em}
+.st-lede{margin-top:10px!important;color:var(--ink-soft);font:400 15px/1.6 var(--font-text)}
+.st-head>p,.st-price{display:none}
+.st-sticker{flex:none;width:150px;aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-decoration:none;color:#fff4e8;rotate:-8deg;
+  background:radial-gradient(circle at 35% 30%,#e25a45,#b7301f 70%);box-shadow:inset 0 0 0 5px rgba(255,240,225,.18),inset 0 0 0 6px rgba(0,0,0,.15),0 10px 22px -8px rgba(0,0,0,.7);transition:rotate .5s var(--ease-out),scale .3s ease}
+.st-sticker:hover{rotate:0deg;scale:1.04}
+.st-sticker small{font:600 9.5px/1.3 var(--font-text);letter-spacing:.18em;text-transform:uppercase;opacity:.85}
+.st-sticker b{font:600 22px/1.1 var(--font-text);letter-spacing:.02em}
+.st-sticker span{font:500 12px/1.3 var(--font-text)}
+/* the deck sits in a walnut case with a brass name plate */
+.deck-case{position:relative;padding:14px 14px 34px;border-radius:14px;background:
+  repeating-linear-gradient(92deg,rgba(0,0,0,.18) 0 2px,transparent 2px 9px),
+  linear-gradient(160deg,#5a3a26,#3a2416 60%,#2a190f);box-shadow:inset 0 1px 0 rgba(255,220,180,.25),inset 0 -2px 0 rgba(0,0,0,.4),0 30px 50px -22px #000}
+.deck-plate{position:absolute;left:50%;bottom:9px;translate:-50% 0;padding:3px 14px;border-radius:3px;white-space:nowrap;font:600 9px/1.4 var(--font-text);letter-spacing:.24em;text-transform:uppercase;color:#3a2a18;
+  background:linear-gradient(180deg,#e9cf98,#b8924f);box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 1px 2px rgba(0,0,0,.6)}
+/* hardware buttons under the deck */
+.tt-btn,.tt-rpm button{border-radius:6px;background:linear-gradient(180deg,#2d241d,#1a1411);box-shadow:inset 0 1px 0 rgba(255,255,255,.07),inset 0 -1px 0 rgba(0,0,0,.6),0 0 0 1px #3a2e24;font-size:13.5px}
+#cue[aria-pressed=true]{background:linear-gradient(180deg,#f1e4cb,#d6c3a1);box-shadow:inset 0 1px 0 #fff,0 0 0 1px #b39a73}
+.tt-rpm{gap:4px}
+.tt-status{padding:10px 14px;margin-top:12px;border-radius:6px;background:#0f0b09;box-shadow:inset 0 0 0 1px #2a211b;font:500 13px/1.5 var(--font-text);color:#e9c9a4;letter-spacing:.02em}
+.tt-status b{color:#ffd9a8}
+/* back-of-sleeve track listing */
+.tracklist{position:relative;margin-top:18px;padding:22px 22px 14px;border-top:0;border-radius:4px;background:linear-gradient(170deg,#ece2cd,#dfd1b5);color:#2e2418;box-shadow:0 18px 30px -16px rgba(0,0,0,.7);gap:0 26px}
+.tracklist::before{content:"";position:absolute;inset:8px;border:1px solid rgba(90,70,45,.35);pointer-events:none}
+.tl-side h3{color:#7a3d2c;font-weight:600}
+.tl-side h3::after{background:rgba(90,70,45,.35)}
+.tl-side[data-under=true]{opacity:.55}
+.tl-row{color:#2e2418;padding:7px 8px 8px}
+.tl-row .tl-n{color:#8c6a48}
+.tl-name{font-weight:500}
+.tl-song{color:#6c5a44}
+.tl-row[aria-current]{background:rgba(122,61,44,.1)}
+.tl-row[aria-current] .tl-n{color:var(--row-color,#b7301f);font-weight:600}
+@media (hover:hover) and (pointer:fine){.tl-row:hover{background:rgba(122,61,44,.08)}}
+.tl-bar{bottom:1px}
+.tracklist .t[lang=en]{color:inherit}
+/* the plate as a polaroid, the notes as an oxblood liner card overlapping it */
+.np-shot{padding:12px 12px 40px;background:#efe6d3;aspect-ratio:auto;rotate:1.2deg;box-shadow:0 24px 40px -18px rgba(0,0,0,.8);overflow:visible}
+.np-shot img{position:relative!important;inset:auto!important;display:block;width:100%;aspect-ratio:3/2;height:auto!important}
+.np-shot img+img{position:absolute!important;left:12px!important;top:12px!important;width:calc(100% - 24px)}
+.np-cap{position:absolute;left:14px;right:14px;bottom:12px;display:flex;justify-content:space-between;font:600 10px/1.3 var(--font-text);letter-spacing:.2em;text-transform:uppercase;color:#5c4a36}
+.np-tape{position:absolute;z-index:2;left:50%;top:-12px;width:110px;height:26px;translate:-50% 0;rotate:-3deg;background:rgba(236,220,180,.55);box-shadow:0 1px 3px rgba(0,0,0,.25);backdrop-filter:blur(1px)}
+.np-body{position:relative;margin:-26px 10px 0 26px;padding:24px 26px 22px;border-radius:2px;background:linear-gradient(160deg,#5a2a24,#3f1d19);color:#f3e6d6;box-shadow:inset 0 0 0 1px rgba(255,220,200,.12),0 24px 40px -20px #000}
+.np-body::before{content:"";position:absolute;inset:8px;border:1px solid rgba(255,220,200,.16);pointer-events:none}
+.np-kicker{color:#e9b99a!important}
+#np-name{color:#fff3e6}
+.np-why{color:#f3e6d6}
+.np-plate,.np-service{color:#d9bfae!important}
+.np-music{margin-top:18px;padding:16px 18px 14px;border-top:0;border-radius:2px;background:#f0e6d2;color:#2e2418;box-shadow:0 10px 20px -12px rgba(0,0,0,.6)}
+.np-label{color:#7a3d2c;font-weight:600;letter-spacing:.12em}
+.np-pairing{color:#3a2e22}
+.np-song{color:#2e2418}
+.np-links a{color:#7a3d2c}
+.np-note{color:#7d6a55!important}
+.np-state{color:#5c4a36}
+#signature-link a{color:#f3e6d6}
+/* prices: the three items as polaroids on the counter */
+.menu-prices .pr-trio{gap:0;max-width:520px;margin-top:30px}
+.menu-prices .pr-trio li{padding:10px 10px 12px;background:#efe6d3;box-shadow:0 18px 30px -14px rgba(0,0,0,.8);transition:rotate .5s var(--ease-out),translate .5s var(--ease-out)}
+.menu-prices .pr-trio li:nth-child(1){rotate:-5deg;translate:6px 8px}.menu-prices .pr-trio li:nth-child(2){rotate:3deg;translate:0 -6px;z-index:1}.menu-prices .pr-trio li:nth-child(3){rotate:-2deg;translate:-6px 12px}
+.menu-prices .pr-trio li:hover{rotate:0deg;translate:0 -8px;z-index:2}
+.menu-prices .pr-trio figure{aspect-ratio:4/5}
+.menu-prices .pr-trio p{color:#2e2418!important;font-weight:500}
+.menu-prices .pr-trio p .figures{color:#9a3a26!important;font-weight:600}
+/* drinks: glass cards with a numbered coaster */
+.drink{position:relative;padding:12px 12px 18px;background:#efe6d3;color:#2e2418;rotate:var(--r,0deg);box-shadow:0 20px 34px -16px rgba(0,0,0,.8);overflow:visible;transition:rotate .5s var(--ease-out),translate .5s var(--ease-out)}
+.drink:hover{rotate:0deg;translate:0 -6px}
+.drink-no{position:absolute;z-index:2;right:-14px;top:-14px;width:62px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font:600 11px/1 var(--font-text);letter-spacing:.14em;color:#f3e6d6;background:radial-gradient(circle,#6b2f27 0 55%,#4a1f1a 56%);box-shadow:inset 0 0 0 3px rgba(255,220,200,.25),0 6px 12px -4px #000}
+.drink-body{padding:14px 4px 0}
+.drink-with{color:#8c6a48!important;font-weight:600;letter-spacing:.06em}
+.drink h3{color:#2e2418}
+.drink-plate,.drink-service{color:#6c5a44!important}
+.menu-drinks .sec-head p{color:var(--ink-soft)}
+@media (max-width:1000px){.drink{rotate:0deg}.drink-no{right:8px;top:8px;width:48px}}
+@media (max-width:700px){.st-head{flex-direction:column;align-items:flex-start}.st-sticker{width:118px;align-self:flex-end;margin-top:-40px}.np-body{margin:-18px 0 0 10px;padding:20px 18px}.tracklist{padding:18px 14px 10px}.deck-case{padding:10px 10px 30px}}
+.np-body{margin-top:-4px}@media (max-width:700px){.np-body{margin-top:-4px}}
+.menu-drinks{padding-bottom:clamp(40px,5vw,72px)}
+/* price card instead of a sticker: a hairline-framed label */
+.st-sticker{display:none!important}
+.st-price-card{flex:none;display:grid;justify-items:end;gap:2px;padding:14px 18px 12px;text-decoration:none;color:var(--ink);border:1px solid rgba(201,162,122,.45);background:linear-gradient(180deg,rgba(30,22,17,.75),rgba(18,13,10,.75));box-shadow:inset 0 0 0 4px rgba(18,13,10,.9),inset 0 0 0 5px rgba(201,162,122,.18);transition:border-color .3s ease}
+.st-price-card:hover{border-color:#c9a27a}
+.st-price-card small{font:600 9.5px/1.4 var(--font-text);letter-spacing:.22em;text-transform:uppercase;color:#c9a27a}
+.st-price-card b{font:500 26px/1.15 var(--font-text);letter-spacing:.02em;color:#f3e6d6}
+.st-price-card span{font:400 13px/1.4 var(--font-text);color:var(--ink-soft)}
+@media (max-width:700px){.st-price-card{justify-items:start;margin-top:12px}}
