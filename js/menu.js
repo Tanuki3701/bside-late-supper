@@ -197,15 +197,20 @@
   if(busy)raf=requestAnimationFrame(frame);
  }
  function wake(){if(disabled()){render();return}if(!raf&&visible&&!document.hidden){last=performance.now();raf=requestAnimationFrame(frame)}}
+ // write an attribute only when it changes, so a spinning record does not dirty the turntable's style every frame
+ const setd=(el,k,v)=>{if(el.dataset[k]!==v)el.dataset[k]=v};
  function render(){
   const h=smooth(lift);
-  armG.style.transform=armTransform();
-  shadow.parentNode.style.opacity=(.7-.2*h).toFixed(3);
-  shadow.style.transform=`translate(${PX+4+h*34}px,${PY+6+h*50}px) rotate(${angle}deg) scale(${1+.03*h})`;
+  // while the stylus rides the groove the arm creeps inward by hundredths of a degree; redraw it in 0.05° steps
+  const ang=phase==='down'?Math.round(angle*20)/20:angle,keep=angle;angle=ang;
+  const at=armTransform();if(at!==armG.style.transform)armG.style.transform=at;
+  const so=(.7-.2*h).toFixed(3);if(shadow.parentNode.style.opacity!==so)shadow.parentNode.style.opacity=so;
+  const st=`translate(${PX+4+h*34}px,${PY+6+h*50}px) rotate(${ang}deg) scale(${1+.03*h})`;if(st!==shadow.style.transform)shadow.style.transform=st;
+  angle=keep;
   if(!disabled()){record.style.transform=`rotate(${rotation%360}deg)`;platter.style.transform=`rotate(${rotation%360}deg)`}
-  tt.dataset.phase=phase;tt.dataset.motor=String(motor);tt.dataset.contact=String(phase==='down');tt.dataset.lift=lift.toFixed(3);tt.dataset.groove=groove.toFixed(4);tt.dataset.side=side?'B':'A';
-  lever.dataset.up=String(raised());
-  if(phase==='down'){const p=Math.round((groove-Math.floor(Math.min(4,groove)))*200)/200;rows[selected]?.style.setProperty('--p',p)}
+  setd(tt,'phase',phase);setd(tt,'motor',String(motor));setd(tt,'contact',String(phase==='down'));setd(tt,'lift',lift.toFixed(3));setd(tt,'groove',groove.toFixed(4));setd(tt,'side',side?'B':'A');
+  setd(lever,'up',String(raised()));
+  if(phase==='down'){const p=String(Math.round((groove-Math.floor(Math.min(4,groove)))*200)/200),r=rows[selected];if(r&&r.style.getPropertyValue('--p')!==p)r.style.setProperty('--p',p)}
   syncMusic();status();
  }
  function paintRows(){

@@ -134,6 +134,17 @@
         n.classList.toggle('cn-r');n.classList.toggle('cn-l');n.style.setProperty('--len','40px')}
       n.style.transform=prev;n.style.transition='';
     });
+    // labels on the same side never touch: keep at least `gap` px between pills, spreading the nudge both ways
+    const gap=box.width<600?5:8,all=[...notesBox.querySelectorAll('.cn')];
+    all.forEach(n=>n.style.marginTop='0px');
+    ['cn-l','cn-r'].forEach(cls=>{
+      const row=all.filter(n=>n.classList.contains(cls)).map(n=>{n.style.transition='none';const prev=n.style.transform;n.style.transform='none';const r=n.querySelector('b').getBoundingClientRect();n.style.transform=prev;return {n,c:(r.top+r.bottom)/2,h:r.height}}).sort((p,q)=>p.c-q.c);
+      if(row.length<2)return;
+      const want=row.map(o=>o.c);
+      for(let i=1;i<row.length;i++){const min=want[i-1]+(row[i-1].h+row[i].h)/2+gap;if(want[i]<min)want[i]=min}
+      const drift=want.reduce((s,v,i)=>s+v-row[i].c,0)/row.length/2; // pull the stack back up by half its total drift
+      const fin=[];row.forEach((o,i)=>{fin[i]=i?Math.max(want[i]-drift,fin[i-1]+(row[i-1].h+o.h)/2+gap):want[i]-drift;o.n.style.marginTop=(fin[i]-o.c).toFixed(1)+'px';requestAnimationFrame(()=>o.n.style.transition='')});
+    });
   }
   let state='closed',progress=0,run=0;const still=()=>calm()||Site.motionPaused;
   const wait=ms=>still()?Promise.resolve():new Promise(r=>setTimeout(r,ms));

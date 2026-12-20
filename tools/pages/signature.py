@@ -67,7 +67,7 @@ main=f'''
  <noscript><div class="season-fallback">{fallback}</div></noscript>
 </section>
 <section class="sig-cut" id="cutPanel" aria-labelledby="cutTitle" data-enter>
- <div class="cut-head"><div><span class="kicker" lang="en">At the counter</span><h2 id="cutTitle">{t('切面之間，四季入味。','The season within.')}</h2></div><div class="cut-copy"><p>{t('薄脆、柔軟與當季滋味，於切面相逢。','Crisp shell, soft custard and the season’s filling meet at the cut.')}</p><p class="small">{t('四季皆可切開，於上方頁籤選擇季節','Any season can be cut; choose it from the tabs above the board')}</p></div></div>
+ <div class="cut-head"><div><span class="kicker" lang="en">At the counter</span><h2 id="cutTitle">{t('切面之間，四季入味。','The season within.')}</h2></div><div class="cut-copy"><p>{t('一刀剖開，先見層次，再嚐脆與柔。','One cut reveals the layers before the first taste of crisp and soft.')}</p><p class="small">{t('於上方頁籤選擇季節，再切開當季三明治','Choose a season from the tabs above, then cut its sandwich')}</p></div></div>
  <div class="cut-layout">
  <div class="cut-sleeve"><div class="cut-sleeve-imprint" lang="en"><span>BSD / COUNTER STUDY</span><span>THE SIGNATURE · {C['n']}</span></div>
  <div class="cut-stage" id="cutStage" data-cut="44,27,59,60" data-hull="21,45 43,26 78,37 77.5,58 60,80.5 21,68.5" data-enter-skip>

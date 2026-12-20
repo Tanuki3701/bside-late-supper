@@ -331,3 +331,5 @@ html:not(.js) .record-fallback{display:grid;grid-template-columns:repeat(auto-fi
 @media (max-width:480px){.bar-list{grid-template-columns:1fr}.bar-list li{padding:12px 0}}
 .bar-list b{font-size:17px;color:#f1e4cf;letter-spacing:.02em}
 .bar-list span{font-size:13px;opacity:.85}
+/* the progress bar under the playing track scales on its own layer */
+.tl-row .tl-bar{will-change:transform}

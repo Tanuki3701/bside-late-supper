@@ -86,7 +86,7 @@ main='<script>window.RECORD_EDITIONS='+json.dumps(EDITIONS)+';</script>'+f'''
 <section class="station" id="turntable" aria-labelledby="st-h">
  <header class="st-head">
   <div class="st-title"><span class="kicker" lang="en">LP · BSD-2300 · Side B · Ten courses</span><h1 id="st-h">{t('今夜十道，十首歌','Ten courses, ten songs tonight')}</h1>
-   <p class="st-lede">{t('選一道料理，讓唱針循味落下。亦可拖曳唱臂選曲。','Choose a course and lower the needle into its song. The arm can also be dragged to select a track.')}</p></div>
+   <p class="st-lede">{t('選一道料理，聽一首相伴的歌。亦可拖曳唱臂選曲。','Choose a course to hear its paired song. You can also drag the tonearm to select a track.')}</p></div>
  </header>
  <div class="st-grid">
   <div class="st-deck">
@@ -123,7 +123,7 @@ main='<script>window.RECORD_EDITIONS='+json.dumps(EDITIONS)+';</script>'+f'''
  {printed_menu('<dl class="pr-list">'+prices+'</dl>')}
 </section>
 <section class="menu-drinks" aria-labelledby="dr-h" data-enter>
- <div class="sec-head"><div><span class="kicker" lang="en">Pairing · Three glasses</span><h2 id="dr-h">{t('三款飲品搭配','Three-glass pairing')}</h2></div><p>{t('三款飲品依序搭配前菜、主菜與三明治，甜點上桌前收杯。套餐另附餐後熱茶。','The three drinks accompany the starters, main courses and sandwich, and are cleared before dessert. A closing hot tea is included separately with the set menu.')}</p></div>
+ <div class="sec-head"><div><span class="kicker" lang="en">Pairing · Three house drinks</span><h2 id="dr-h">{t('三款特調，佐十道餐點','Three drinks for ten courses')}</h2></div><p>{t('三款飲品依序搭配前菜、主菜與三明治，甜點上桌前收杯。套餐另附餐後熱茶。','The three drinks accompany the starters, main courses and sandwich, and are cleared before dessert. A closing hot tea is included separately with the set menu.')}</p></div>
  <div class="drinks">{drinks}</div>
  {bar_card}
 </section>

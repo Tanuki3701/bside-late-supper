@@ -538,7 +538,7 @@ body{background-attachment:scroll!important}
 .deck .dk-eq i,.onair-vu i{height:14px!important;transform-origin:50% 100%;transform:scaleY(.22)}
 .onair-vu i{height:16px!important}
 .hero-copy::before{will-change:opacity}
-@media (hover:none){.hero-frame::before{animation-duration:1.2s}.ticker-run{will-change:transform}}
+@media (hover:none){.ticker-run{will-change:transform}}
 
 /* ---------- v18: the mobile menu record, matching the footer disc ---------- */
 @media (max-width:760px){

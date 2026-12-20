@@ -28,7 +28,7 @@ def price_trio(P):
            ('sig-open','當季三明治','Seasonal sandwich',P['splice'],'切開立放的當季三明治','The seasonal sandwich, cut and standing')]
     li=''.join(f'''<li><figure><img src="assets/photo/bside/{f}.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="{az}" data-alt-en="{ae}"></figure><p>{t(zh,en)}<span class="figures">NT${v:,}</span></p></li>''' for f,zh,en,v,az,ae in items)
     return f'<ul class="pr-trio">{li}</ul>'
-_TICK=[('凌晨一點，城市翻到了 B 面', 'At 1 am the city turns to its B-side'), ('十個座位，十首歌，一盞還亮著的燈', 'Ten seats, ten songs, one light still on'), ('唱針落下，夜就慢了下來', 'Drop the needle and the night slows down'), ('窗外雨未歇，席間尚有餘味', 'Rain at the window, a lingering taste at the counter'), ('第二面收尾，餘韻留在黎明前', 'Side two ends; its echo lingers before dawn'), ('23:00 開燈 · 04:00 熄燈', 'Lights on 23:00 · Lights out 04:00')]
+_TICK=[('凌晨一點，城市翻至 B 面', 'At 1 am the city turns to its B-side'), ('十個座位，十首歌，一盞未熄的燈', 'Ten seats, ten songs, one light still on'), ('唱針落下，夜色漸緩', 'The needle drops; the night slows'), ('窗外雨未歇，席間尚有餘味', 'Rain at the window, a lingering taste at the counter'), ('第二面收尾，餘韻留在黎明前', 'Side two ends; its echo lingers before dawn'), ('23:00 開燈 · 04:00 熄燈', 'Lights on 23:00 · Lights out 04:00')]
 
 def neon_logo(uid, full=True, letters_cls='nl'):
     """The B-Side neon sign: a pink record ring, an amber tone-arm, cream 'B-Side' tubes and an amber 'late supper' script.
@@ -118,7 +118,7 @@ def page(title_zh,title_en,cur,main,css='',js='',body=''):
       <section><h4 lang="en">Pages</h4><nav class="foot-links" aria-label="頁尾導覽 Footer navigation"><a href="index.html">{t('首頁','Home')}</a><a href="menu.html">{t('點唱菜單','Menu & music')}</a><a href="signature.html">{t('招牌三明治','Signature sandwich')}</a><a href="index.html#seat">{t('到店指南','Visit')}</a>{''.join(social_link(x) for x in _I['socials'])}</nav></section>
     </div>
   </div>
-  <div class="foot-strip"><span lang="en">BSD-2300 · Stereo · 33⅓ RPM · Taipei</span><span class="foot-note">{t('B-Side 是課堂作業中的虛構餐廳，地址與營業資訊皆為設定。','B-Side is a fictional restaurant made for a class project; its address and details are invented.')}</span><span>{t('B 面・今夜十道','Side B · Ten courses')}</span></div>
+  <div class="foot-strip"><span lang="en">BSD-2300 · Stereo · 33⅓ RPM · Taipei</span></div>
 </footer>{jsl}
 </body>
 </html>

@@ -32,8 +32,8 @@ window.BSIDE = {
       "artist": "Olivia Dean",
       "song": "So Easy (To Fall In Love)",
       "why": [
-        "柳營鮮乳布里歐溫熱出爐，發酵奶油添上醇厚乳香。頂端一顆宜蘭金棗，以酸甜果香與柑橘皮香氣收尾。",
-        "Warm Liuying milk brioche meets the richness of cultured butter. A Yilan kumquat crowns the bite with sweet-tart fruit and a lingering note of citrus peel."
+        "柳營鮮乳布里歐溫熱出爐，鬆軟麵心承接發酵奶油的醇厚。頂端一顆宜蘭金棗，以酸甜與柑橘皮香收住乳脂餘味。",
+        "Warm Liuying milk brioche has a soft crumb that carries the richness of cultured butter. A Yilan kumquat crowns the bite, its sweet-tart fruit and citrus peel giving the buttery finish a bright edge."
       ],
       "plate": [
         "柳營鮮乳布里歐・發酵奶油・宜蘭金棗・柑橘皮",
@@ -53,8 +53,8 @@ window.BSIDE = {
       "spotifyId": "6sGIMrtIzQjdzNndVxe397",
       "youtube": "https://www.youtube.com/watch?v=3sur4BmjQt8",
       "pairing": [
-        "〈So Easy (To Fall In Love)〉寫愛情的輕盈自在，不必轟烈，也能真切。巴薩諾瓦的輕快節奏，襯著鋼琴與小號，從容而自信。溫熱的布里歐無須刀叉，以這份輕鬆揭開今夜的序章。",
-        "‘So Easy (To Fall In Love)’ finds truth in a love that feels effortless rather than grand. Piano and trumpet accompany a light bossa-nova groove, relaxed and assured. Warm brioche, eaten without cutlery, opens the evening in the same unhurried spirit."
+        "〈So Easy (To Fall In Love)〉寫愛情的輕盈自在，不必轟烈，也能真切。鋼琴與小號伴隨輕快的巴薩諾瓦節奏，從容而自信。溫熱布里歐以手取食，讓開席也有這份自在。",
+        "‘So Easy (To Fall In Love)’ finds truth in a love that feels effortless rather than grand. Piano and trumpet accompany a light bossa-nova groove, relaxed and assured. Warm brioche, eaten by hand, brings that ease to the opening course."
       ],
       "short": [
         "鮮乳布里歐",
@@ -70,8 +70,8 @@ window.BSIDE = {
       "artist": "Bad Bunny & The Marías",
       "song": "Otro Atardecer",
       "why": [
-        "澎湖海扇蛤薄切，細嫩如初。冬柑與洛神紫蘇各成一味醬汁，海葡萄添入爽脆口感。",
-        "Thinly sliced Penghu scallop retains its tenderness. Winter mandarin and roselle-shiso form two sauces, with sea grapes adding crunch."
+        "澎湖海扇蛤薄切，保留細嫩口感與清甜。冬柑與洛神紫蘇分作兩味醬汁，以不同酸香襯出海味。海葡萄添一點爽脆。",
+        "Thinly sliced Penghu scallop retains its tender texture and delicate sweetness. Separate winter-mandarin and roselle-shiso sauces frame it with two kinds of acidity. Sea grapes add a crisp accent."
       ],
       "plate": [
         "澎湖海扇蛤・冬柑・洛神紫蘇・海葡萄",
@@ -108,8 +108,8 @@ window.BSIDE = {
       "artist": "Shelly",
       "song": "Cross Your Mind",
       "why": [
-        "陳年菜脯慢熬出鹹香，澄清為透亮湯底。白玉蘿蔔層層相疊，伴以柔滑的大甲芋餃，幾滴烤蔥油留下淡淡焦香。",
-        "Aged preserved radish is slowly simmered and clarified into a luminous, savoury broth. Layered white radish and a silky Dajia taro dumpling are finished with a few drops of charred scallion oil."
+        "陳年菜脯慢熬後澄清，湯色透亮，鹹香仍深。白玉蘿蔔千層與柔滑大甲芋餃交替入口，幾滴烤蔥油留下淡淡焦香。",
+        "Slowly simmered aged preserved radish yields a clear broth with deep savoury flavour. Layers of white radish alternate with a silky Dajia taro dumpling, finished with a few drops of charred scallion oil."
       ],
       "plate": [
         "陳年菜脯澄清湯・白玉蘿蔔千層・大甲芋餃・烤蔥油",
@@ -129,8 +129,8 @@ window.BSIDE = {
       "spotifyId": "3a3zDlE4bgI6ZvU00m6o84",
       "youtube": "https://www.youtube.com/watch?v=PKwDjGu-QCg",
       "pairing": [
-        "Shelly 的〈Cross Your Mind〉寫返鄉的心緒：街道依舊，人已不復十七歲，仍牽念著是否有人記得。陳年菜脯是台灣家常的熟悉滋味，香氣隨歲月漸深。以它熬成套餐的第一碗熱湯，讓故鄉與往日的自己在湯中相逢。",
-        "Shelly’s ‘Cross Your Mind’ traces a homecoming: familiar streets, a self no longer seventeen, and the lingering question of being remembered. Aged preserved radish carries the familiar taste of Taiwanese home cooking, its fragrance deepening with time. In the menu’s first hot broth, home and an earlier self meet again."
+        "Shelly 的〈Cross Your Mind〉寫返鄉的心緒：街道依舊，人已不復十七歲，仍牽念著是否有人記得。陳年菜脯保留台灣家常的熟悉鹹香，歲月使滋味漸深。套餐的第一碗熱湯，以這份熟悉回應歌中的牽念。",
+        "Shelly’s ‘Cross Your Mind’ traces a homecoming: familiar streets, a self no longer seventeen, and the question of being remembered. Aged preserved radish carries the familiar savour of Taiwanese home cooking, deepened by time. The menu’s first hot broth answers that longing with a familiar taste."
       ],
       "short": [
         "菜脯澄清湯",
@@ -146,8 +146,8 @@ window.BSIDE = {
       "artist": "Queen",
       "song": "Good Old-Fashioned Lover Boy",
       "why": [
-        "澎湖龍蝦藏於層層酥盒，蝦殼熬成的清醬凝聚海味。金棗的酸香與細香蔥，為濃郁留一分輕盈。",
-        "Penghu lobster fills crisp pastry, its flavour deepened by a clear shellfish sauce. Kumquat and chives bring brightness to the richness."
+        "層層酥盒承托澎湖龍蝦，甲殼清醬凝聚蝦鮮。金棗酸香切入奶油酥香，細香蔥收尾。",
+        "Layers of crisp pastry hold Penghu lobster and a light sauce drawn from its shells. Tart kumquat cuts through the buttery pastry, with chives to finish."
       ],
       "plate": [
         "澎湖龍蝦酥盒・甲殼清醬・金棗・細香蔥",
@@ -167,8 +167,8 @@ window.BSIDE = {
       "spotifyId": "1n7xFAY4xoPeqRvrkzAtsw",
       "youtube": "https://www.youtube.com/watch?v=PI3LAgGBxqU",
       "pairing": [
-        "Freddie Mercury 曾稱此曲為自己的「歌舞雜耍曲」：鋼琴與輕快的拉格泰姆節奏，勾勒自信浪漫、準備赴一場夜約的老派情人。經典法式龍蝦酥盒覆銀蓋上桌，揭蓋一瞬如小小開幕，呼應歌曲的華麗與幽默。",
-        "Freddie Mercury called this one of his ‘vaudeville numbers’: piano and a buoyant ragtime rhythm sketch a confident, old-fashioned romantic anticipating a night out. A classic of French dining from the same era, the lobster vol-au-vent arrives beneath a silver cloche. Its reveal offers a little theatre, echoing the song’s flourish and humour."
+        "Freddie Mercury 曾稱此曲為自己的「歌舞雜耍曲」。鋼琴與輕快的拉格泰姆節奏，勾勒準備赴夜約的老派情人。經典法式龍蝦酥盒覆銀蓋呈上，揭蓋時酥香散出，呼應歌曲的華麗與幽默。",
+        "Freddie Mercury called this one of his ‘vaudeville numbers’. Piano and a buoyant ragtime rhythm sketch an old-fashioned romantic anticipating a night out. The classic French lobster vol-au-vent arrives beneath a silver cloche; its buttery aroma emerges with a little theatre, echoing the song’s flourish and humour."
       ],
       "short": [
         "龍蝦酥盒",
@@ -184,8 +184,8 @@ window.BSIDE = {
       "artist": "The 1975",
       "song": "About You",
       "why": [
-        "魚肉與清湯取自同一條當季白肉魚，魚骨湯底浸染焙茶香氣。烤洋蔥泥的甜潤，映襯烤茭白筍的清脆。",
-        "Fillet and broth come from the same seasonal white fish, the fish-bone stock scented with roasted tea. Sweet roasted-onion purée contrasts with crisp grilled water bamboo."
+        "當季白肉魚一魚兩用，煎出酥皮，魚骨熬湯後添入焙茶香。烤洋蔥泥的甜潤，映襯烤茭白筍的清脆。",
+        "One seasonal white fish becomes a crisp-skinned fillet and a fish-bone broth scented with roasted tea. Sweet roasted-onion purée contrasts with crisp grilled water bamboo."
       ],
       "plate": [
         "當季台灣白肉魚・烤茭白筍・魚骨焙茶清湯・烤洋蔥泥",
@@ -205,8 +205,8 @@ window.BSIDE = {
       "spotifyId": "1fDFHXcykq4iw8Gg7s5hG9",
       "youtube": "https://www.youtube.com/watch?v=4PgOJwUCdIc",
       "pairing": [
-        "〈About You〉被視為 The 1975 早期作品〈Robbers〉的延續，彷彿十年後重訪同一段感情；後段 Carly Holt 的歌聲，帶來另一人的視角。同一條魚，一份煎至魚皮酥脆，一份熬成清湯，讓一種滋味有兩種表述，如同回憶在不同目光裡重現。",
-        "‘About You’ is often heard as a continuation of The 1975’s earlier ‘Robbers’, revisiting the same relationship ten years on; Carly Holt’s later vocal adds another perspective. One fish becomes both a crisp-skinned fillet and a clear broth: two expressions of one flavour, like a memory seen through different eyes."
+        "〈About You〉被視為 The 1975 早期作品〈Robbers〉的延續，彷彿十年後重訪同一段感情。後段 Carly Holt 的歌聲帶來另一人的視角。同一條魚分作酥皮煎魚與清湯，讓鮮味在兩種口感裡重現。",
+        "‘About You’ is often heard as a continuation of The 1975’s earlier ‘Robbers’, revisiting the same relationship ten years on. Carly Holt’s later vocal adds another perspective. One fish becomes a crisp-skinned fillet and a clear broth, returning to the same flavour through two textures."
       ],
       "short": [
         "煎白肉魚",
@@ -222,8 +222,8 @@ window.BSIDE = {
       "artist": "Joji",
       "song": "LOVE YOU LESS",
       "why": [
-        "宜蘭鴨胸分為三塊等份，各佐不同濃度的鴨汁，覆以輕盈埔里菇泡沫。醋漬小洋蔥以酸香平衡濃郁。",
-        "Three equal portions of Yilan duck breast each receive a different strength of jus beneath a light Puli mushroom foam. Pickled pearl onions balance the richness with acidity."
+        "宜蘭鴨胸分作三等份，鴨汁由濃至淡，逐口退去醬香。埔里菇泡沫輕覆其上，醋漬小洋蔥以酸香收住油脂。",
+        "Three equal portions of Yilan duck breast carry progressively lighter jus, letting the sauce recede with each bite. A light Puli mushroom foam sits above, while pickled pearl onions temper the fat with acidity."
       ],
       "plate": [
         "宜蘭鴨胸・鴨汁三濃度・埔里菇泡沫・醋漬小洋蔥",
@@ -260,8 +260,8 @@ window.BSIDE = {
       "artist": "Radiohead",
       "song": "Fake Plastic Trees",
       "why": [
-        "金黃吐司的外形之下，薄脆外殼包覆柔軟的麵包鹹布丁。內餡隨四季更迭，入口先脆而後柔。",
-        "Golden toast conceals a crisp shell and soft savoury bread custard. The filling follows the seasons; each bite moves from crisp to soft."
+        "金黃吐司的外形之下，薄脆外殼包覆柔軟的麵包鹹布丁。當季內餡夾於其中，一口之間，先脆後柔。",
+        "Beneath the shape of golden toast, a crisp shell encloses soft savoury bread custard. Seasonal filling sits within, each bite moving from brittle crust to tender centre."
       ],
       "plate": [
         "麵包薄脆殼・麵包鹹布丁・當季內餡",
@@ -282,8 +282,8 @@ window.BSIDE = {
       "spotifyId": "045sp2JToyTaaKyXkGejPy",
       "youtube": "https://www.youtube.com/watch?v=n5h0qHwNrHk",
       "pairing": [
-        "Thom Yorke 曾提及倫敦金絲雀碼頭光鮮的新開發區，是此曲的靈感所在；歌曲寫出華美表象下的疲憊與失落。我們取其外在與內裡的對照：吐司外形之下，薄脆外殼、柔軟鹹布丁與當季內餡，切開後才層層分明。",
-        "Thom Yorke has cited London’s polished Canary Wharf development as the song’s inspiration; it conveys weariness and disappointment beneath a glossy surface. Our connection is the contrast between outside and within: beneath the toast-like exterior, cutting reveals distinct layers of crisp shell, soft savoury custard and seasonal filling."
+        "Thom Yorke 曾提及倫敦金絲雀碼頭光鮮的新開發區，是此曲的靈感所在。歌曲寫出華美表象下的疲憊與失落。料理取其表裡對照：熟悉的吐司形貌，切開卻是薄殼、鹹布丁與當季內餡。",
+        "Thom Yorke has cited London’s polished Canary Wharf development as the song’s inspiration. The song conveys weariness and disappointment beneath a glossy surface. The dish takes up that contrast: a familiar toast-like exterior opens to reveal a crisp shell, savoury custard and seasonal filling."
       ],
       "short": [
         "薄脆三明治",
@@ -299,8 +299,8 @@ window.BSIDE = {
       "artist": "Laufey",
       "song": "Valentine",
       "why": [
-        "輕盈的柳營酸乳雪裹住苗栗草莓冰心，酸甜相映。玫瑰露添一縷花香，少許粉紅胡椒留下溫和辛香。",
-        "Light Liuying yoghurt snow encloses sweet-tart Miaoli strawberry ice. Rose water lends fragrance; a little pink peppercorn leaves a gentle warmth."
+        "柳營酸乳雪輕覆苗栗草莓冰心，乳酸與果酸在匙間交融。玫瑰露帶出花香，粉紅胡椒在冰涼之後留下微辛。",
+        "Light Liuying yoghurt snow covers a Miaoli strawberry ice centre, bringing milk and fruit acidity together on the spoon. Rose water adds a floral note, with pink peppercorn leaving gentle warmth after the chill."
       ],
       "plate": [
         "苗栗草莓冰心・柳營酸乳雪・玫瑰露・粉紅胡椒",
@@ -320,8 +320,8 @@ window.BSIDE = {
       "spotifyId": "2EjuEHTRZRgE9pvaBm5Hh3",
       "youtube": "https://www.youtube.com/watch?v=tyKu0uZS86Q",
       "pairing": [
-        "Laufey 在〈Valentine〉回望二十一歲的初戀，驚喜與慌張交織。草莓與玫瑰露呼應其中的浪漫，微酸酸乳與少許粉紅胡椒，為甜味添上轉折。",
-        "In ‘Valentine’, Laufey looks back on her first love at twenty-one, its wonder entwined with nerves. Strawberry and rose water echo the romance; tangy yoghurt and a little pink peppercorn give the sweetness a contrasting turn."
+        "Laufey 在〈Valentine〉回望二十一歲的初戀，驚喜與慌張交織。草莓與玫瑰露呼應浪漫，酸乳的微酸與胡椒的微辛，讓甜味不止於甜。",
+        "In ‘Valentine’, Laufey looks back on her first love at twenty-one, its wonder entwined with nerves. Strawberry and rose water echo the romance, while tangy yoghurt and gentle pepper bring an edge to the sweetness."
       ],
       "short": [
         "草莓冰心",
@@ -337,8 +337,8 @@ window.BSIDE = {
       "artist": "Green Day",
       "song": "Last Night on Earth",
       "why": [
-        "烘米薄片折作信封，包藏柔滑冰淇淋。龍眼蜜的濃香與少許海鹽，襯出鮮乳的醇厚。",
-        "A toasted-rice wafer folds into an envelope around smooth ice cream. Fragrant longan honey and a little sea salt draw out the richness of fresh milk."
+        "烘米薄片折作信封，以穀物脆香包藏柔滑冰淇淋。龍眼蜜的濃香融入柳營鮮乳，少許海鹽收束甜味。",
+        "A toasted-rice wafer folds into an envelope, its crisp grain fragrance enclosing smooth ice cream. Longan honey scents the Liuying milk, with a little sea salt to temper the sweetness."
       ],
       "plate": [
         "龍眼蜜冰淇淋・烘米薄片信封・柳營鮮乳・海鹽",
@@ -375,8 +375,8 @@ window.BSIDE = {
       "artist": "The Beatles",
       "song": "Here Comes The Sun",
       "why": [
-        "宜蘭金棗暖糕新鮮出爐，果皮酸香融入龍眼蜜的甜潤。清涼微酸的香葉天竺葵酸乳，與溫熱糕點相映。",
-        "Freshly baked Yilan kumquat cake brings together tart citrus peel and the sweetness of longan honey. Cool, gently tangy rose-geranium yoghurt contrasts with the warm cake."
+        "宜蘭金棗暖糕新鮮出爐，果皮酸香融入龍眼蜜的甜潤。香葉天竺葵酸乳清涼微酸，與糕點形成冷暖交替。",
+        "Freshly baked Yilan kumquat cake combines tart citrus peel with the sweetness of longan honey. Cool, gently tangy scented-geranium yoghurt alternates with the warmth of the cake."
       ],
       "plate": [
         "宜蘭金棗暖糕・香葉天竺葵酸乳・龍眼蜜・熱紅玉茶",
@@ -416,8 +416,8 @@ window.BSIDE = {
         "Cold-brew Wenshan pouchong, white pomelo, citrus peel, dry sparkling wine"
       ],
       "why": [
-        "文山包種的清香，交織白柚微酸與柑橘皮淡苦。細緻氣泡洗淨味蕾，銜接布里歐與冷前菜。",
-        "Fragrant Wenshan pouchong meets the gentle tartness of pomelo and the faint bitterness of citrus peel. Fine bubbles refresh the palate between brioche and the chilled starter."
+        "文山包種的清香，交織白柚微酸與柑橘皮淡苦。細緻氣泡拂去布里歐的乳脂餘味，再迎接冷前菜。",
+        "Fragrant Wenshan pouchong meets the gentle tartness of pomelo and the faint bitterness of citrus peel. Fine bubbles lift the buttery finish of brioche before the chilled starter."
       ],
       "service": [
         "冰涼高杯呈上，細泡、不甜。亦可改為無酒精版本。",
@@ -434,8 +434,8 @@ window.BSIDE = {
         "Roselle, strawberry, lemon"
       ],
       "why": [
-        "洛神酸香與草莓果香交融，以檸檬收尾。清亮果酸平衡龍蝦酥盒與鴨胸的濃郁。",
-        "Tart roselle and fragrant strawberry meet a finish of lemon. Bright fruit acidity balances the richness of lobster pastry and duck."
+        "洛神的酸與草莓的果香交融，檸檬使尾韻更清晰。果酸穿過龍蝦酥盒與鴨胸的濃郁，讓下一口仍鮮明。",
+        "Tart roselle meets fragrant strawberry, with lemon sharpening the finish. Fruit acidity cuts through the richness of lobster pastry and duck, keeping the next bite distinct."
       ],
       "service": [
         "冰涼矮杯呈上，無氣泡。",
@@ -452,8 +452,8 @@ window.BSIDE = {
         "Nantou Jin Xuan, toasted Taiwan rice"
       ],
       "why": [
-        "金萱茶香柔和，烤米添入穀物焙香。佐當季三明治，尤襯秋日香菇與冬日鴨胸。",
-        "Softly fragrant Jin Xuan gains a roasted grain note from toasted rice. It complements the seasonal sandwich, especially autumn shiitake and winter duck."
+        "金萱茶香柔和，烤米添入穀物焙香。溫熱茶湯承接三明治的酥香，尤襯秋日香菇與冬日鴨胸。",
+        "Softly fragrant Jin Xuan gains a roasted grain note from toasted rice. The warm tea carries the sandwich’s toasted notes, especially alongside autumn shiitake and winter duck."
       ],
       "service": [
         "溫熱小杯呈上，不加糖。",
@@ -618,8 +618,8 @@ window.BSIDE = {
       "Daytime is the A-side. Late night is the B-side."
     ],
     [
-      "街上安靜了，我們還開著。",
-      "The streets are quiet. We are still open."
+      "街聲漸歇，餐室仍亮著燈。",
+      "As the streets fall quiet, the dining room stays lit."
     ],
     [
       "晚上十一點開門，凌晨四點打烊。",
@@ -642,16 +642,16 @@ window.BSIDE = {
       "Last orders are at 3:30 am."
     ],
     [
-      "看起來是白吐司，吃起來先脆後軟。",
-      "It looks like white bread. The first bite is crisp, then soft."
+      "吐司形貌之下，入口先脆後柔。",
+      "Beneath a toast-like exterior, each bite moves from crisp to soft."
     ],
     [
-      "內餡由廚房按季節搭配。",
-      "The kitchen sets the filling each season."
+      "內餡隨四季更迭，每季一款。",
+      "The filling follows the seasons, one combination at a time."
     ],
     [
-      "餐末有熱茶，可以續杯。",
-      "Tea is served at the end. Refills are available."
+      "餐末奉熱茶，亦可續杯。",
+      "Hot tea closes the meal, with refills available."
     ],
     [
       "今晚第一首是 Olivia Dean。",
@@ -673,8 +673,8 @@ window.BSIDE = {
       "If daylight is a record’s A-side, late night is its B-side. Run by two record-loving partners, B-Side keeps a place at the counter for those finishing work or returning home late."
     ],
     "story": [
-      "十道料理取材台灣四季，各有一首歌曲相伴。音樂隨興開啟，也可靜心品嚐。",
-      "Ten courses draw on seasonal Taiwanese ingredients, each accompanied by a song. Listen at leisure, or let the food hold your attention."
+      "十道料理取材台灣四季，各有一首歌曲相伴。從午夜至黎明前，滋味與曲序分作兩面。音樂可隨興開啟，亦可靜心品嚐。",
+      "Ten courses draw on seasonal Taiwanese ingredients, each accompanied by a song. Flavours and tracks unfold across two sides, from midnight to before dawn. Listen at leisure, or give the food your full attention."
     ],
     "partners": [
       "兩位愛唱片的合夥人共同經營 B-Side，為晚下班、晚歸的人留一席深夜餐食。",
@@ -816,8 +816,8 @@ window.BSIDE = {
     "artist": "Radiohead",
     "song": "Fake Plastic Trees",
     "concept": [
-      "三明治對切立放，兩片三角切面朝外。薄脆外殼、柔軟麵包鹹布丁與當季內餡，層次盡現。",
-      "Cut and served upright, the sandwich’s crisp shell encloses soft savoury bread custard and a seasonal filling. Both triangular halves face outward, revealing every layer."
+      "熟悉的吐司形貌，藏著同一種麵包的兩副質地。對切立放後，薄脆外殼與柔軟鹹布丁之間，當季內餡層層可見。",
+      "A familiar toast-like shape holds two textures of the same bread. Cut and stood upright, the halves reveal seasonal filling between a crisp shell and soft savoury custard."
     ],
     "seasonal": [
       "內餡隨時令更迭，每季僅供一款固定組合。四季選材如下，實際供應以當晚菜單為準。",
@@ -829,29 +829,29 @@ window.BSIDE = {
     ],
     "process": [
       [
-        "麵包製成薄脆外殼，保留烤吐司的形貌。",
-        "Bread forms a thin, crisp shell in the familiar shape of toast."
+        "麵包烘成薄殼，留住吐司的輪廓。第一口，先是清脆。",
+        "Bread is baked into a thin shell that keeps the outline of toast. The first bite breaks crisp."
       ],
       [
-        "另一部分麵包製成柔軟鹹布丁，填入薄脆外殼。",
-        "More of the bread becomes a soft savoury custard within the crisp shell."
+        "同一種麵包浸入蛋奶，烤成柔軟鹹布丁，填進薄殼。",
+        "The same bread soaks in egg and milk, bakes into a soft savoury custard and fills the shell."
       ],
       [
-        "肉類與海鮮分別烹調，黃瓜、生菜充分瀝乾，依當季配方組合。",
-        "Cook meat and seafood separately; drain cucumber and greens well, then assemble to the seasonal recipe."
+        "肉與海鮮各自烹調，蔬菜徹底瀝乾。水氣不入，薄殼才留得住脆。",
+        "Meat and seafood are cooked apart and the greens drained dry. Kept from moisture, the shell stays crisp."
       ],
       [
-        "沿對角切成兩片三角，完整呈現內餡。",
-        "A diagonal cut reveals the filling in two triangular halves."
+        "一刀沿對角落下。外殼、布丁與內餡，在每片三角上一併現身。",
+        "One stroke along the diagonal. Shell, custard and filling appear together in each half."
       ],
       [
-        "兩片三角立於白瓷盤上，切面朝外。",
-        "Both halves stand on white porcelain with their cut faces outward."
+        "兩片三角立於白瓷，切面朝外。未及入口，先見層次。",
+        "Both halves stand on white porcelain, cut faces out. The layers are seen before they are tasted."
       ]
     ],
     "luxury": [
-      "同一種麵包，一面薄脆，一面柔軟。內餡分別處理，最後組合，切開時層次分明。",
-      "The same bread takes two forms: crisp shell and soft custard. Each filling is prepared separately and assembled last, preserving its distinct layers."
+      "同一種麵包，薄殼取其脆，鹹布丁取其柔。內餡分別處理、最後組合，使每一層保有各自的口感。",
+      "The same bread gives crispness to the shell and softness to the custard. Fillings are prepared separately and assembled last so each layer keeps its own texture."
     ],
     "seasons": [
       {
@@ -860,8 +860,8 @@ window.BSIDE = {
         "en": "Spring",
         "months": "3–5",
         "desc": [
-          "龍蝦佐馬告美乃滋、漬黃瓜、萵苣與少量魚子醬。",
-          "Lobster with maqaw mayonnaise, pickled cucumber, lettuce and a little caviar."
+          "龍蝦的清甜以馬告美乃滋提香。漬黃瓜與萵苣添脆，少量魚子醬留下鹹鮮。",
+          "Maqaw mayonnaise lifts the lobster’s sweetness; pickled cucumber and lettuce add crunch, with a little caviar for a briny finish."
         ],
         "layers": [
           "maqaw",
@@ -877,8 +877,8 @@ window.BSIDE = {
         "en": "Summer",
         "months": "6–8",
         "desc": [
-          "海膽佐少量炙燒鳳梨、馬告美乃滋與萵苣。",
-          "Sea urchin with a little charred pineapple, maqaw mayonnaise and lettuce."
+          "柔潤海膽佐少量炙燒鳳梨，帶出酸甜。馬告美乃滋與萵苣銜接濃香與清脆。",
+          "Soft sea urchin meets a little sweet-tart charred pineapple, with maqaw mayonnaise and lettuce linking richness and crunch."
         ],
         "layers": [
           "maqaw",
@@ -893,8 +893,8 @@ window.BSIDE = {
         "en": "Autumn",
         "months": "9–11",
         "desc": [
-          "烤香菇佐豆腐乳奶油、番茄、三星蔥與烏魚子。",
-          "Roasted shiitake with fermented tofu butter, tomato, Sanxing scallion and mullet roe."
+          "烤香菇與豆腐乳奶油疊出醇厚，番茄添酸。三星蔥與烏魚子收於辛香鹹鮮。",
+          "Roasted shiitake and fermented tofu butter build savoury depth, lifted by tomato acidity and a pungent, briny finish of Sanxing scallion and mullet roe."
         ],
         "layers": [
           "furu",
@@ -910,8 +910,8 @@ window.BSIDE = {
         "en": "Winter",
         "months": "12–2",
         "desc": [
-          "宜蘭鴨胸佐鮮乳起司、金棗芥末、漬黃瓜與烏魚子。",
-          "Yilan duck with milk cheese, kumquat mustard, pickled cucumber and mullet roe."
+          "宜蘭鴨胸與鮮乳起司相疊。金棗芥末、漬黃瓜以酸香解膩，烏魚子添一層鹹鮮。",
+          "Yilan duck and milk cheese form a rich centre; kumquat mustard and pickled cucumber temper it with acidity, while mullet roe adds a briny layer."
         ],
         "layers": [
           "kumquat",
