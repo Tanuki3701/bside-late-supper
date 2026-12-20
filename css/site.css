@@ -567,3 +567,16 @@ body{background-attachment:scroll!important}
 }
 @media (max-width:760px){.js .nav .nav-disc .nd-arm{right:16%;top:-22%;width:42%;z-index:2}}
 @media (max-width:760px){.js .nav .nav-disc .nd-arm{top:-6%;right:12%}}
+
+/* ---------- v19: every record label scales with its record ----------
+   The label text is sized in container units of the vinyl itself, so the footer disc (190–340px) and the
+   mobile menu record print the same proportions as a real 12-inch label: brand on top, spindle gap, two small lines. */
+.fd-vinyl{container-type:size}
+.fd-label,.js .nav .nav-disc .fd-label{inset:32%!important;padding:0!important}
+.fd-label b,.js .nav .nav-disc .fd-label b{font-size:6.2cqw!important;line-height:1!important;white-space:nowrap!important;letter-spacing:-.01em}
+.fd-label i,.js .nav .nav-disc .fd-label i{height:6.4cqw!important}
+.fd-label small,.js .nav .nav-disc .fd-label small{font-size:max(5px,2.3cqw)!important;line-height:1.35!important;letter-spacing:.14em!important;white-space:nowrap!important}
+.fd-label small+small{opacity:.75}
+/* the sleeve sits low enough on phones and tablets that the whole label reads above its edge */
+@media (max-width:1000px){.foot-sleeve{margin-top:172px}}
+@media (max-width:600px){.foot-sleeve{margin-top:140px}}

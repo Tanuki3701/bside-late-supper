@@ -408,20 +408,20 @@ window.BSIDE = {
   "drinks": [
     {
       "id": "pouchong",
-      "zh": "柚香包種氣泡飲",
-      "en": "Pomelo Pouchong Spritz",
+      "zh": "柚香包種氣泡酒",
+      "en": "Pomelo Pouchong Sparkling Wine",
       "with": "B1–B3",
       "plate": [
-        "冷泡文山包種・白柚・柑橘皮・氣泡水",
-        "Cold-brew Wenshan pouchong, white pomelo, citrus peel, sparkling water"
+        "冷泡文山包種・白柚・柑橘皮・不甜氣泡酒",
+        "Cold-brew Wenshan pouchong, white pomelo, citrus peel, dry sparkling wine"
       ],
       "why": [
         "文山包種的清香，交織白柚微酸與柑橘皮淡苦。細緻氣泡洗淨味蕾，銜接布里歐與冷前菜。",
         "Fragrant Wenshan pouchong meets the gentle tartness of pomelo and the faint bitterness of citrus peel. Fine bubbles refresh the palate between brioche and the chilled starter."
       ],
       "service": [
-        "冰涼高杯呈上，細泡、低甜度。",
-        "Served chilled in a tall glass, sparkling and lightly sweetened."
+        "冰涼高杯呈上，細泡、不甜。亦可改為無酒精版本。",
+        "Served chilled in a tall glass, finely sparkling and dry. A non-alcoholic version is available."
       ]
     },
     {
@@ -693,16 +693,16 @@ window.BSIDE = {
       "Open Wednesday to Sunday, 23:00–04:00 the following morning. Closed Mondays and Tuesdays."
     ],
     "seating": [
-      "十道套餐最後入席 01:30，用餐約兩小時。01:30 後僅供當季三明治，最後點餐 03:30。",
-      "Last seating for the ten-course menu is 01:30; allow about two hours. After 01:30, only the seasonal sandwich is served, with last orders at 03:30."
+      "十道套餐最後入席 01:30，用餐約兩小時。01:30 後僅供當季三明治與飲品，最後點餐 03:30。",
+      "Last seating for the ten-course menu is 01:30; allow about two hours. After 01:30, only the seasonal sandwich and drinks are served, with last orders at 03:30."
     ],
     "walkins": [
       "僅採現場候位，不接受訂位。全員到齊後於門口登記，依抵達順序入席。離開候位區前請告知同仁；叫號後保留座位十分鐘，當晚額滿即停止登記。",
       "Walk-ins only; no reservations. Register at the door once the full party has arrived; seating follows arrival order. Notify the host before leaving the waiting area. Seats are held for ten minutes after being called; registration closes when the evening is full."
     ],
     "prices": [
-      "十道套餐 NT$4,680，含招牌三明治與餐後熱茶；三杯無酒精飲品搭配 NT$980，當季三明治單點 NT$1,680。以上另加 10% 服務費。",
-      "Ten courses are NT$4,680, including the signature sandwich and closing hot tea. The non-alcoholic three-drink pairing is NT$980; the seasonal sandwich à la carte is NT$1,680. All prices carry a 10% service charge."
+      "十道套餐 NT$4,680，含招牌三明治與餐後熱茶；三款飲品搭配 NT$980，當季三明治單點 NT$1,680。酒單另備單杯酒款與無酒精飲品。以上另加 10% 服務費。",
+      "Ten courses are NT$4,680, including the signature sandwich and closing hot tea. The three-drink pairing is NT$980; the seasonal sandwich à la carte is NT$1,680. Wine, beer, cocktails and alcohol-free drinks are also poured by the glass. All prices carry a 10% service charge."
     ],
     "adults": [
       "僅接待年滿 18 歲賓客。",

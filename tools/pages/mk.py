@@ -24,7 +24,7 @@ def printed_menu(body, title_zh='深夜餐室菜單', title_en='Late supper menu
 def price_trio(P):
     # The three things on the price card, as pictures: set menu, drinks, sandwich.
     items=[('kitchen-pass','十道套餐','Ten-course menu',P['course'],'出餐檯上剛完成的一道菜','A finished course on the pass'),
-           ('drink-pouchong','三杯飲品搭配','Three-drink pairing',P['pairing'],'柚香包種氣泡飲','Pomelo pouchong spritz'),
+           ('drink-pouchong','三杯飲品搭配','Three-drink pairing',P['pairing'],'柚香包種氣泡酒','Pomelo pouchong sparkling wine'),
            ('sig-open','當季三明治','Seasonal sandwich',P['splice'],'切開立放的當季三明治','The seasonal sandwich, cut and standing')]
     li=''.join(f'''<li><figure><img src="assets/photo/bside/{f}.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="{az}" data-alt-en="{ae}"></figure><p>{t(zh,en)}<span class="figures">NT${v:,}</span></p></li>''' for f,zh,en,v,az,ae in items)
     return f'<ul class="pr-trio">{li}</ul>'
@@ -89,7 +89,7 @@ def page(title_zh,title_en,cur,main,css='',js='',body=''):
     {a('signature.html','signature','招牌三明治','Signature')}
     {a('index.html#seat','seat','到店指南','Visit')}
     <div class="nav-disc" aria-hidden="true">
-      <div class="fd-vinyl"><span class="fd-label"><b lang="en">B-Side</b><i></i><small lang="en">Late supper · 33⅓</small></span><span class="nd-hole"></span></div>
+      <div class="fd-vinyl"><span class="fd-label"><b lang="en">B-Side</b><i></i><small lang="en">Late supper</small><small lang="en">33⅓ rpm</small></span><span class="nd-hole"></span></div>
       <svg class="nd-arm" viewBox="0 0 200 260"><circle class="nd-base" cx="160" cy="34" r="22"/><circle class="nd-pivot" cx="160" cy="34" r="9"/><path class="nd-tube" d="M160 34 C 150 110 120 160 78 196"/><rect class="nd-head" x="62" y="188" width="26" height="14" rx="3" transform="rotate(38 75 195)"/></svg>
     </div>
     <div class="nav-foot" aria-hidden="true"><span lang="en">Side B · Wed–Sun 23:00–04:00</span><span>台北中山・夜燈巷 7 號 2 樓</span></div>
@@ -105,7 +105,7 @@ def page(title_zh,title_en,cur,main,css='',js='',body=''):
 {main}
 </main>
 <footer class="foot">
-  <div class="foot-disc" aria-hidden="true"><div class="fd-vinyl"><span class="fd-label"><b lang="en">B-Side</b><i aria-hidden="true"></i><small lang="en">Late supper · 33⅓</small></span></div></div>
+  <div class="foot-disc" aria-hidden="true"><div class="fd-vinyl"><span class="fd-label"><b lang="en">B-Side</b><i aria-hidden="true"></i><small lang="en">Late supper</small><small lang="en">33⅓ rpm</small></span></div></div>
   <div class="foot-sleeve">
     <div class="foot-brand">
       <p class="foot-name" lang="en">{neon_logo('foot',True,'nf')}</p>

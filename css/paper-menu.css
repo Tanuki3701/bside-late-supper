@@ -45,3 +45,7 @@
 html:not(.js) .menu-object,.motion-paused .menu-object,.motion-reduced .menu-object{--pull:1!important}
 @media (prefers-reduced-motion:reduce){.menu-object{--pull:1!important}}
 .menu-sheet-body .price-rows dt{flex:1}
+/* v19: the pocket front covers the last 38px of a fully drawn sheet, plus a 14% notch;
+   the sheet keeps enough paper below its closing line so "Thank you for staying up" always clears it */
+.menu-paper{padding-bottom:92px}
+@media (max-width:600px){.menu-paper{padding-bottom:92px}}
