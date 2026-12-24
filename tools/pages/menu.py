@@ -74,7 +74,7 @@ def seasonal_pairings(signature):
     return labels
 
 pairing_labels = seasonal_pairings(B['signature'])
-drinks=''.join(f'''<article class="drink" style="--r:{['-2deg','1.5deg','-1deg','1deg'][D.index(d)]}"><span class="drink-no" lang="en">No. {D.index(d)+1:02d}</span><img src="{PH}drink-{d['id']}.webp" width="2000" height="1500" loading="lazy" decoding="async" alt="{d['zh']}" data-alt-en="{d['en']}"><div class="drink-body"><p class="drink-with">{pairing_labels[d['id']]}</p><p class="drink-with figures">{t('搭配 '+d['with'],'With '+d['with'])}</p><h3>{t(d['zh'],d['en'])}</h3><p class="drink-plate">{t(*d['plate'])}</p><p class="drink-service">{t(*d['service'])}</p></div></article>''' for d in D)
+drinks=''.join(f'''<article class="drink" id="drink-{d['id']}" style="--r:{['-2deg','1.5deg','-1deg','1deg'][D.index(d)]}"><span class="drink-no" lang="en">No. {D.index(d)+1:02d}</span><img src="{PH}drink-{d['id']}.webp" width="2000" height="1500" loading="lazy" decoding="async" alt="{d['zh']}" data-alt-en="{d['en']}"><div class="drink-body"><p class="drink-with">{pairing_labels[d['id']]}</p><p class="drink-with figures">{t('搭配 '+d['with'],'With '+d['with'])}</p><h3>{t(d['zh'],d['en'])}</h3><p class="drink-plate">{t(*d['plate'])}</p><p class="drink-service">{t(*d['service'])}</p></div></article>''' for d in D)
 
 bar_items=[('精選葡萄酒','Wine by the glass','紅白與氣泡，隨季更替','Red, white and sparkling, changing with the season'),
  ('台灣精釀啤酒','Taiwanese craft beer','生啤兩款，瓶裝數款','Two on tap and a few bottles'),

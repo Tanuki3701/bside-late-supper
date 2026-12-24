@@ -38,9 +38,10 @@ knife_svg='''<svg viewBox="0 0 240 60" aria-hidden="true">
  <g fill="#f4dfaf" opacity=".7"><circle cx="17" cy="29" r="1"/><circle cx="44" cy="28.5" r="1"/><circle cx="69" cy="28" r="1"/></g>
  </svg>'''
 dial_marks=''.join(f'<span class="dial-mark dial-mark-{i}" data-i="{i}" lang="en">{s["en"].upper()}</span>' for i,s in enumerate(S['seasons']))
+drink_label=t('推薦特調飲品：','Recommended house drink:')
 def drink(s):
     d=next(x for x in B['drinks'] if x['id']==S['seasonDetails'][s['id']]['drink'])
-    return t(d['zh'],d['en'])
+    return f'{drink_label} <a class="drink-link" href="menu.html#drink-{d["id"]}">{t(d["zh"],d["en"])}</a>'
 fallback=''.join(f'<article class="season-card">{season_img(s,"season-card-photo")}<h3>{t(s["zh"],s["en"])} <span class="figures soft">{s["months"]}</span></h3><p>{t(*s["desc"])}</p><p class="small">{t(*S["seasonDetails"][s["id"]]["plate"])}</p><p class="small">{drink(s)}</p></article>' for s in S['seasons'])
 steps=''.join('<li><span class="craft-step-label" lang="en">'+label+'</span><span class="craft-step-copy">'+t(*step)+'</span></li>' for label,step in zip(['THE SHELL','THE CUSTARD','THE FILLING','THE CUT','THE PLATE'],S['process']))
 main=f'''
@@ -63,7 +64,7 @@ main=f'''
   <button id="seasonDial" class="season-dial" type="button" role="slider" aria-label="季節選擇 Season selector" aria-valuemin="1" aria-valuemax="{len(S['seasons'])}" aria-valuenow="1" data-no-press>{dial_svg}<span class="dial-ring" aria-hidden="true">{dial_marks}</span><span class="dial-knob" aria-hidden="true">{knob_svg}</span></button>
   <div class="season-steps"><p class="ss-read" lang="en">Season <b id="ssNum">04</b> / 04</p><button id="prevSeason" class="ss-btn" type="button" aria-label="上一季 Previous season"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg><span class="ss-name" lang="en" id="ssPrev">AUTUMN</span></button><button id="nextSeason" class="ss-btn ss-next" type="button" aria-label="下一季 Next season"><span class="ss-name" lang="en" id="ssNext">SPRING</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6l6 6-6 6"/></svg></button></div>
  </div>
- <div class="season-ticket js-only" id="seasonTicket" aria-live="polite"><div class="season-ticket-imprint" lang="en"><span>THE CURRENT PRESSING</span><span>{C['n']} / B-SIDE</span></div><h3><span id="seasonName"></span> <span id="seasonTime" class="figures"></span></h3><p id="seasonDescription"></p><p id="seasonPlate" class="small"></p><p id="seasonDrink" class="small"></p></div>
+ <div class="season-ticket js-only" id="seasonTicket" aria-live="polite"><div class="season-ticket-imprint" lang="en"><span>THE CURRENT PRESSING</span><span>{C['n']} / B-SIDE</span></div><h3><span id="seasonName"></span> <span id="seasonTime" class="figures"></span></h3><p id="seasonDescription"></p><p id="seasonPlate" class="small"></p><p class="small">{drink_label} <a id="seasonDrink" class="drink-link"></a></p></div>
  <noscript><div class="season-fallback">{fallback}</div></noscript>
 </section>
 <section class="sig-cut" id="cutPanel" aria-labelledby="cutTitle" data-enter>

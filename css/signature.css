@@ -568,3 +568,5 @@ html.motion-paused .sig-mosaic figure{animation:none}
   .sig-seasons .season-figure{width:100%!important;max-width:none!important;justify-self:stretch;margin:0}
 }
 .cut-side .stack-caption{white-space:normal!important;text-align:center;width:100%;max-width:none}
+
+.drink-link{color:inherit;text-decoration:underline;text-underline-offset:.2em}
