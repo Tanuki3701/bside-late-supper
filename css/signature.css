@@ -573,6 +573,7 @@ html.motion-paused .sig-mosaic figure{animation:none}
 
 @media (max-width:600px){
   .drink-link{
+    touch-action:manipulation;
     display:flex;
     align-items:center;
     width:fit-content;
