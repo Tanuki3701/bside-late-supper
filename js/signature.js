@@ -28,7 +28,9 @@
 
   /* ---------- Season dial ---------- */
   const seasons=BS.signature.seasons;
-  const current=BS.seasonFor();let index=Math.max(0,seasons.findIndex(s=>s.id===(current.id||current)));
+  const requestedSeason=new URLSearchParams(location.search).get('season');
+  const initialSeason=seasons.find(s=>s.id===requestedSeason)||BS.seasonFor();
+  let index=seasons.findIndex(s=>s.id===initialSeason.id);
   const dial=$('#seasonDial'), knob=dial.querySelector('.dial-knob'), filling=$('#fillingWindow'), figure=$('#crossSection');
   const marks=$$('.dial-mark');
   let dialAngle=index*90;

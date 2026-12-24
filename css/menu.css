@@ -333,3 +333,5 @@ html:not(.js) .record-fallback{display:grid;grid-template-columns:repeat(auto-fi
 .bar-list span{font-size:13px;opacity:.85}
 /* the progress bar under the playing track scales on its own layer */
 .tl-row .tl-bar{will-change:transform}
+
+.sandwich-link{color:inherit;text-decoration:underline;text-underline-offset:.2em}
