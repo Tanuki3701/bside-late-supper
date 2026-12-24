@@ -425,21 +425,21 @@ window.BSIDE = {
       ]
     },
     {
-      "id": "jinxuan",
-      "zh": "洛神莓果飲",
-      "en": "Roselle & Strawberry Cooler",
-      "with": "B4–B6",
-      "plate": [
-        "洛神花・草莓・檸檬",
-        "Roselle, strawberry, lemon"
-      ],
+      "id": "lime",
+      "zh": "青檸紫蘇氣泡飲",
+      "en": "Lime & Shiso Soda",
       "why": [
-        "洛神的酸與草莓的果香交融，檸檬使尾韻更清晰。果酸穿過龍蝦酥盒與鴨胸的濃郁，讓下一口仍鮮明。",
-        "Tart roselle meets fragrant strawberry, with lemon sharpening the finish. Fruit acidity cuts through the richness of lobster pastry and duck, keeping the next bite distinct."
+        "青檸的酸香襯托炙燒鳳梨，紫蘇清香帶出海膽的鮮甜。",
+        "Lime complements charred pineapple while shiso brings out the sweetness of sea urchin."
+      ],
+      "with": "B7",
+      "plate": [
+        "青檸・紫蘇・氣泡水",
+        "Lime, shiso, sparkling water"
       ],
       "service": [
-        "冰涼矮杯呈上，無氣泡。",
-        "Served chilled in a low tumbler, without carbonation."
+        "高杯加冰，佐青檸片與紫蘇葉。",
+        "Served over ice with a lime wheel and a shiso leaf."
       ]
     },
     {
@@ -461,21 +461,21 @@ window.BSIDE = {
       ]
     },
     {
-      "id": "lime",
-      "zh": "青檸紫蘇氣泡飲",
-      "en": "Lime & Shiso Soda",
-      "why": [
-        "青檸的酸香襯托炙燒鳳梨，紫蘇清香帶出海膽的鮮甜。",
-        "Lime complements charred pineapple while shiso brings out the sweetness of sea urchin."
-      ],
-      "with": "B7",
+      "id": "jinxuan",
+      "zh": "洛神莓果飲",
+      "en": "Roselle & Strawberry Cooler",
+      "with": "B4–B6",
       "plate": [
-        "青檸・紫蘇・氣泡水",
-        "Lime, shiso, sparkling water"
+        "洛神花・草莓・檸檬",
+        "Roselle, strawberry, lemon"
+      ],
+      "why": [
+        "洛神的酸與草莓的果香交融，檸檬使尾韻更清晰。果酸穿過龍蝦酥盒與鴨胸的濃郁，讓下一口仍鮮明。",
+        "Tart roselle meets fragrant strawberry, with lemon sharpening the finish. Fruit acidity cuts through the richness of lobster pastry and duck, keeping the next bite distinct."
       ],
       "service": [
-        "高杯加冰，佐青檸片與紫蘇葉。",
-        "Served over ice with a lime wheel and a shiso leaf."
+        "冰涼矮杯呈上，無氣泡。",
+        "Served chilled in a low tumbler, without carbonation."
       ]
     }
   ],
@@ -942,6 +942,7 @@ window.BSIDE = {
     ],
     "seasonDetails": {
       "spring": {
+        "sandwich": ["龍蝦三明治", "lobster sandwich"],
         "bread": "milk",
         "plate": [
           "鮮奶麵包・龍蝦・馬告美乃滋・漬黃瓜・萵苣・魚子醬",
@@ -950,6 +951,7 @@ window.BSIDE = {
         "drink": "pouchong"
       },
       "summer": {
+        "sandwich": ["澎湖海膽三明治", "Penghu sea urchin sandwich"],
         "bread": "milk",
         "plate": [
           "鮮奶麵包・澎湖海膽・炙燒鳳梨・馬告美乃滋・萵苣",
@@ -958,6 +960,7 @@ window.BSIDE = {
         "drink": "lime"
       },
       "autumn": {
+        "sandwich": ["埔里香菇三明治", "Puli shiitake sandwich"],
         "bread": "sour",
         "plate": [
           "酸種麵包・埔里香菇・豆腐乳奶油・美濃番茄・三星蔥・烏魚子",
@@ -966,6 +969,7 @@ window.BSIDE = {
         "drink": "oolong"
       },
       "winter": {
+        "sandwich": ["宜蘭鴨胸三明治", "Yilan duck breast sandwich"],
         "bread": "scallion",
         "plate": [
           "三星蔥麵包・宜蘭鴨胸・柳營鮮乳起司・金棗芥末・漬黃瓜・烏魚子",

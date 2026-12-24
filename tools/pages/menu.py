@@ -65,7 +65,16 @@ def music(c):
 
 fallback=''.join(f'''<article id="course-{c['n'].lower()}"><h3><span class="np-n">{c['n']}</span> {t(c['zh'],c['en'])}</h3>{details(c)}{music(c)}</article>''' for c in C)
 
-drinks=''.join(f'''<article class="drink" style="--r:{['-2deg','1.5deg','-1deg','1deg'][D.index(d)]}"><span class="drink-no" lang="en">No. {D.index(d)+1:02d}</span><img src="{PH}drink-{d['id']}.webp" width="2000" height="1500" loading="lazy" decoding="async" alt="{d['zh']}" data-alt-en="{d['en']}"><div class="drink-body"><p class="drink-with figures">{t('搭配 '+d['with'],'With '+d['with'])}</p><h3>{t(d['zh'],d['en'])}</h3><p class="drink-plate">{t(*d['plate'])}</p><p class="drink-service">{t(*d['service'])}</p></div></article>''' for d in D)
+def seasonal_pairings(signature):
+    labels = {}
+    for season in signature['seasons']:
+        detail = signature['seasonDetails'][season['id']]
+        zh, en = detail['sandwich']
+        labels[detail['drink']] = t(f"{season['zh']}季搭配・{zh}", f"{season['en']} pairing · {en}")
+    return labels
+
+pairing_labels = seasonal_pairings(B['signature'])
+drinks=''.join(f'''<article class="drink" style="--r:{['-2deg','1.5deg','-1deg','1deg'][D.index(d)]}"><span class="drink-no" lang="en">No. {D.index(d)+1:02d}</span><img src="{PH}drink-{d['id']}.webp" width="2000" height="1500" loading="lazy" decoding="async" alt="{d['zh']}" data-alt-en="{d['en']}"><div class="drink-body"><p class="drink-with">{pairing_labels[d['id']]}</p><p class="drink-with figures">{t('搭配 '+d['with'],'With '+d['with'])}</p><h3>{t(d['zh'],d['en'])}</h3><p class="drink-plate">{t(*d['plate'])}</p><p class="drink-service">{t(*d['service'])}</p></div></article>''' for d in D)
 
 bar_items=[('精選葡萄酒','Wine by the glass','紅白與氣泡，隨季更替','Red, white and sparkling, changing with the season'),
  ('台灣精釀啤酒','Taiwanese craft beer','生啤兩款，瓶裝數款','Two on tap and a few bottles'),
@@ -123,7 +132,7 @@ main='<script>window.RECORD_EDITIONS='+json.dumps(EDITIONS)+';</script>'+f'''
  {printed_menu('<dl class="pr-list">'+prices+'</dl>')}
 </section>
 <section class="menu-drinks" aria-labelledby="dr-h" data-enter>
- <div class="sec-head"><div><span class="kicker" lang="en">Pairing · Four house drinks</span><h2 id="dr-h">{t('四款特調，佐十道餐點','Four house drinks for ten courses')}</h2></div><p>{t('四款特調依序搭配前菜、主菜與三明治，甜點上桌前收杯。套餐另附餐後熱茶。','The four drinks accompany the starters, main courses and sandwich, and are cleared before dessert. A closing hot tea is included separately with the set menu.')}</p></div>
+ <div class="sec-head"><div><span class="kicker" lang="en">Pairing · Four house drinks</span><h2 id="dr-h">{t('四款特調，佐十道餐點','Four house drinks for ten courses')}</h2></div><p>{t('從春季龍蝦到冬季鴨胸，每款特調各配一道當季三明治。套餐另附餐後熱茶。','From spring lobster to winter duck, each house drink pairs with a seasonal sandwich. A closing hot tea is included separately with the set menu.')}</p></div>
  <div class="drinks">{drinks}</div>
  {bar_card}
 </section>
