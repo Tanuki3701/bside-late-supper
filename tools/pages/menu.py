@@ -71,13 +71,13 @@ bar_items=[('精選葡萄酒','Wine by the glass','紅白與氣泡，隨季更�
  ('台灣精釀啤酒','Taiwanese craft beer','生啤兩款，瓶裝數款','Two on tap and a few bottles'),
  ('經典調酒','Classic cocktails','深夜短飲與高球','Short late-night drinks and highballs'),
  ('無酒精特調','Alcohol-free','冷泡茶、氣泡果飲與熱茶','Cold-brew teas, sparkling fruit and hot tea')]
-bar_card=f'''<aside class="bar-card" aria-labelledby="bar-h"><div class="bar-head"><span class="kicker" lang="en">From the bar · By the glass</span><h3 id="bar-h">{t('酒單另備','Also from the bar')}</h3><p>{t('三款搭配之外，另備酒精與無酒精飲品，皆可單杯點用。01:30 後的三明治時段，飲品照常供應。','Beyond the pairing, the bar pours wines, beers, cocktails and alcohol-free drinks by the glass. They are served through the sandwich hours after 01:30.')}</p></div><ul class="bar-list">'''+''.join(f'<li><b>{t(a,b)}</b><span>{t(c,d)}</span></li>' for a,b,c,d in bar_items)+'</ul></aside>'
+bar_card=f'''<aside class="bar-card" aria-labelledby="bar-h"><div class="bar-head"><span class="kicker" lang="en">From the bar · By the glass</span><h3 id="bar-h">{t('酒單另備','Also from the bar')}</h3><p>{t('三款特調之外，另備酒精與無酒精飲品，皆可單杯點用。01:30 後的三明治時段，飲品照常供應。','Beyond the pairing, the bar pours wines, beers, cocktails and alcohol-free drinks by the glass. They are served through the sandwich hours after 01:30.')}</p></div><ul class="bar-list">'''+''.join(f'<li><b>{t(a,b)}</b><span>{t(c,d)}</span></li>' for a,b,c,d in bar_items)+'</ul></aside>'
 seat_set=('包含招牌三明治與餐後熱茶，最後入席時間為 01:30，用餐約兩小時。','Includes the signature sandwich and a closing hot tea. Last seating 01:30; allow about two hours.')
 seat_single=('01:30 後僅供當季三明治與飲品，最後點餐 03:30。','After 01:30, only the seasonal sandwich and drinks are served. Last orders 03:30.')
 svc_note=('以上價格另加 10% 服務費。','All prices are subject to a 10% service charge.')
 price_rows=[
  (t('十道套餐','Ten-course menu'),nt(P['course']),seat_set),
- (t('三款飲品搭配','Three-drink pairing'),nt(P['pairing']),('・'.join(d['zh'] for d in D)+'。另備單杯酒款與無酒精飲品',', '.join(d['en'] for d in D)+'. Other wines, beers and alcohol-free drinks by the glass')),
+ (t('三款特調','Three house drinks'),nt(P['pairing']),('・'.join(d['zh'] for d in D)+'。另備單杯酒款與無酒精飲品',', '.join(d['en'] for d in D)+'. Other wines, beers and alcohol-free drinks by the glass')),
  (t('深夜招牌三明治','Late-night signature sandwich'),nt(P['splice']),seat_single),
 ]
 prices=''.join(f'''<div class="pr-item"><dt>{n}</dt><dd class="pr-price figures">{p}</dd><dd class="pr-desc">{t(*d)}</dd></div>''' for n,p,d in price_rows)
@@ -123,7 +123,7 @@ main='<script>window.RECORD_EDITIONS='+json.dumps(EDITIONS)+';</script>'+f'''
  {printed_menu('<dl class="pr-list">'+prices+'</dl>')}
 </section>
 <section class="menu-drinks" aria-labelledby="dr-h" data-enter>
- <div class="sec-head"><div><span class="kicker" lang="en">Pairing · Three house drinks</span><h2 id="dr-h">{t('三款特調，佐十道餐點','Three drinks for ten courses')}</h2></div><p>{t('三款飲品依序搭配前菜、主菜與三明治，甜點上桌前收杯。套餐另附餐後熱茶。','The three drinks accompany the starters, main courses and sandwich, and are cleared before dessert. A closing hot tea is included separately with the set menu.')}</p></div>
+ <div class="sec-head"><div><span class="kicker" lang="en">Pairing · Three house drinks</span><h2 id="dr-h">{t('三款特調，佐十道餐點','Three house drinks for ten courses')}</h2></div><p>{t('三款特調依序搭配前菜、主菜與三明治，甜點上桌前收杯。套餐另附餐後熱茶。','The three drinks accompany the starters, main courses and sandwich, and are cleared before dessert. A closing hot tea is included separately with the set menu.')}</p></div>
  <div class="drinks">{drinks}</div>
  {bar_card}
 </section>
