@@ -39,7 +39,7 @@ knife_svg='''<svg viewBox="0 0 240 60" aria-hidden="true">
  </svg>'''
 dial_marks=''.join(f'<span class="dial-mark dial-mark-{i}" data-i="{i}" lang="en">{s["en"].upper()}</span>' for i,s in enumerate(S['seasons']))
 def drink(s):
-    d=next(x for x in B['drinks']+B['seasonalDrinks'] if x['id']==S['seasonDetails'][s['id']]['drink'])
+    d=next(x for x in B['drinks'] if x['id']==S['seasonDetails'][s['id']]['drink'])
     return t(d['zh'],d['en'])
 fallback=''.join(f'<article class="season-card">{season_img(s,"season-card-photo")}<h3>{t(s["zh"],s["en"])} <span class="figures soft">{s["months"]}</span></h3><p>{t(*s["desc"])}</p><p class="small">{t(*S["seasonDetails"][s["id"]]["plate"])}</p><p class="small">{drink(s)}</p></article>' for s in S['seasons'])
 steps=''.join('<li><span class="craft-step-label" lang="en">'+label+'</span><span class="craft-step-copy">'+t(*step)+'</span></li>' for label,step in zip(['THE SHELL','THE CUSTARD','THE FILLING','THE CUT','THE PLATE'],S['process']))

@@ -47,7 +47,7 @@ def item(name, value, desc):
 prices = (
     f'<div class="pr-group"><h3>{t("套餐", "Set menu")}</h3><ul>'
     + item(t('十道套餐', 'Ten-course menu'), P['course'], t('包含招牌三明治與餐後熱茶，用餐約兩小時。', 'Includes the signature sandwich and a closing hot tea. Allow about two hours.'))
-    + item(t('三款特調', 'Three house drinks'), P['pairing'], t('・'.join(d['zh'] for d in D)+'。另備單杯酒款與無酒精飲品', ', '.join(d['en'] for d in D)+'. Other wines, beers and alcohol-free drinks by the glass'))
+    + item(t('四款特調', 'Four house drinks'), P['pairing'], t('・'.join(d['zh'] for d in D)+'。另備單杯酒款與無酒精飲品', ', '.join(d['en'] for d in D)+'. Other wines, beers and alcohol-free drinks by the glass'))
     + '</ul></div>'
     f'<div class="pr-group"><h3>{t("單點", "À la carte")}</h3><ul>'
     + item(t('當季三明治', 'Seasonal sandwich'), P['splice'], t('01:30 後僅供當季三明治與飲品，最後點餐 03:30。', 'After 01:30, only the seasonal sandwich and drinks are served. Last orders 03:30.'))
@@ -83,7 +83,7 @@ price_sleeves = ''.join(
     f'<span class="sleeve-arrow" aria-hidden="true">↗</span></a></li>'
     for i, photo, zh, en, value, href, az, ae in [
         (1,'kitchen-pass','十道套餐','Ten-course menu',P['course'],'menu.html#prices','出餐檯上剛完成的一道菜','A finished course on the pass'),
-        (2,'drink-pouchong','三款特調','Three house drinks',P['pairing'],'menu.html#dr-h','柚香包種氣泡酒','Pomelo pouchong sparkling wine'),
+        (2,'drink-pouchong','四款特調','Four house drinks',P['pairing'],'menu.html#dr-h','柚香包種氣泡酒','Pomelo pouchong sparkling wine'),
         (3,'sig-open','當季三明治','Seasonal sandwich',P['splice'],'signature.html#prices','切開立放的當季三明治','The seasonal sandwich, cut and standing')
     ]
 )

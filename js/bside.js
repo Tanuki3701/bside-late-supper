@@ -459,9 +459,26 @@ window.BSIDE = {
         "溫熱小杯呈上，不加糖。",
         "Served warm in a small cup, unsweetened."
       ]
+    },
+    {
+      "id": "lime",
+      "zh": "青檸紫蘇氣泡飲",
+      "en": "Lime & Shiso Soda",
+      "why": [
+        "青檸的酸香襯托炙燒鳳梨，紫蘇清香帶出海膽的鮮甜。",
+        "Lime complements charred pineapple while shiso brings out the sweetness of sea urchin."
+      ],
+      "with": "B7",
+      "plate": [
+        "青檸・紫蘇・氣泡水",
+        "Lime, shiso, sparkling water"
+      ],
+      "service": [
+        "高杯加冰，佐青檸片與紫蘇葉。",
+        "Served over ice with a lime wheel and a shiso leaf."
+      ]
     }
   ],
-  "seasonalDrinks": [{"id":"lime","zh":"青檸紫蘇氣泡飲","en":"Lime & Shiso Soda","why":["青檸的酸香襯托炙燒鳳梨，紫蘇清香帶出海膽的鮮甜。","Lime complements charred pineapple while shiso brings out the sweetness of sea urchin."]}],
   "roles": {
     "crunch": {
       "zh": "麵包",
@@ -702,8 +719,8 @@ window.BSIDE = {
       "Walk-ins only; no reservations. Register at the door once the full party has arrived; seating follows arrival order. Notify the host before leaving the waiting area. Seats are held for ten minutes after being called; registration closes when the evening is full."
     ],
     "prices": [
-      "十道套餐 NT$4,680，含招牌三明治與餐後熱茶；三款特調 NT$980，當季三明治單點 NT$1,680。酒單另備單杯酒款與無酒精飲品。以上另加 10% 服務費。",
-      "Ten courses are NT$4,680, including the signature sandwich and closing hot tea. The three house drinks together are NT$980; the seasonal sandwich à la carte is NT$1,680. Wine, beer, cocktails and alcohol-free drinks are also poured by the glass. All prices carry a 10% service charge."
+      "十道套餐 NT$4,680，含招牌三明治與餐後熱茶；四款特調 NT$980，當季三明治單點 NT$1,680。酒單另備單杯酒款與無酒精飲品。以上另加 10% 服務費。",
+      "Ten courses are NT$4,680, including the signature sandwich and closing hot tea. The four house drinks together are NT$980; the seasonal sandwich à la carte is NT$1,680. Wine, beer, cocktails and alcohol-free drinks are also poured by the glass. All prices carry a 10% service charge."
     ],
     "adults": [
       "僅接待年滿 18 歲賓客。",
@@ -970,7 +987,7 @@ window.BSIDE = {
 };
 window.BSIDE.seasonFor = function(month){const m=Number.isInteger(month)&&month>=1&&month<=12?month:Number(new Intl.DateTimeFormat('en',{month:'numeric',timeZone:'Asia/Taipei'}).format(new Date()));const id=m>=3&&m<=5?'spring':m>=6&&m<=8?'summer':m>=9&&m<=11?'autumn':'winter';return window.BSIDE.signature.seasons.find(s=>s.id===id);};
 window.BSIDE.nameFor = function(){const B=window.BSIDE,s=B.signature;return {n:s.n,zh:s.n+' · '+s.zh,en:s.n+' · '+s.en,role:'body',bread:s.seasonDetails[B.seasonFor().id].bread,score:{}};};
-window.BSIDE.pairFor = function(){const B=window.BSIDE,season=B.seasonFor(),id=B.signature.seasonDetails[season.id].drink,drink=B.drinks.concat(B.seasonalDrinks).find(d=>d.id===id);return {id,drink,why:drink.why,score:{}};};
+window.BSIDE.pairFor = function(){const B=window.BSIDE,season=B.seasonFor(),id=B.signature.seasonDetails[season.id].drink,drink=B.drinks.find(d=>d.id===id);return {id,drink,why:drink.why,score:{}};};
 
 // The menu and the home selector show the same plate for each course.
 window.BSIDE.assetUrl = function(path) { return (window.PHOTO_ASSETS || {})[path] || path; };

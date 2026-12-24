@@ -150,7 +150,7 @@ html:not(.js) .record-fallback{display:grid;grid-template-columns:repeat(auto-fi
 
 /* ---------- drinks ---------- */
 .menu-drinks{padding:var(--section) var(--margin-r) 0 var(--margin-l)}
-.drinks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap)}
+.drinks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gap)}
 .drink img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:scale .6s var(--ease-out)}
 .drink{overflow:clip}
 @media (hover:hover) and (pointer:fine){.drink:hover img{scale:1.03}}

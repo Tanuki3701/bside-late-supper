@@ -24,7 +24,7 @@ def printed_menu(body, title_zh='深夜餐室菜單', title_en='Late supper menu
 def price_trio(P):
     # The three things on the price card, as pictures: set menu, drinks, sandwich.
     items=[('kitchen-pass','十道套餐','Ten-course menu',P['course'],'出餐檯上剛完成的一道菜','A finished course on the pass'),
-           ('drink-pouchong','三款特調','Three house drinks',P['pairing'],'柚香包種氣泡酒','Pomelo pouchong sparkling wine'),
+           ('drink-pouchong','四款特調','Four house drinks',P['pairing'],'柚香包種氣泡酒','Pomelo pouchong sparkling wine'),
            ('sig-open','當季三明治','Seasonal sandwich',P['splice'],'切開立放的當季三明治','The seasonal sandwich, cut and standing')]
     li=''.join(f'''<li><figure><img src="assets/photo/bside/{f}.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="{az}" data-alt-en="{ae}"></figure><p>{t(zh,en)}<span class="figures">NT${v:,}</span></p></li>''' for f,zh,en,v,az,ae in items)
     return f'<ul class="pr-trio">{li}</ul>'

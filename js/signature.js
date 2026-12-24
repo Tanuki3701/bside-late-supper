@@ -46,7 +46,7 @@
     marks.forEach((m,i)=>m.classList.toggle('on',i===index));
     $('#seasonTime').textContent=season.months+tx(' 月','');$('#seasonName').textContent=tx(season.zh,season.en);
     $('#seasonDescription').textContent=tx(...season.desc);$('#seasonPlate').textContent=tx(...detail.plate);
-    const drink=BS.drinks.concat(BS.seasonalDrinks).find(d=>d.id===detail.drink);$('#seasonDrink').textContent=tx(drink.zh,drink.en);
+    const drink=BS.drinks.find(d=>d.id===detail.drink);$('#seasonDrink').textContent=tx(drink.zh,drink.en);
     figure.setAttribute('aria-label',tx(season.zh+'季內餡：'+detail.plate[0],season.en+' filling: '+detail.plate[1]));
     knob.style.transform=`rotate(${dialAngle}deg)`;
     document.querySelector('.season-object').dataset.season=season.id;
