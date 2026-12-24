@@ -57,10 +57,15 @@ def social_link(x):
     return '<a href="'+x['url']+'" target="_blank" rel="noopener">'+label+'</a>' if x.get('url') else '<span>'+label+'</span>'
 def page(title_zh,title_en,cur,main,css='',js='',body=''):
     cssl=''.join(f'\n<link rel="stylesheet" href="css/{c}">' for c in css.split()); jsl=''.join(f'\n<script src="{j}"></script>' for j in js.split())
-    NAV_META={'tonight':('01','Home','深夜餐室的門口'),'menu':('02','The record','十道料理與十首歌'),'signature':('03','Signature','四季內餡，一覽切面'),'seat':('04','Visit','夜燈巷 7 號 2 樓')}
+    NAV_META = {
+        'tonight': ('01', 'Home', '深夜餐室的門口', 'The late-night dining room entrance'),
+        'menu': ('02', 'The record', '十道料理與十首歌', 'Ten courses, ten songs'),
+        'signature': ('03', 'Signature', '四季內餡，一覽切面', 'A look inside each seasonal sandwich'),
+        'seat': ('04', 'Visit', '夜燈巷 7 號 2 樓', '2F, No. 7, Yedeng Lane'),
+    }
     def a(h,k,zh,en):
-        no,kick,desc=NAV_META[k]
-        return f'<a href="{h}"{" aria-current=\"page\"" if cur==k else ""}><span class="nav-no" aria-hidden="true">{no}</span><span class="nav-txt"><small class="nav-kick" lang="en" aria-hidden="true">{kick}</small><span class="nav-label">{t(zh,en)}</span><small class="nav-desc" aria-hidden="true">{desc}</small></span></a>'
+        no,kick,desc_zh,desc_en=NAV_META[k]
+        return f'<a href="{h}"{" aria-current=\"page\"" if cur==k else ""}><span class="nav-no" aria-hidden="true">{no}</span><span class="nav-txt"><small class="nav-kick" lang="en" aria-hidden="true">{kick}</small><span class="nav-label">{t(zh,en)}</span><small class="nav-desc" aria-hidden="true">{t(desc_zh,desc_en)}</small></span></a>'
     return version_html(f'''<!doctype html>
 <html lang="zh-Hant" data-lang="zh" data-type="place">
 <head>
