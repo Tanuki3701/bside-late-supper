@@ -570,3 +570,13 @@ html.motion-paused .sig-mosaic figure{animation:none}
 .cut-side .stack-caption{white-space:normal!important;text-align:center;width:100%;max-width:none}
 
 .drink-link{color:inherit;text-decoration:underline;text-underline-offset:.2em}
+
+@media (max-width:600px){
+  .drink-link{
+    display:flex;
+    align-items:center;
+    width:fit-content;
+    max-width:100%;
+    min-height:44px;
+  }
+}
