@@ -71,7 +71,7 @@ def seasonal_pairings(signature):
         detail = signature['seasonDetails'][season['id']]
         zh, en = detail['sandwich']
         prefix = t(f"{season['zh']}季搭配・", f"{season['en']} pairing · ")
-        href = f"signature.html?season={season['id']}#seasons"
+        href = f"signature.html?season={season['id']}#seasonTicket"
         labels[detail['drink']] = f'{prefix}<a class="sandwich-link" data-plain href="{href}">{t(zh, en)}</a>'
     return labels
 
